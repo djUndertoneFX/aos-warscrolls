@@ -7618,3 +7618,10 @@ textarea.ptg-doc-overlay-input {
   .oracle-doc-body { font-size: 1rem; }
   .oracle-doc-body h2 { font-size: 1.15rem; }
 }
+
+/* Alternate rules versions in the warscroll popup (e.g. Christmas Countdown endless spells) */
+.gw-alt-rules { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; margin: 0.2rem 0 0.6rem; padding: 0 0.7rem; font-size: 0.8rem; }
+.gw-alt-rules-label { color: var(--text-dim, #999); text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.72rem; }
+.gw-alt-rules-btn { padding: 0.2rem 0.65rem; border-radius: 999px; border: 1px solid var(--gold, #c9a227); background: transparent; color: inherit; cursor: pointer; font-size: 0.78rem; }
+.gw-alt-rules-btn.active { background: var(--gold, #c9a227); color: #1a1a1a; font-weight: 600; }
+.gw-alt-rules-src { color: var(--text-dim, #999); font-size: 0.72rem; text-decoration: underline; }

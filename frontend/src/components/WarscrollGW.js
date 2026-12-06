@@ -3,6 +3,7 @@ import React, { useEffect, useState, useRef, useCallback } from 'react';
 import axios from 'axios';
 import { useSettings } from '../SettingsContext';
 import { calcWeaponADO } from '../awoCalc';
+import { alternatesFor, loadAltChoice, saveAltChoice, applyAlternate } from '../data/alternateRules';
 
 // Module-level, not per-modal-instance — WarscrollGW's own `rulesCache` used
 // to be a fresh `useRef(new Map())` that reset to empty every time the modal
@@ -889,7 +890,7 @@ function WarscrollBodyMain({ unit, factions = [], onFilterApply }) {
   const { showFlavorText, useSpearheadAbilities } = useSettings();
   const weapons = React.useMemo(() => { try { return JSON.parse(unit.weapons || '[]'); } catch { return []; } }, [unit]);
   const spName = unit?._spName;
-  const abilities = React.useMemo(() => {
+  const officialAbilities = React.useMemo(() => {
     try {
       if (useSpearheadAbilities && spName && unit?.spearhead_abilities) {
         const spMap = JSON.parse(unit.spearhead_abilities);
@@ -898,6 +899,14 @@ function WarscrollBodyMain({ unit, factions = [], onFilterApply }) {
       return JSON.parse(unit.abilities || '[]');
     } catch { return []; }
   }, [unit, useSpearheadAbilities, spName]); // eslint-disable-line
+  // Alternate rules versions (e.g. Christmas Countdown endless spells):
+  // the viewer picks Official or a version; remembered per unit.
+  const altVersions = React.useMemo(() => alternatesFor(unit), [unit]);
+  const [altId, setAltId] = useState(() => loadAltChoice(unit));
+  useEffect(() => { setAltId(loadAltChoice(unit)); }, [unit]);
+  const altVersion = altVersions.find((v) => v.id === altId) || null;
+  const abilities = React.useMemo(() => applyAlternate(officialAbilities, altVersion), [officialAbilities, altVersion]);
+  const pickAlt = (id) => { setAltId(id); saveAltChoice(unit, id); };
   const [imageUrl, setImageUrl] = useState(null);
   // A unit without a picture (the preview's Anvil Warlord: _noImage) or
   // whose picture fails to load gives its column back to the abilities.
@@ -1008,6 +1017,18 @@ function WarscrollBodyMain({ unit, factions = [], onFilterApply }) {
       {abilities.length > 0 && (
         <div className="gw-abilities-section">
           <div className="gw-section-rule"><span>ABILITIES</span></div>
+          {altVersions.length > 0 && (
+            <div className="gw-alt-rules">
+              <span className="gw-alt-rules-label">Rules:</span>
+              <button type="button" className={`gw-alt-rules-btn${altVersion ? '' : ' active'}`} onClick={() => pickAlt('')}>Official</button>
+              {altVersions.map((v) => (
+                <button key={v.id} type="button" className={`gw-alt-rules-btn${altVersion?.id === v.id ? ' active' : ''}`} onClick={() => pickAlt(v.id)} title={v.source}>{v.label}</button>
+              ))}
+              {altVersion && (
+                <a className="gw-alt-rules-src" href={altVersion.url} target="_blank" rel="noopener noreferrer">{altVersion.source}</a>
+              )}
+            </div>
+          )}
           <div className="gw-abilities-row">
             <div className={`gw-abilities-grid${showImage ? '' : ' gw-abilities-grid-full'}`}>
               {abilities.map((ab, i) => <AbilityCard key={i} ab={ab} keywords={allKeywords} />)}
