@@ -1,25 +1,25 @@
-Rescrape merge — 2026-11-09 14:27:17
-New units: 18
-  + [Endless Spells] aethervoid pendulum
-  + [Endless Spells] chronomantic cogs
-  + [Endless Spells] quicksilver swords
-  + [Endless Spells] horrorghast
-  + [Endless Spells] lauchon the soulseeker
-  + [Endless Spells] soulscream bridge
-  + [Endless Spells] shards of valagharr
-  + [Endless Spells] krondspine incarnate of ghur
-  + [Endless Spells] malevolent maelstrom
-  + [Endless Spells] purple sun of shyish
-  + [Endless Spells] soulsnare shackles
-  + [Endless Spells] suffocating gravetide
-  + [Endless Spells] the burning head
-  + [Endless Spells] emerald lifeswarm
-  + [Endless Spells] ravenaks gnashing jaws
-  + [Endless Spells] geminids of uhlgysh
-  + [Endless Spells] prismatic palisade
-  + [Endless Spells] umbral spellportal
+Rescrape merge — 2026-12-06 22:45:44
+New units: 0
 Removed units: 0
-Changed units: 0
+Changed units: 18
+  ~ [Endless Spells] aethervoid pendulum: options_text
+  ~ [Endless Spells] chronomantic cogs: options_text
+  ~ [Endless Spells] quicksilver swords: options_text
+  ~ [Endless Spells] horrorghast: options_text
+  ~ [Endless Spells] lauchon the soulseeker: options_text
+  ~ [Endless Spells] soulscream bridge: options_text
+  ~ [Endless Spells] shards of valagharr: options_text
+  ~ [Endless Spells] krondspine incarnate of ghur: options_text
+  ~ [Endless Spells] malevolent maelstrom: options_text
+  ~ [Endless Spells] purple sun of shyish: options_text
+  ~ [Endless Spells] soulsnare shackles: options_text
+  ~ [Endless Spells] suffocating gravetide: options_text
+  ~ [Endless Spells] the burning head: options_text
+  ~ [Endless Spells] emerald lifeswarm: options_text
+  ~ [Endless Spells] ravenaks gnashing jaws: options_text
+  ~ [Endless Spells] geminids of uhlgysh: options_text
+  ~ [Endless Spells] prismatic palisade: options_text
+  ~ [Endless Spells] umbral spellportal: options_text
 faction_battle_traits: +0 -0 ~0
 faction_battle_formations: +0 -0 ~0
 faction_extra_rules: +0 -0 ~0
