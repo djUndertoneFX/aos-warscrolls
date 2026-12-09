@@ -1,3 +1,4 @@
+import { applyArmyOfRenown } from '../armyOfRenown';
 import React, { useState, useEffect, useCallback, useRef } from 'react';
 import ReactDOM from 'react-dom';
 import axios from 'axios';
@@ -627,7 +628,13 @@ function BattleFormationStage({ factionName, rules, battleFormation, setBattleFo
     if (!byName[gName]) { byName[gName] = { name: gName, sourceNote: item.source_note || null, items: [] }; groups.push(byName[gName]); }
     byName[gName].items.push(item);
   }
-  if (groups.length === 0) return <div className="ab-stage-empty">No Battle Formations found for {factionName}.</div>;
+  // Armies of Renown sit below the formations: picking one makes the list
+  // that AoR (its traits/artefacts/lores replace the faction's).
+  const aorGroups = (rules.armies_of_renown || []).map(a => ({
+    name: a.name, sourceNote: 'Army of Renown', aor: true,
+    items: [...a.traits, ...(a.roster_lines.length ? [{ name: 'ROSTER OPTIONS', timing: '', effect: a.roster_lines.join('\n'), bullets: '[]' }] : [])],
+  }));
+  if (groups.length === 0 && aorGroups.length === 0) return <div className="ab-stage-empty">No Battle Formations found for {factionName}.</div>;
 
   // Primary = core-battletome formations, always laid out in the book's
   // fixed 2x2 quadrant order. Additional = later-supplement formations
@@ -664,7 +671,22 @@ function BattleFormationStage({ factionName, rules, battleFormation, setBattleFo
           </div>
         </>
       )}
-      {filterSelected && visibleGroups.length === 0 && (
+      {(() => {
+        const shown = filterSelected ? aorGroups.filter(g => g.name === battleFormation) : aorGroups;
+        if (!shown.length) return null;
+        return (
+          <>
+            <div className="gw-formation-divider" />
+            <div className="ab-stage-subhead"><span>Armies of Renown</span></div>
+            <div className="ab-formation-list">
+              {shown.map((g, gi) => (
+                <FormationOption key={`aor-${gi}`} g={g} battleFormation={battleFormation} setBattleFormation={setBattleFormation} />
+              ))}
+            </div>
+          </>
+        );
+      })()}
+      {filterSelected && visibleGroups.length === 0 && !aorGroups.some(g => g.name === battleFormation) && (
         <div className="ab-stage-empty">No Battle Formation selected yet.</div>
       )}
     </>
@@ -855,7 +877,7 @@ function HeroAssignmentStage({ label, sectionKey, selectedHeroes, rulesCache, he
     );
   }
   const rows = selectedHeroes.map(hero => {
-    const rules = rulesCache[hero.faction_slug];
+    const rules = hero.faction_slug === primaryFaction && primaryRules ? primaryRules : rulesCache[hero.faction_slug];
     const options = rules ? dropScourge(applyPhaseKeyOverrides(rules[sectionKey] ?? [], sectionKey, hero.faction_slug), hideScourge) : null;
     const { core, additional } = options ? splitCoreAdditional(options, coreConfig?.[hero.faction_slug]) : { core: [], additional: [] };
     return { hero, rules, options, core, additional };
@@ -1856,14 +1878,17 @@ export default function ArmyBuilderPage({ headerCollapsed }) {
 
     // Heroes' Heroic Traits / Artefacts (the "• ..." lines under them).
     const importedAssignments = {};
+    let importRules = null;
     if (resolved.factionSlug) {
       let rules = null;
       try { rules = (await axios.get(`/api/faction-rules/${resolved.factionSlug}`)).data; } catch { /* none */ }
+      rules = applyArmyOfRenown(rules, parsed.formation);
+      importRules = rules;
       for (const mu of resolved.matched) {
         if (!mu.warscroll?.is_hero || !(mu.enhancements || []).length) continue;
         for (const e of mu.enhancements) {
           const known = ['heroic_traits', 'artefacts'].some(sec => (rules?.[sec] || []).some(o => looseKey(o.name) === looseKey(e)));
-          if (!known) skipped.push(`"${e}" on ${niceName(mu.warscroll.name)} isn't one of this faction's Heroic Traits or Artefacts.`);
+          if (!known) skipped.push(`"${e}" on ${niceName(mu.warscroll.name)} isn't one of ${rules?.activeArmyOfRenown ? `${rules.activeArmyOfRenown.name}'s` : "this faction's"} Heroic Traits or Artefacts.`);
           for (const sec of ['heroic_traits', 'artefacts']) {
             const hit = (rules?.[sec] || []).find(o => looseKey(o.name) === looseKey(e));
             if (hit) {
@@ -1887,7 +1912,8 @@ export default function ArmyBuilderPage({ headerCollapsed }) {
     };
     if (resolved.factionSlug) filled.push(`Faction: ${factionObj.faction}`);
     if (parsed.points) filled.push(`Points limit: ${parsed.points}`);
-    if (parsed.formation && parsed.armyOfRenown) filled.push(`Army of Renown: ${parsed.formation} (shown as the battle formation; its own rules aren't in the app yet)`);
+    if (parsed.formation && importRules?.activeArmyOfRenown) filled.push(`Army of Renown: ${importRules.activeArmyOfRenown.name}`);
+    else if (parsed.formation && parsed.armyOfRenown) filled.push(`Army of Renown: ${parsed.formation} (not found in this faction's Armies of Renown)`);
     else if (parsed.formation) filled.push(`Battle formation: ${parsed.formation}`);
     const unitCount = Object.values(resolved.roster).reduce((n, sel) => n + (sel.train || 0) + (sel.reinforce || 0), 0);
     filled.push(`${unitCount} units`);
@@ -2883,7 +2909,7 @@ export default function ArmyBuilderPage({ headerCollapsed }) {
                     label={s.label}
                     sectionKey={s.section}
                     primaryFaction={faction}
-                    primaryRules={faction ? rulesCache.current[faction] : null}
+                    primaryRules={faction ? applyArmyOfRenown(rulesCache.current[faction], battleFormation) : null}
                     hideScourge={hideScourgeOfGhyran}
                     selectedOptions={selectedOptions}
                     setSelectedOptions={setSelectedOptions}
@@ -2897,7 +2923,7 @@ export default function ArmyBuilderPage({ headerCollapsed }) {
                     heroAssignments={heroAssignments}
                     setHeroAssignments={setHeroAssignments}
                     primaryFaction={faction}
-                    primaryRules={faction ? rulesCache.current[faction] : null}
+                    primaryRules={faction ? applyArmyOfRenown(rulesCache.current[faction], battleFormation) : null}
                     selectedOptions={selectedOptions}
                     setSelectedOptions={setSelectedOptions}
                     hideScourge={hideScourgeOfGhyran}
@@ -2912,7 +2938,7 @@ export default function ArmyBuilderPage({ headerCollapsed }) {
           <div className="ab-split-right" style={{ flexBasis: `${rightPanePct}%` }}>
             <ArmyRosterModal
               heroAssignments={heroAssignments}
-              factionRules={faction ? rulesCache.current[faction] : null}
+              factionRules={faction ? applyArmyOfRenown(rulesCache.current[faction], battleFormation) : null}
               selectedOptions={selectedOptions}
               factionSlug={faction}
               inline
@@ -2987,7 +3013,7 @@ export default function ArmyBuilderPage({ headerCollapsed }) {
     {rosterDocOpen && (
       <ArmyRosterModal
               heroAssignments={heroAssignments}
-              factionRules={faction ? rulesCache.current[faction] : null}
+              factionRules={faction ? applyArmyOfRenown(rulesCache.current[faction], battleFormation) : null}
               selectedOptions={selectedOptions}
               factionSlug={faction}
         onClose={() => setRosterDocOpen(false)}

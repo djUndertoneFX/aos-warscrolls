@@ -1030,6 +1030,41 @@ app.get('/api/manifestation-lores', requireAuthOrPreview, (req, res) => {
   }
 });
 
+// Armies of Renown (AoS 4), scraped from each faction's Wahapedia page
+// (h2 sections with "ROSTER OPTIONS") into backend/data/armies-of-renown.json.
+// Served with the faction's rules; the Army Builder swaps in an AoR's
+// Heroic Traits / Artefacts / lores when the list's formation is that AoR.
+const AOR_SECTION_KEYS = {
+  'Battle Traits': 'traits', 'Heroic Traits': 'heroic_traits', 'Artefacts of Power': 'artefacts',
+  'Spell Lore': 'spell_lore', 'Prayer Lore': 'prayer_lore', 'Manifestation Lore': 'manifestation_lore',
+};
+let AOR_BY_FACTION = null;
+function armiesOfRenownFor(slug) {
+  if (!AOR_BY_FACTION) {
+    AOR_BY_FACTION = {};
+    try {
+      const raw = JSON.parse(require('fs').readFileSync(require('path').join(__dirname, 'data', 'armies-of-renown.json'), 'utf8'));
+      raw.forEach((aor, ai) => {
+        const entry = { name: aor.name, intro: aor.intro || '', roster_lines: aor.roster_lines || [], errata: aor.errata || null,
+          traits: [], heroic_traits: [], artefacts: [], spell_lore: [], prayer_lore: [], manifestation_lore: [], other: [] };
+        for (const [secName, rows] of Object.entries(aor.sections || {})) {
+          if (/^(warscrolls|faq)/i.test(secName)) continue;
+          const key = AOR_SECTION_KEYS[secName] || 'other';
+          rows.forEach((r, ri) => entry[key].push({
+            id: `aor-${ai}-${key}-${ri}`, section: key, name: r.name, timing: r.timing || '', declare: r.declare || '',
+            effect: r.effect || '', bullets: JSON.stringify(r.bullets || []), keywords: r.keywords || '',
+            lore_text: r.lore_text || null, casting_value: r.casting_value || null,
+            group_name: key === 'other' ? secName : null, source_note: `Army of Renown: ${aor.name}`,
+            formation_name: aor.name, phase_key: null,
+          }));
+        }
+        (AOR_BY_FACTION[aor.faction_slug] ||= []).push(entry);
+      });
+    } catch (e) { console.warn('[aor] could not load armies-of-renown.json:', e.message); }
+  }
+  return AOR_BY_FACTION[slug] || [];
+}
+
 // GET /api/faction-rules/:slug — all faction info slides for one faction
 app.get('/api/faction-rules/:slug', requireAuthOrPreview, (req, res) => {
   const db = getDb();
@@ -1060,6 +1095,7 @@ app.get('/api/faction-rules/:slug', requireAuthOrPreview, (req, res) => {
       // Scourge of Aqshy/Ghyran non-Hero enhancement table, or a battletome-
       // unique mechanic. See scrapeRules.js's findExtraSectionTitles.
       other:              bySection('other'),
+      armies_of_renown:   armiesOfRenownFor(slug),
     });
   } finally {
     db.close();
