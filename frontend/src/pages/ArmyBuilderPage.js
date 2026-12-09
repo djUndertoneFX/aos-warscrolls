@@ -1887,7 +1887,8 @@ export default function ArmyBuilderPage({ headerCollapsed }) {
     };
     if (resolved.factionSlug) filled.push(`Faction: ${factionObj.faction}`);
     if (parsed.points) filled.push(`Points limit: ${parsed.points}`);
-    if (parsed.formation) filled.push(`Battle formation: ${parsed.formation}`);
+    if (parsed.formation && parsed.armyOfRenown) filled.push(`Army of Renown: ${parsed.formation} (shown as the battle formation; its own rules aren't in the app yet)`);
+    else if (parsed.formation) filled.push(`Battle formation: ${parsed.formation}`);
     const unitCount = Object.values(resolved.roster).reduce((n, sel) => n + (sel.train || 0) + (sel.reinforce || 0), 0);
     filled.push(`${unitCount} units`);
     const allies = resolved.matched.filter(mu => mu.isAlly);

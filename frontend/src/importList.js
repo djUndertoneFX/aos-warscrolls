@@ -56,6 +56,13 @@ export function looseKey(s) {
 const BULLET_RE = /^[•·▪*•▪-]\s+(.*)$/;
 const UNIT_RE = /^(.+?)\s*\((\d+)\)\s*$/;
 const HEADER_RE = /^(.*?)\s*\((\d+)\s*points?\)\s*(?:[-–—]\s*(.*))?$/i;
+// The official Warhammer Age of Sigmar app writes "<name> 1970/2000 pts"
+// (points used / limit), or just "<name> 2000 pts".
+const APP_HEADER_RE = /^(.*?)\s+(?:(\d+)\s*\/\s*)?(\d+)\s*pts?\.?\s*$/i;
+// "-----" / "---" divider lines (the official app puts them between blocks).
+const DIVIDER_RE = /^[-=_–—~*]{2,}$/;
+// A battlepack named on its own line ("General's Handbook 2026-27").
+const BATTLEPACK_RE = /\b(general'?s handbook|battlepack|pitched battles?|path to glory|spearhead|first blood)\b/i;
 const REGIMENT_RE = /^(General'?s Regiment|Regiment\s*\d*|Auxiliar\w*(?:\s+Units)?|Terrain|Faction Terrain)\s*:?\s*$/i;
 const FOOTER_RE = /^(created with|data version|exported|https?:)/i;
 const META_RE = /^([A-Za-z][A-Za-z ]*):\s*(.*)$/;
@@ -114,10 +121,15 @@ export function parseArmyList(text) {
   // ── Header: "<name> (<n> points) - <battlepack>"
   nextContent();
   const header = HEADER_RE.exec(lines[i]?.trim() || '');
+  const appHeader = !header && APP_HEADER_RE.exec(lines[i]?.trim() || '');
   if (header) {
     out.listName = normalizeName(header[1]);
     out.points = parseInt(header[2], 10);
     out.battlepack = normalizeName(header[3] || '');
+    i++;
+  } else if (appHeader) {
+    out.listName = normalizeName(appHeader[1]);
+    out.points = parseInt(appHeader[3], 10);   // the limit, not the points used
     i++;
   } else {
     out.warnings.push('No "<name> (N points)" header line found — list name and points limit were not set.');
@@ -128,12 +140,22 @@ export function parseArmyList(text) {
   nextContent();
   while (i < lines.length) {
     const line = lines[i].trim();
-    if (!line) { i++; continue; }
+    if (!line || DIVIDER_RE.test(line)) { i++; continue; }
     if (REGIMENT_RE.test(line) || /^arcane tome\b/i.test(line) || BULLET_RE.test(line) || UNIT_RE.test(line)) break;
     if (TACTICS_RE.test(line) || LORE_RE.test(line) || TERRAIN_RE.test(line)) break;
     const meta = META_RE.exec(line);
     if (meta) {
       out.meta[meta[1].trim()] = meta[2].trim();
+    } else if (!out.faction && line.includes('|')) {
+      // Official app: "Gloomspite Gitz | Droggz's Gitmob" — faction, then
+      // its battle formation (or Army of Renown).
+      const [fac, ...rest] = line.split('|');
+      out.faction = normalizeName(fac);
+      if (!out.formation && rest.join('|').trim()) out.formation = normalizeName(rest.join('|'));
+    } else if (/^army of renown$/i.test(line)) {
+      out.armyOfRenown = out.formation || true;
+    } else if (BATTLEPACK_RE.test(line) && !out.battlepack) {
+      out.battlepack = normalizeName(line);
     } else if (!out.faction) {
       out.faction = normalizeName(line);
     } else if (!out.formation) {
@@ -160,7 +182,8 @@ export function parseArmyList(text) {
 
   for (; i < lines.length; i++) {
     const line = lines[i].trim();
-    if (!line || FOOTER_RE.test(line)) continue;
+    if (!line || FOOTER_RE.test(line) || DIVIDER_RE.test(line)) continue;
+    if (/^app:\s*v/i.test(line)) continue;   // official app's version footer
 
     const bullet = BULLET_RE.exec(line);
     if (bullet) {
