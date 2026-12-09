@@ -195,12 +195,33 @@ function niceName(n) {
 // roster's Notes column.
 function heroEnhancementList(key, heroAssignments) {
   const a = key && heroAssignments ? heroAssignments[key.split(':')[0]] : null;
-  return a ? ['heroic_traits', 'artefacts'].map(k => a[k]).filter(Boolean) : [];
+  return a ? ['heroic_traits', 'artefacts'].map(k => enhancementLabel(a, k)).filter(Boolean) : [];
+}
+// Title-case the enhancement name but leave a picked option as written.
+function niceEnhancement(label) {
+  const m = /^(.*?) \((.*)\)$/.exec(label);
+  return m ? `${niceName(m[1])} (${m[2]})` : niceName(label);
+}
+// Enhancements that say "Pick 1 of the following" (e.g. Hunter of Souls)
+// list their options as bullets; the Hero's pick is saved beside the
+// enhancement as heroAssignments[heroId][`${sectionKey}_choice`].
+function enhancementChoices(ab) {
+  if (!ab || !/pick (?:1|one) of the following/i.test(ab.effect || '')) return null;
+  const bullets = Array.isArray(ab.bullets) ? ab.bullets : parseBullets(ab.bullets);
+  const list = bullets.map(b => (typeof b === 'string' ? b : b?.text || b?.name || '')).map(t => t.trim()).filter(Boolean);
+  return list.length ? list : null;
+}
+// "Hunter of Souls (Anti-INFANTRY (+1 Rend))" when a pick is saved.
+function enhancementLabel(a, sectionKey) {
+  const name = a?.[sectionKey];
+  if (!name) return '';
+  const choice = a[`${sectionKey}_choice`];
+  return choice ? `${name} (${choice})` : name;
 }
 // The Notes column, one entry per line on the sheet: "Reinforced", then the
 // Hero's trait and artefact.
 function instanceNoteLines(key, heroAssignments) {
-  return [instanceReinforced(key) ? 'Reinforced' : '', ...heroEnhancementList(key, heroAssignments).map(niceName)].filter(Boolean);
+  return [instanceReinforced(key) ? 'Reinforced' : '', ...heroEnhancementList(key, heroAssignments).map(niceEnhancement)].filter(Boolean);
 }
 function instanceNotes(key, heroAssignments) {
   return instanceNoteLines(key, heroAssignments).join('; ');
@@ -377,7 +398,7 @@ export function ArmyRosterPreviewSheets({ data, listName, factionName, unitsById
   const enhancementsFor = key => {
     const unitId = key ? key.split(':')[0] : null;
     const a = unitId ? data?.heroAssignments?.[unitId] : null;
-    return a ? ['heroic_traits', 'artefacts'].map(k => a[k]).filter(Boolean).join(', ') : '';
+    return a ? ['heroic_traits', 'artefacts'].map(k => enhancementLabel(a, k)).filter(Boolean).join(', ') : '';
   };
   const row = (key, top) => {
     if (!key) return null;
@@ -867,7 +888,7 @@ function HeroAssignmentStage({ label, sectionKey, selectedHeroes, rulesCache, he
                 const name = e.dataTransfer.getData('text/plain');
                 const match = options?.find(o => o.name === name);
                 if (!match) return;
-                setHeroAssignments(prev => ({ ...prev, [hero.id]: { ...prev[hero.id], [sectionKey]: match.name } }));
+                setHeroAssignments(prev => ({ ...prev, [hero.id]: { ...prev[hero.id], [sectionKey]: match.name, [`${sectionKey}_choice`]: prev[hero.id]?.[sectionKey] === match.name ? prev[hero.id]?.[`${sectionKey}_choice`] ?? '' : '' } }));
               }}
             >
               <div className="ab-hero-assign-head">
@@ -881,7 +902,7 @@ function HeroAssignmentStage({ label, sectionKey, selectedHeroes, rulesCache, he
                     value={current}
                     onChange={e => {
                       const val = e.target.value;
-                      setHeroAssignments(prev => ({ ...prev, [hero.id]: { ...prev[hero.id], [sectionKey]: val } }));
+                      setHeroAssignments(prev => ({ ...prev, [hero.id]: { ...prev[hero.id], [sectionKey]: val, [`${sectionKey}_choice`]: '' } }));
                     }}
                   >
                     <option value="">— None —</option>
@@ -894,6 +915,22 @@ function HeroAssignmentStage({ label, sectionKey, selectedHeroes, rulesCache, he
               {currentAb && (
                 <AbilityCard ab={{ ...currentAb, bullets: parseBullets(currentAb.bullets) }} keywords={[]} />
               )}
+              {currentAb && enhancementChoices(currentAb) && (() => {
+                const chosen = heroAssignments[hero.id]?.[`${sectionKey}_choice`] ?? '';
+                return (
+                  <div className="ptg-anti-x-picker ab-enh-choice-picker">
+                    <span className="ab-enh-choice-label">Option:</span>
+                    {enhancementChoices(currentAb).map(c => (
+                      <button
+                        key={c}
+                        type="button"
+                        className={`ptg-anti-x-picker-btn${chosen === c ? ' ptg-anti-x-picker-btn-selected' : ''}`}
+                        onClick={() => setHeroAssignments(prev => ({ ...prev, [hero.id]: { ...prev[hero.id], [`${sectionKey}_choice`]: chosen === c ? '' : c } }))}
+                      >{c}</button>
+                    ))}
+                  </div>
+                );
+              })()}
             </div>
           );
         })}

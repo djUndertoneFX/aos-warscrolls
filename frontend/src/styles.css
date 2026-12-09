@@ -7625,3 +7625,7 @@ textarea.ptg-doc-overlay-input {
 .gw-alt-rules-btn { padding: 0.2rem 0.65rem; border-radius: 999px; border: 1px solid var(--gold, #c9a227); background: transparent; color: inherit; cursor: pointer; font-size: 0.78rem; }
 .gw-alt-rules-btn.active { background: var(--gold, #c9a227); color: #1a1a1a; font-weight: 600; }
 .gw-alt-rules-src { color: var(--text-dim, #999); font-size: 0.72rem; text-decoration: underline; }
+
+/* Army Builder: option pick for "Pick 1 of the following" enhancements (Hunter of Souls) */
+.ab-enh-choice-picker { align-items: center; margin-top: 0.4rem; }
+.ab-enh-choice-label { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; opacity: 0.75; margin-right: 0.2rem; }

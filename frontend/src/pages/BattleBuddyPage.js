@@ -375,7 +375,8 @@ function ArmyListSource({ side, state, setState, factionRules }) {
           const name = assign?.[key];
           if (!name) continue;
           const unit = units.find(u => String(u.id) === String(heroId));
-          if (unit) map[name.toUpperCase()] = unit.name;
+          const choice = assign?.[`${key}_choice`];
+          if (unit) map[name.toUpperCase()] = choice ? `${unit.name} — ${choice}` : unit.name;
         }
         return map;
       };

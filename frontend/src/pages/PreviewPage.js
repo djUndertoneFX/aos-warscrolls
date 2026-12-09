@@ -131,7 +131,7 @@ export default function PreviewPage() {
   // Army list: a Hero's chosen Heroic Trait / Artefact, by warscroll id.
   const armyEnhancementsFor = id => {
     const a = share?.data?.heroAssignments?.[id];
-    return a ? ['heroic_traits', 'artefacts'].map(k => a[k]).filter(Boolean).join(', ') : '';
+    return a ? ['heroic_traits', 'artefacts'].map(k => (a[k] && a[`${k}_choice`] ? `${a[k]} (${a[`${k}_choice`]})` : a[k])).filter(Boolean).join(', ') : '';
   };
 
   // Every unit named anywhere on the sheets, mapped to its warscroll, so a
