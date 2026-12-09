@@ -73,6 +73,9 @@ syncBundledImages();
 // Seasonal/title prefixes prepended to unit names — strip these to find the base unit image
 const TITLE_PREFIXES = [
   'Scourge of Aqshy',
+  // Army of Renown copies of other factions' units (same models/picture).
+  'Legion of the First Prince',
+  'Allies of the Free Cities',
 ];
 
 // Convert a unit name to a stable filename slug (survives re-scrapes)
