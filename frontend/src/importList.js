@@ -339,7 +339,14 @@ export function resolveArmyList(parsed, factions, warscrolls) {
     sel.train += 1;
     roster[id] = sel;
     if (!rosterOrder.includes(id)) rosterOrder.push(id);
-    matched.push({ name: lu.name, warscroll: w, regiment: lu.heading || 'Faction Terrain', isAlly: false, enhancements: [] });
+    // Same shape as a unit parsed under a regiment, so nothing downstream has
+    // to special-case an entry that came in without points or options.
+    matched.push({
+      name: lu.name, points: 0, warscroll: w, regiment: lu.heading || 'Faction Terrain', isAlly: false,
+      isTerrain: !!w.is_terrain || lu.heading === 'Faction Terrain',
+      isAnvilHero: false, general: false, reinforced: false,
+      modelOptions: [], path: null, pathAbilities: [], enhancements: [],
+    });
   }
 
   return { factionSlug, roster, rosterOrder, matched, unmatched };

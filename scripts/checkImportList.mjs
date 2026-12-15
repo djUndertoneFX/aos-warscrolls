@@ -21,7 +21,7 @@ const factions = q('SELECT DISTINCT faction, faction_slug, grand_alliance FROM w
 const slug = factions.find(f => f.faction.toLowerCase() === parsed.faction.toLowerCase())?.faction_slug;
 const alliance = factions.find(f => f.faction_slug === slug)?.grand_alliance;
 const warscrolls = alliance
-  ? q(`SELECT id, name, points, is_hero, unit_size, faction_slug FROM warscrolls WHERE faction_slug IN (SELECT DISTINCT faction_slug FROM warscrolls WHERE grand_alliance = '${alliance}')`)
+  ? q(`SELECT id, name, points, is_hero, is_terrain, unit_size, faction_slug FROM warscrolls WHERE faction_slug IN (SELECT DISTINCT faction_slug FROM warscrolls WHERE grand_alliance = '${alliance}')`)
   : [];
 
 console.log('── parsed ──');

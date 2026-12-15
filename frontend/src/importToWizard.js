@@ -84,8 +84,23 @@ export function buildWizardState(parsed, resolved, ctx = {}) {
   }
 
   // ── Starting units ────────────────────────────────────────────────────
-  state.startingUnits = resolved.roster;
-  const unitCount = Object.values(resolved.roster).reduce((n, s) => n + (s.train || 0) + (s.reinforce || 0), 0);
+  // Faction Terrain isn't a starting unit: it has its own step, stored as
+  // { id, name } plus an Auxiliary Units row tagged terrainId (the same two
+  // things the wizard's Select Faction Terrain step writes).
+  const terrain = resolved.matched.find(m => m.isTerrain);
+  const terrainIds = new Set(resolved.matched.filter(m => m.isTerrain).map(m => String(m.warscroll.id)));
+  state.startingUnits = Object.fromEntries(Object.entries(resolved.roster).filter(([id]) => !terrainIds.has(id)));
+  if (terrain) {
+    const t = terrain.warscroll;
+    const name = titleCase(t.name);
+    state.factionTerrain = { id: t.id, name };
+    state.auxUnits = [{
+      id: `terrain-${t.id}`, terrainId: t.id, name, size: '1', notes: 'Faction Terrain',
+      points: t.points && t.points !== '0' ? String(t.points) : '0',
+    }];
+    report.filled.push(`Faction terrain: ${name}`);
+  }
+  const unitCount = Object.values(state.startingUnits).reduce((n, s) => n + (s.train || 0) + (s.reinforce || 0), 0);
   if (unitCount) report.filled.push(`${unitCount} starting units`);
 
   // Units from elsewhere in the Grand Alliance go into the step's ally
@@ -109,7 +124,7 @@ export function buildWizardState(parsed, resolved, ctx = {}) {
   const oobUnits = [];
   const anvilHero = resolved.matched.find(m => m.anvil);
   for (const m of resolved.matched) {
-    if (m.anvil) continue;
+    if (m.anvil || m.isTerrain) continue;
     const displayName = titleCase(m.warscroll.name);
     oobUnits.push({
       id: uid('su'),
