@@ -284,7 +284,7 @@ function applyUnitOption(unit, value) {
  * @param {object} parsed     result of parseArmyList
  * @param {Array}  factions   [{faction, faction_slug, grand_alliance}]
  * @param {Array}  warscrolls the candidate warscrolls to match units against
- * @returns {object} { factionSlug, roster, rosterOrder, matched, unmatched }
+ * @returns {object} { factionSlug, roster, rosterOrder, matched, unmatched, guesses }
  *   roster is the {warscrollId: {train, reinforce}} shape the Army Builder
  *   and the Path to Glory starting-units step both already use.
  */
@@ -310,14 +310,24 @@ export function resolveArmyList(parsed, factions, warscrolls) {
   const rosterOrder = [];
   const matched = [];
   const unmatched = [];
+  const guesses = [];   // one line per unit whose variant was inferred from its points
 
   for (const reg of parsed.regiments) {
     for (const unit of reg.units) {
       if (unit.isAnvilHero) { matched.push({ ...unit, warscroll: null, anvil: true, regiment: reg.label }); continue; }
-      const w = byName.get(nameKey(unit.name))
+      let w = byName.get(nameKey(unit.name))
         || byLoose.get(looseKey(unit.name))
         || fuzzyUnit(unit.name, byName, byLoose);
-      if (!w) { unmatched.push(unit); continue; }
+      if (!w) {
+        const guess = variantByPoints(unit, byLoose, factionSlug);
+        if (guess?.warscroll) {
+          w = guess.warscroll;
+          guesses.push(`"${unit.name}" (${unit.points}pts) could be ${guess.options.join(' or ')} — picked "${w.name}" by its points.`);
+        } else {
+          unmatched.push(guess ? { ...unit, options: guess.options } : unit);
+          continue;
+        }
+      }
       const id = String(w.id);
       // The same warscroll can appear in more than one regiment; the
       // roster map counts them together the way the UI's steppers do.
@@ -349,7 +359,7 @@ export function resolveArmyList(parsed, factions, warscrolls) {
     });
   }
 
-  return { factionSlug, roster, rosterOrder, matched, unmatched };
+  return { factionSlug, roster, rosterOrder, matched, unmatched, guesses };
 }
 
 function matchFaction(name, factions) {
@@ -371,4 +381,30 @@ function fuzzyUnit(name, byName, byLoose) {
   if (stripped !== k && byLoose.has(stripped)) return byLoose.get(stripped);
   const candidates = [...byLoose.keys()].filter(key => key.startsWith(k) || k.startsWith(key));
   return candidates.length === 1 ? byLoose.get(candidates[0]) : null;
+}
+
+// Some kits are one name in New Recruit but one warscroll per weapon option
+// here ("Hunters of Huanchi" → "... with dartpipes" 80 / "... with starstone
+// bolas" 90). The list's points say which one was meant: an exact match wins,
+// otherwise the closest "with ..." variant (our points can lag an update).
+// A reinforced unit is listed at double its warscroll's points. If the
+// variants tie, the points say nothing, so only their names are returned.
+function variantByPoints(unit, byLoose, factionSlug) {
+  const k = looseKey(unit.name);
+  let variants = [...byLoose].filter(([key]) => key.startsWith(`${k} `)).map(([key, w]) => ({ key, w }));
+  const own = variants.filter(v => v.w.faction_slug === factionSlug);
+  if (own.length) variants = own;
+  if (!k || !variants.length) return null;
+  const options = list => list.map(v => `"${v.w.name}" (${v.w.points || '?'})`);
+  const each = unit.points / (unit.reinforced ? 2 : 1);
+  const gap = v => Math.abs((parseInt(v.w.points, 10) || 0) - each);
+
+  const exact = variants.filter(v => gap(v) === 0);
+  if (exact.length === 1) return { warscroll: exact[0].w, options: options(variants) };
+
+  const weapons = variants.filter(v => v.key.startsWith(`${k} with `));
+  if (!weapons.length) return null;
+  const best = Math.min(...weapons.map(gap));
+  const closest = weapons.filter(v => gap(v) === best);
+  return { warscroll: closest.length === 1 ? closest[0].w : null, options: options(weapons) };
 }

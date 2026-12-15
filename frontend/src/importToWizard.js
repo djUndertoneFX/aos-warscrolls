@@ -115,8 +115,9 @@ export function buildWizardState(parsed, resolved, ctx = {}) {
     const names = [...new Set(allies.map(a => a.warscroll.faction_slug))].join(', ');
     report.filled.push(`${allies.length} Grand Alliance ally unit(s) from ${names}`);
   }
+  report.skipped.push(...(resolved.guesses || []));
   for (const u of resolved.unmatched) {
-    report.skipped.push(u.loose ? `Ignored unrecognised line: "${u.name}"` : `No warscroll matched "${u.name}" (${u.points}pts) — add it by hand in step 6.`);
+    report.skipped.push(u.loose ? `Ignored unrecognised line: "${u.name}"` : `No warscroll matched "${u.name}" (${u.points}pts)${u.options ? ` — it could be ${u.options.join(' or ')}` : ''} — add it by hand in step 6.`);
   }
 
   // ── Order of Battle rows, one per unit the list names ─────────────────
@@ -144,11 +145,13 @@ export function buildWizardState(parsed, resolved, ctx = {}) {
 
   // ── Regiments, in the order the list laid them out ─────────────────────
   const regiments = [];
+  const placed = new Set();   // same-named units in one regiment can be different warscrolls
   for (const reg of parsed.regiments) {
     const units = [];
     for (const u of reg.units) {
-      const m = resolved.matched.find(x => x.name === u.name && x.regiment === reg.label);
+      const m = resolved.matched.find(x => x.name === u.name && x.regiment === reg.label && !placed.has(x));
       if (!m) continue;
+      placed.add(m);
       const row = m.anvil ? null : oobUnits.find(o => o.sourceUnitId === String(m.warscroll.id) && !units.some(x => x.id === o.id));
       units.push({
         id: uid('ru'),

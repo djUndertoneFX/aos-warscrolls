@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useCallback, useRef } from 'react';
 import ReactDOM from 'react-dom';
 import axios from 'axios';
+import { useNavigate } from 'react-router-dom';
 import { MobileFilters, standardFilterChips, useIsPhone } from '../phone';
 import WarscrollGW from '../components/WarscrollGW';
 import ImageLightbox, { nameSlug } from '../components/ImageLightbox';
@@ -380,6 +381,7 @@ export default function PathToGloryPage({ headerCollapsed }) {
   };
   const lastOwnSaved = useRef(null);
   const ownSaveTimer = useRef(null);
+  const ownPendingSnap = useRef(null); // queued by the debounce, not sent yet
   // Saves run one at a time, so a change made while the roster is still
   // being created is PUT to it afterwards instead of creating a second one.
   const ownSaveChain = useRef(Promise.resolve());
@@ -411,7 +413,9 @@ export default function PathToGloryPage({ headerCollapsed }) {
     if (currentRosterRef.current == null && !snap.campaign && !snap.selectedFaction && !snap.warlordName && !snap.armyName) return;
     if (JSON.stringify(snap) === lastOwnSaved.current) return;
     if (ownSaveTimer.current) clearTimeout(ownSaveTimer.current);
+    ownPendingSnap.current = snap;
     ownSaveTimer.current = setTimeout(() => {
+      ownPendingSnap.current = null;
       ownSaveChain.current = ownSaveChain.current.then(() => saveOwnSnapshot(snap));
     }, 800);
   };
@@ -421,6 +425,7 @@ export default function PathToGloryPage({ headerCollapsed }) {
     try {
       const res = await axios.get(`/api/ptg-rosters/${id}`);
       if (ownSaveTimer.current) clearTimeout(ownSaveTimer.current);
+      ownPendingSnap.current = null;
       localStorage.setItem(RECRUIT_WIZARD_KEY, JSON.stringify(res.data.data));
       setCurrentRoster(res.data.id ?? id);
       lastOwnSaved.current = JSON.stringify(res.data.data);
@@ -463,6 +468,7 @@ export default function PathToGloryPage({ headerCollapsed }) {
         // The roster open in Recruit Your Forces is gone — clear the wizard
         // too, or its next autosave would bring it straight back.
         if (ownSaveTimer.current) clearTimeout(ownSaveTimer.current);
+        ownPendingSnap.current = null;
         setCurrentRoster(null);
         lastOwnSaved.current = null;
         localStorage.removeItem(RECRUIT_WIZARD_KEY);
@@ -524,29 +530,55 @@ export default function PathToGloryPage({ headerCollapsed }) {
   // wizard reports a snapshot on mount too; identical snapshots are skipped.
   const lastEnemySaved = useRef((() => { try { return localStorage.getItem(ENEMY_WIZARD_KEY); } catch { return null; } })());
   const enemySaveTimer = useRef(null);
+  const enemyPendingSave = useRef(null); // queued by the debounce, not sent yet
   const handleEnemySnapshot = (snap) => {
     if (!enemyRoster) return;
     const json = JSON.stringify(snap);
     if (json === lastEnemySaved.current) return;
     if (enemySaveTimer.current) clearTimeout(enemySaveTimer.current);
     const target = enemyRoster;
-    enemySaveTimer.current = setTimeout(() => {
+    const save = () => {
+      enemyPendingSave.current = null;
       const slug = rosterFactionSlug(snap) || target.faction_slug || null;
       const factionObj = factions.find(f => f.faction_slug === slug);
       // No `name` in the body: the PUT is a partial update, and a snapshot
       // queued before a rename would otherwise write the old name back.
-      axios.put(`/api/ptg-rosters/${target.id}`, {
+      return axios.put(`/api/ptg-rosters/${target.id}`, {
         faction_slug: slug, faction_name: factionObj ? factionObj.faction : null, data: snap,
       }).then(() => { lastEnemySaved.current = json; fetchPtgRosters(); })
         .catch(() => {});
-    }, 800);
+    };
+    enemyPendingSave.current = save;
+    enemySaveTimer.current = setTimeout(save, 800);
   };
   useEffect(() => () => { if (enemySaveTimer.current) clearTimeout(enemySaveTimer.current); }, []);
 
-  const handleFaceThyEnemies = () => {
-    // Re-fetch so edits made on another device show up; fall back to the
-    // local copy if the server can't be reached.
-    if (enemyRoster) { loadEnemyRoster(enemyRoster.id).then(r => { if (!r) openEnemyWizard(); }); return; }
+  // Both armies side by side: hands your current roster and the enemy's to
+  // Battle Buddy, which opens on their warscrolls. (Editing the enemy's build
+  // is under the Enemy Roster dropdown.)
+  const navigate = useNavigate();
+  const handleFaceThyEnemies = async () => {
+    if (enemyRoster) {
+      // Send any edit still waiting on the autosave debounce first.
+      if (ownPendingSnap.current) {
+        clearTimeout(ownSaveTimer.current);
+        const snap = ownPendingSnap.current;
+        ownPendingSnap.current = null;
+        ownSaveChain.current = ownSaveChain.current.then(() => saveOwnSnapshot(snap));
+      }
+      if (enemyPendingSave.current) { clearTimeout(enemySaveTimer.current); await enemyPendingSave.current(); }
+      await ownSaveChain.current;
+      // The open roster is remembered per browser; on a new device fall back
+      // to your only other roster, else Battle Buddy asks you to pick.
+      const isEnemy = id => String(id) === String(enemyRoster.id);
+      let own = currentRosterRef.current;
+      if (own == null || isEnemy(own)) {
+        const others = ptgRosters.filter(r => !isEnemy(r.id));
+        own = others.length === 1 ? others[0].id : null;
+      }
+      navigate(`/battle-buddy?${own != null ? `ptg=${own}&` : ''}enemy=${enemyRoster.id}`);
+      return;
+    }
     setPtgView('battle');
     setShareMsg({ text: 'No enemy yet — pick one from Enemy Roster, start one from scratch there, or open a share link from your opponent.' });
   };
@@ -642,6 +674,7 @@ export default function PathToGloryPage({ headerCollapsed }) {
   const handleStartFromScratch = async () => {
     if (!await confirm('Start a new roster from scratch? Your current one stays saved in My Roster.', { confirmLabel: 'Start new' })) return;
     if (ownSaveTimer.current) clearTimeout(ownSaveTimer.current);
+    ownPendingSnap.current = null;
     await ownSaveChain.current;
     setCurrentRoster(null);
     lastOwnSaved.current = null;
@@ -714,6 +747,7 @@ export default function PathToGloryPage({ headerCollapsed }) {
       return { ...report, filled: [`Saved as roster "${name}" (#${created.id}) and set as your enemy`, ...report.filled] };
     }
     if (ownSaveTimer.current) clearTimeout(ownSaveTimer.current);
+    ownPendingSnap.current = null;
     localStorage.setItem(RECRUIT_WIZARD_KEY, JSON.stringify(state));
     setCurrentRoster(created.id);
     lastOwnSaved.current = JSON.stringify(state);
@@ -1231,7 +1265,7 @@ export default function PathToGloryPage({ headerCollapsed }) {
           </div>
           <div className="ptg-stagger-item">
             <button className={`ptg-action-btn${ptgView === 'battle' ? ' ptg-action-active' : ''}`} onClick={handleFaceThyEnemies}
-              title={enemyRoster ? `Open your enemy: ${enemyRoster.name}` : 'Pick an Enemy Roster first'}>
+              title={enemyRoster ? `See both armies: yours vs ${enemyRoster.name}` : 'Pick an Enemy Roster first'}>
               Face Thy Enemies
             </button>
           </div>

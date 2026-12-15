@@ -496,6 +496,79 @@ function SpearheadSource({ side, state, setState, factionRules }) {
 }
 
 // ── Path to Glory source ────────────────────────────────────────────────────
+// A saved Path to Glory roster as a Battle Buddy side (units, faction,
+// formation, picks). Shared by the Path to Glory source list and by "Face Thy
+// Enemies", which opens both rosters at once.
+async function loadPtgSide(id) {
+  const { data: full } = await axios.get(`/api/ptg-rosters/${id}`);
+  const blob = full.data || {};
+  const factionSlug = blob.faction || blob.selectedFaction || full.faction_slug || null;
+
+  // The roster's Starting Units map is the only place the wizard keeps
+  // real warscroll ids — `regiments[].units[]` and `auxUnits[]` are the
+  // printed Army Roster's own free-text rows ({id, name, size, notes,
+  // points}), where `id` is a row id with nothing to do with a
+  // warscroll. Reading those as warscroll ids is why a saved Path to
+  // Glory roster used to load here with no units in it at all.
+  const unitIds = Object.entries(blob.startingUnits || {})
+    .filter(([, sel]) => ((sel?.train || 0) + (sel?.reinforce || 0)) > 0)
+    .map(([warscrollId]) => warscrollId);
+  // Faction terrain (its own wizard step) is kept by warscroll id too.
+  if (blob.factionTerrain?.id && !unitIds.includes(String(blob.factionTerrain.id))) unitIds.push(String(blob.factionTerrain.id));
+  let units = [];
+  if (unitIds.length > 0) {
+    const { data: uData } = await axios.get(`/api/warscrolls?ids=${unitIds.join(',')}&pageSize=300&sortBy=faction`);
+    units = uData.data || [];
+  }
+
+  // Anything typed straight onto the Army Roster (or saved before the
+  // Starting Units step existed) has only a name to go on — match those
+  // back against the faction's warscrolls so a hand-built roster still
+  // brings its units across.
+  const haveNames = new Set(units.map(u => (u.name || '').trim().toLowerCase()));
+  const rosterNames = [
+    ...(blob.regiments || []).flatMap(r => (r.units || []).map(u => (u?.name || '').trim())),
+    ...(blob.auxUnits || []).map(u => (u?.name || '').trim()),
+  ].filter(Boolean);
+  const missing = [...new Set(rosterNames.map(n => n.toLowerCase()))].filter(n => !haveNames.has(n));
+  if (missing.length > 0 && factionSlug) {
+    try {
+      const { data: fData } = await axios.get(`/api/warscrolls?faction=${factionSlug}&pageSize=9999`);
+      const byName = new Map((fData.data || []).map(u => [(u.name || '').trim().toLowerCase(), u]));
+      for (const n of missing) {
+        const match = byName.get(n);
+        if (match && !units.some(u => u.id === match.id)) units.push(match);
+      }
+    } catch { /* a name we can't resolve just doesn't appear — not fatal */ }
+  }
+  // Summon spells picked on the Lores step bring their manifestations (an
+  // imported list keeps its whole Arcane Tome in spellLore).
+  for (const m of await manifestationWarscrolls([...(blob.manifestationLore || []), ...(blob.spellLore || [])])) {
+    if (!units.some(u => u.id === m.id)) units.push(m);
+  }
+  const selection = {
+    heroic_traits: [],
+    // warlordEnhancements/warlordPathAbility are free-text fields on the
+    // printed roster (not structured picks from the faction-rules DB —
+    // there's no real "Path Ability" table to match against), so they
+    // can't be name-matched into rules.artefacts like the lores below.
+    // Surfaced separately as plain text under their own sub-heading.
+    artefacts: (blob.warlordEnhancements || '').split(',').map(s => s.trim()).filter(Boolean),
+    pathAbilityText: blob.warlordPathAbility || '',
+    spell_lore: (blob.spellLore || []).filter(Boolean),
+    prayer_lore: (blob.prayerLore || []).filter(Boolean),
+    manifestation_lore: (blob.manifestationLore || []).filter(Boolean),
+  };
+  return {
+    units,
+    factionSlug,
+    factionName: full.faction_name || null,
+    battleFormation: blob.battleFormation || null,
+    selection,
+    loadedRosterId: id,
+  };
+}
+
 function PathToGlorySource({ side, state, setState, factionRules }) {
   const [rosters, setRosters] = useState(null);
   const [loadingId, setLoadingId] = useState(null);
@@ -505,73 +578,9 @@ function PathToGlorySource({ side, state, setState, factionRules }) {
     setLoadingId(id);
     setState(s => ({ ...s, loading: true, error: null }));
     try {
-      const { data: full } = await axios.get(`/api/ptg-rosters/${id}`);
-      const blob = full.data || {};
-      const factionSlug = blob.faction || blob.selectedFaction || full.faction_slug || null;
-
-      // The roster's Starting Units map is the only place the wizard keeps
-      // real warscroll ids — `regiments[].units[]` and `auxUnits[]` are the
-      // printed Army Roster's own free-text rows ({id, name, size, notes,
-      // points}), where `id` is a row id with nothing to do with a
-      // warscroll. Reading those as warscroll ids is why a saved Path to
-      // Glory roster used to load here with no units in it at all.
-      const unitIds = Object.entries(blob.startingUnits || {})
-        .filter(([, sel]) => ((sel?.train || 0) + (sel?.reinforce || 0)) > 0)
-        .map(([warscrollId]) => warscrollId);
-      // Faction terrain (its own wizard step) is kept by warscroll id too.
-      if (blob.factionTerrain?.id && !unitIds.includes(String(blob.factionTerrain.id))) unitIds.push(String(blob.factionTerrain.id));
-      let units = [];
-      if (unitIds.length > 0) {
-        const { data: uData } = await axios.get(`/api/warscrolls?ids=${unitIds.join(',')}&pageSize=300&sortBy=faction`);
-        units = uData.data || [];
-      }
-
-      // Anything typed straight onto the Army Roster (or saved before the
-      // Starting Units step existed) has only a name to go on — match those
-      // back against the faction's warscrolls so a hand-built roster still
-      // brings its units across.
-      const haveNames = new Set(units.map(u => (u.name || '').trim().toLowerCase()));
-      const rosterNames = [
-        ...(blob.regiments || []).flatMap(r => (r.units || []).map(u => (u?.name || '').trim())),
-        ...(blob.auxUnits || []).map(u => (u?.name || '').trim()),
-      ].filter(Boolean);
-      const missing = [...new Set(rosterNames.map(n => n.toLowerCase()))].filter(n => !haveNames.has(n));
-      if (missing.length > 0 && factionSlug) {
-        try {
-          const { data: fData } = await axios.get(`/api/warscrolls?faction=${factionSlug}&pageSize=9999`);
-          const byName = new Map((fData.data || []).map(u => [(u.name || '').trim().toLowerCase(), u]));
-          for (const n of missing) {
-            const match = byName.get(n);
-            if (match && !units.some(u => u.id === match.id)) units.push(match);
-          }
-        } catch { /* a name we can't resolve just doesn't appear — not fatal */ }
-      }
-      // Summon spells picked on the Lores step bring their manifestations.
-      for (const m of await manifestationWarscrolls(blob.manifestationLore || [])) {
-        if (!units.some(u => u.id === m.id)) units.push(m);
-      }
-      const selection = {
-        heroic_traits: [],
-        // warlordEnhancements/warlordPathAbility are free-text fields on the
-        // printed roster (not structured picks from the faction-rules DB —
-        // there's no real "Path Ability" table to match against), so they
-        // can't be name-matched into rules.artefacts like the lores below.
-        // Surfaced separately as plain text under their own sub-heading.
-        artefacts: (blob.warlordEnhancements || '').split(',').map(s => s.trim()).filter(Boolean),
-        pathAbilityText: blob.warlordPathAbility || '',
-        spell_lore: (blob.spellLore || []).filter(Boolean),
-        prayer_lore: (blob.prayerLore || []).filter(Boolean),
-        manifestation_lore: (blob.manifestationLore || []).filter(Boolean),
-      };
-      setState(s => ({
-        ...s, loading: false,
-        units,
-        factionSlug,
-        factionName: full.faction_name || null,
-        battleFormation: blob.battleFormation || null,
-        selection,
-        loadedRosterId: id,
-      }));
+      const side = await loadPtgSide(id);
+      const { factionSlug } = side;
+      setState(s => ({ ...s, loading: false, ...side }));
       if (factionSlug) factionRules.fetchFor(factionSlug);
     } catch {
       setState(s => ({ ...s, loading: false, error: 'Failed to load that roster.' }));
@@ -1481,6 +1490,34 @@ export default function BattleBuddyPage() {
       }).catch(err => {
         if (cancelled) return;
         setShareMsg({ text: err.response?.data?.error || 'Could not open that shared battle.' });
+        setRestored(true);
+      });
+      return () => { cancelled = true; };
+    }
+    // Opened from Path to Glory's "Face Thy Enemies" (?ptg=<your roster>&
+    // enemy=<their roster>): load both and go straight to both armies'
+    // warscrolls. Saved as the session afterwards, so a refresh stays here.
+    const params = new URLSearchParams(window.location.search);
+    const enemyId = params.get('enemy');
+    if (enemyId) {
+      const ownId = params.get('ptg');
+      window.history.replaceState(window.history.state, '', window.location.pathname);
+      const sideFor = id => (id
+        ? loadPtgSide(id).then(side => ({ ...makeBlankSide(), source: 'path_to_glory', ...side }))
+          .catch(() => ({ ...makeBlankSide(), source: 'path_to_glory', error: 'Failed to load that roster.' }))
+        : Promise.resolve({ ...makeBlankSide(), source: 'path_to_glory' }));
+      Promise.all([sideFor(ownId), sideFor(enemyId)]).then(([f, e]) => {
+        if (cancelled) return;
+        if (f.factionSlug) factionRules.fetchFor(f.factionSlug);
+        if (e.factionSlug) factionRules.fetchFor(e.factionSlug);
+        setFriendly(f);
+        setEnemy(e);
+        setContentMode('warscrolls');
+        setViewMode('dual');
+        if (f.units.length && e.units.length) setStage('fight');
+        else setShareMsg({ text: !e.units.length
+          ? 'Your enemy’s roster has no units yet — add some on the Path to Glory page, or load another roster here.'
+          : 'Pick your own roster on the left, then press 2: Fight!' });
         setRestored(true);
       });
       return () => { cancelled = true; };

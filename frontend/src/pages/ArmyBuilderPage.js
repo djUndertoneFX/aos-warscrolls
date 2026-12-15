@@ -1922,7 +1922,8 @@ export default function ArmyBuilderPage({ headerCollapsed }) {
     for (const u of resolved.matched.filter(mu => mu.anvil)) {
       skipped.push(`"${u.name}" is an Anvil of Apotheosis hero — it has no warscroll, so import it on the Path to Glory page instead.`);
     }
-    for (const u of resolved.unmatched) skipped.push(u.loose ? `Ignored unrecognised line: "${u.name}"` : `No warscroll matched "${u.name}" (${u.points}pts).`);
+    skipped.push(...(resolved.guesses || []));
+    for (const u of resolved.unmatched) skipped.push(u.loose ? `Ignored unrecognised line: "${u.name}"` : `No warscroll matched "${u.name}" (${u.points}pts)${u.options ? ` — it could be ${u.options.join(' or ')}` : ''}.`);
     for (const u of resolved.matched.filter(mu => /terrain/i.test(mu.regiment || '') && mu.warscroll)) filled.push(`Faction terrain: ${niceName(u.warscroll.name)}`);
 
     const { data: res } = await axios.post('/api/army-builder-lists', {
