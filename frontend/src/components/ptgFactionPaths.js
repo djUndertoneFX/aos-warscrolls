@@ -3957,6 +3957,178 @@ const FACTION_PATHS_SCRAPED = {
     }
    ]
   }
+ ],
+ "khazalite-holds": [
+  {
+   "key": "khazalite-holds-karak-nobility",
+   "name": "Path of Karak Nobility",
+   "restricted": "KHAZALITE HOLDS HERO only",
+   "hero": true,
+   "ranks": [
+    {
+     "rank": "Aspiring",
+     "options": [
+      {
+       "name": "Well Stocked",
+       "timing": "Passive",
+       "lore_text": "This duardin's life companion ensures they never go to battle without provisions, which they are happy to share.",
+       "effect": "If another friendly KHAZALITE HOLDS unit wholly within 12\" of this unit uses the 'Rally' command, you can make 3 additional rally rolls of D6."
+      },
+      {
+       "name": "The Wall",
+       "timing": "Once Per Battle, Any Hero Phase",
+       "lore_text": "Whether because they have perfected the art of defence or they are built like a granite outhouse, this duardin is supremely tough to shift.",
+       "effect": "Add 1 to save rolls for this unit for the rest of the turn.",
+       "phase_key": "hero phase,combat"
+      }
+     ]
+    },
+    {
+     "rank": "Elite",
+     "options": [
+      {
+       "name": "Hungry for Trouble",
+       "timing": "Deployment Phase",
+       "lore_text": "The weight of past grievances ever lies heavy on this duardin's shoulders, and it can only be eased by cracking skulls.",
+       "effect": "Give this unit 1 grudge mark.",
+       "phase_key": "deployment"
+      },
+      {
+       "name": "I've Got My Eye on You...",
+       "timing": "Any Hero Phase",
+       "lore_text": "Foes find this duardin's flinty gaze extremely disconcerting.",
+       "declare": "Pick a visible enemy unit within 12\" of this unit to be the target.",
+       "effect": "Roll a dice. On a 3+, for the rest of the turn, while the target is visible to this unit, subtract 1 from hit rolls for the target's attacks.",
+       "phase_key": "hero phase,combat"
+      }
+     ]
+    },
+    {
+     "rank": "Mighty",
+     "options": [
+      {
+       "name": "Rune of Reprisal",
+       "timing": "Once Per Turn (Army), Your Hero Phase",
+       "lore_text": "This duardin has inherited a runic talisman that can trigger lethal arcane backdraughts through enemy conjurations.",
+       "effect": "Roll a dice for each enemy MANIFESTATION on the battlefield. On a 3+, inflict an amount of mortal damage on the unit that summoned that MANIFESTATION equal to the roll.",
+       "phase_key": "hero phase"
+      },
+      {
+       "name": "Refusal to Concede",
+       "timing": "Once Per Battle, Any Combat Phase",
+       "lore_text": "Living up to the renowned feats of their ancestors is paramount to this duardin. Their absolute refusal to admit defeat means that they just keep getting back up no matter how much the foe throws at them.",
+       "effect": "Heal (6) this unit.",
+       "phase_key": "combat"
+      }
+     ]
+    },
+    {
+     "rank": "Legendary",
+     "options": [
+      {
+       "name": "Volcanic Fury",
+       "timing": "Once Per Battle, Any Combat Phase",
+       "lore_text": "This one bears a simmering rage that would make Grimnir proud.",
+       "declare": "If this unit is in combat or charged this turn, it can make a pile-in move. Then, if it is in combat, you must pick an enemy unit to be the target.",
+       "effect": "Inflict 2D6 mortal damage on the target, or 12 mortal damage if the target is FACTION TERRAIN.",
+       "phase_key": "combat"
+      },
+      {
+       "name": "Grudgebearer",
+       "timing": "Once Per Battle, Your Hero Phase",
+       "lore_text": "Every other duardin near to this warrior gets to hear about their troubles.",
+       "effect": "If this unit has any grudge marks, other friendly KHAZALITE HOLDS DUARDIN units count as having 1 grudge mark while they are wholly within 9\" of and visible to this unit.",
+       "phase_key": "hero phase"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "khazalite-holds-clanfolk",
+   "name": "Path of the Clanfolk",
+   "restricted": "non-HERO KHAZALITE HOLDS unit only",
+   "hero": false,
+   "ranks": [
+    {
+     "rank": "Aspiring",
+     "options": [
+      {
+       "name": "Here and No Further!",
+       "timing": "Once Per Battle, Any Combat Phase",
+       "lore_text": "These warriors will either prevail or fall where they stand.",
+       "effect": "Until the start of your next turn, add 10 to this unit's control score while it has neither moved nor been set up this turn.",
+       "phase_key": "combat"
+      },
+      {
+       "name": "You'll Stay and Fight!",
+       "timing": "Passive",
+       "lore_text": "They started this mess, but we're damn well going to finish it!",
+       "effect": "Enemy units cannot use RETREAT abilities while they are in combat with this unit.",
+       "phase_key": "movement"
+      }
+     ]
+    },
+    {
+     "rank": "Elite",
+     "options": [
+      {
+       "name": "Mechanical Advantage",
+       "timing": "Any Charge Phase",
+       "lore_text": "Knowledge of angles and counterweights isn't just useful at the quarry. These clanfolk have developed techniques to use the enemy's own momentum against them.",
+       "declare": "Pick an enemy unit within 1\" of this unit that charged this turn to be the target.",
+       "effect": "Roll a dice for each model in this unit. Roll an additional 6 dice if this unit did not charge this turn. For each 6+, inflict 1 mortal damage on the target.",
+       "phase_key": "charge"
+      },
+      {
+       "name": "Low to the Ground",
+       "timing": "Passive",
+       "lore_text": "These canny duardin firmly believe that the most dangerous opponent is the one you don't see. Consequently, they move softly and wear gear that helps them blend into the environment.",
+       "effect": "If this unit is not a WAR MACHINE, it cannot be picked to be the target of shooting attacks while it is wholly within 3\" of a terrain feature. If this unit is a WAR MACHINE, subtract 1 from hit rolls for shooting attacks that target this unit while it is wholly within 3\" of a terrain feature.",
+       "phase_key": "shooting"
+      }
+     ]
+    },
+    {
+     "rank": "Mighty",
+     "options": [
+      {
+       "name": "Nothing Gets Past Us",
+       "timing": "Passive",
+       "lore_text": "Perceptive and alert at all times, these clanfolk are the bane of would-be infiltrators.",
+       "effect": "Enemy units cannot be set up within 12\" of this unit.",
+       "phase_key": "deployment"
+      },
+      {
+       "name": "Trailfinders",
+       "timing": "Enemy Movement Phase",
+       "lore_text": "Rangers, wanderers and free spirits, these warriors have a knack for being in the right place at the right time.",
+       "effect": "This unit can move up to D6\". It cannot end that move in combat.",
+       "phase_key": "movement"
+      }
+     ]
+    },
+    {
+     "rank": "Legendary",
+     "options": [
+      {
+       "name": "Finest in the Clan",
+       "timing": "Once Per Battle, Any Combat Phase",
+       "lore_text": "These warriors are legends in their clan, veterans of a score of gruelling battles with grit and skill in spades.",
+       "effect": "This unit can use 2 FIGHT abilities this phase. After the first is used, however, this unit has STRIKE-LAST for the rest of the turn.",
+       "phase_key": "combat"
+      },
+      {
+       "name": "Stonesouls",
+       "timing": "Passive",
+       "lore_text": "These warriors are scarred and battle hardened in the extreme. Anything less than dismemberment is unlikely to faze them, and even then, they might just grumble and fight on.",
+       "effect": "Subtract 1 from the Damage characteristic of melee weapons used for combat attacks that target this unit.",
+       "phase_key": "combat"
+      }
+     ]
+    }
+   ]
+  }
  ]
 };
 export default FACTION_PATHS_SCRAPED;

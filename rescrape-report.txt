@@ -1,25 +1,2004 @@
-Rescrape merge — 2026-12-06 22:45:44
-New units: 0
-Removed units: 0
-Changed units: 18
-  ~ [Endless Spells] aethervoid pendulum: options_text
-  ~ [Endless Spells] chronomantic cogs: options_text
-  ~ [Endless Spells] quicksilver swords: options_text
-  ~ [Endless Spells] horrorghast: options_text
-  ~ [Endless Spells] lauchon the soulseeker: options_text
-  ~ [Endless Spells] soulscream bridge: options_text
-  ~ [Endless Spells] shards of valagharr: options_text
-  ~ [Endless Spells] krondspine incarnate of ghur: options_text
-  ~ [Endless Spells] malevolent maelstrom: options_text
-  ~ [Endless Spells] purple sun of shyish: options_text
-  ~ [Endless Spells] soulsnare shackles: options_text
-  ~ [Endless Spells] suffocating gravetide: options_text
-  ~ [Endless Spells] the burning head: options_text
-  ~ [Endless Spells] emerald lifeswarm: options_text
-  ~ [Endless Spells] ravenaks gnashing jaws: options_text
-  ~ [Endless Spells] geminids of uhlgysh: options_text
-  ~ [Endless Spells] prismatic palisade: options_text
-  ~ [Endless Spells] umbral spellportal: options_text
-faction_battle_traits: +0 -0 ~0
-faction_battle_formations: +0 -0 ~0
-faction_extra_rules: +0 -0 ~0
+Rescrape merge — 2026-12-23 18:36:10
+New units: 110
+  + [Stormcast Eternals] the emberwatch (140 pts)
+  + [Stormcast Eternals] fjoris vengeance (310 pts)
+  + [Stormcast Eternals] the beacon of zhanuax (260 pts)
+  + [Stormcast Eternals] the horns of quetzl (380 pts)
+  + [Stormcast Eternals] thengins grudgesettlers (510 pts)
+  + [Cities of Sigmar] fjoris vengeance (310 pts)
+  + [Cities of Sigmar] the beacon of zhanuax (260 pts)
+  + [Cities of Sigmar] the horns of quetzl (380 pts)
+  + [Cities of Sigmar] thengins grudgesettlers (510 pts)
+  + [Daughters of Khaine] scourge of ghyran krethusa the croneseer (260 pts)
+  + [Daughters of Khaine] scourge of ghyran bloodwrack shrine (250 pts)
+  + [Daughters of Khaine] fjoris vengeance (310 pts)
+  + [Daughters of Khaine] the beacon of zhanuax (260 pts)
+  + [Daughters of Khaine] the horns of quetzl (380 pts)
+  + [Daughters of Khaine] thengins grudgesettlers (510 pts)
+  + [Khazalite Holds] auric flamekeeper (110 pts)
+  + [Khazalite Holds] auric runefather (130 pts)
+  + [Khazalite Holds] auric runesmiter (110 pts)
+  + [Khazalite Holds] auric runeson (100 pts)
+  + [Khazalite Holds] gotrek gurnisson (220 pts)
+  + [Khazalite Holds] grimhold exile (110 pts)
+  + [Khazalite Holds] hjulda drakkblud (140 pts)
+  + [Khazalite Holds] ormyr and ashtongue (140 pts)
+  + [Khazalite Holds] runewright (110 pts)
+  + [Khazalite Holds] thrynn (120 pts)
+  + [Khazalite Holds] auric runemaster (160 pts)
+  + [Khazalite Holds] battlesmith (110 pts)
+  + [Khazalite Holds] doomseeker (100 pts)
+  + [Khazalite Holds] grimwrath berzerker (110 pts)
+  + [Khazalite Holds] grombrindal the white dwarf (360 pts)
+  + [Khazalite Holds] auric runefather on magmadroth (320 pts)
+  + [Khazalite Holds] auric runesmiter on magmadroth (290 pts)
+  + [Khazalite Holds] auric runeson on magmadroth (290 pts)
+  + [Khazalite Holds] scourge of aqshy auric runeson on magmadroth (300 pts)
+  + [Khazalite Holds] scourge of ghyran auric runeson on magmadroth (340 pts)
+  + [Khazalite Holds] high kyng valankrom (390 pts)
+  + [Khazalite Holds] thrynn on war throne (340 pts)
+  + [Khazalite Holds] auric hearthguard (110 pts)
+  + [Khazalite Holds] clangunners with thrundok rifles (140 pts)
+  + [Khazalite Holds] clangunners with thrundrin shotcannons (130 pts)
+  + [Khazalite Holds] clanshields (110 pts)
+  + [Khazalite Holds] hearthguard berzerkers (110 pts)
+  + [Khazalite Holds] valayan guardians with rune axes and shields (110 pts)
+  + [Khazalite Holds] valayan guardians with runic halberds (110 pts)
+  + [Khazalite Holds] vulkyn flameseekers (160 pts)
+  + [Khazalite Holds] scourge of aqshy vulkyn flameseekers (190 pts)
+  + [Khazalite Holds] vulkite berzerkers with bladed slingshields (150 pts)
+  + [Khazalite Holds] vulkite berzerkers with fyresteel weapons (130 pts)
+  + [Khazalite Holds] the chosen axes (120 pts)
+  + [Khazalite Holds] gholems of gazul (210 pts)
+  + [Khazalite Holds] gholems of valaya (200 pts)
+  + [Khazalite Holds] oathkeeper cannon (150 pts)
+  + [Khazalite Holds] stonebreaker mortar (140 pts)
+  + [Khazalite Holds] magmic battleforge (20 pts)
+  + [Khazalite Holds] molten infernoth
+  + [Khazalite Holds] runic fyrewall
+  + [Khazalite Holds] zharrgron flamespitter
+  + [Khazalite Holds] bloodthirsty shiver (300 pts)
+  + [Khazalite Holds] bundo whalebiter (350 pts)
+  + [Khazalite Holds] cogfort raiders (390 pts)
+  + [Khazalite Holds] dawnrider lance (240 pts)
+  + [Khazalite Holds] drekkis privateers (460 pts)
+  + [Khazalite Holds] elthwins thorns (200 pts)
+  + [Khazalite Holds] enforcers of the tithe (450 pts)
+  + [Khazalite Holds] exile scavengers (380 pts)
+  + [Khazalite Holds] khinerai death flight (240 pts)
+  + [Khazalite Holds] krong the club (140 pts)
+  + [Khazalite Holds] mask of the deceiver (170 pts)
+  + [Khazalite Holds] namarti shore raid (260 pts)
+  + [Khazalite Holds] norgrimms rune throng (330 pts)
+  + [Khazalite Holds] reinholts sharpshooters (400 pts)
+  + [Khazalite Holds] rogue engine (450 pts)
+  + [Khazalite Holds] saviours of cinderfall (270 pts)
+  + [Khazalite Holds] sigil convocation (130 pts)
+  + [Khazalite Holds] skyport profiteers (350 pts)
+  + [Khazalite Holds] the beacon of zhanuax (260 pts)
+  + [Khazalite Holds] the crimson lash (220 pts)
+  + [Khazalite Holds] the horizon seekers (500 pts)
+  + [Khazalite Holds] the horns of quetzl (380 pts)
+  + [Khazalite Holds] urrgars maulerguts (600 pts)
+  + [Khazalite Holds] valnirs stormwing (320 pts)
+  + [Khazalite Holds] ven densts hounds (210 pts)
+  + [Khazalite Holds] heroes of the jade abbey (110 pts)
+  + [Khazalite Holds] nurgles gift (180 pts)
+  + [Khazalite Holds] the blacktalons (320 pts)
+  + [Idoneth Deepkin] fjoris vengeance (310 pts)
+  + [Idoneth Deepkin] the beacon of zhanuax (260 pts)
+  + [Idoneth Deepkin] the horns of quetzl (380 pts)
+  + [Idoneth Deepkin] thengins grudgesettlers (510 pts)
+  + [Kharadron Overlords] fjoris vengeance (310 pts)
+  + [Kharadron Overlords] the beacon of zhanuax (260 pts)
+  + [Kharadron Overlords] the horns of quetzl (380 pts)
+  + [Kharadron Overlords] thengins grudgesettlers (510 pts)
+  + [Lumineth Realm-lords] fjoris vengeance (310 pts)
+  + [Lumineth Realm-lords] the beacon of zhanuax (260 pts)
+  + [Lumineth Realm-lords] the horns of quetzl (380 pts)
+  + [Lumineth Realm-lords] thengins grudgesettlers (510 pts)
+  + [Seraphon] blessed tetaxi prophet of tepok (220 pts)
+  + [Seraphon] saurus scarveteran (110 pts)
+  + [Seraphon] fjoris vengeance (310 pts)
+  + [Seraphon] thengins grudgesettlers (510 pts)
+  + [Sylvaneth] fjoris vengeance (310 pts)
+  + [Sylvaneth] the beacon of zhanuax (260 pts)
+  + [Sylvaneth] the horns of quetzl (380 pts)
+  + [Sylvaneth] thengins grudgesettlers (510 pts)
+  + [Gloomspite Gitz] the horns of quetzl (380 pts)
+  + [Ironjawz] the horns of quetzl (380 pts)
+  + [Kruleboyz] the horns of quetzl (380 pts)
+  + [Ogor Mawtribes] the horns of quetzl (380 pts)
+  + [Sons of Behemat] the horns of quetzl (380 pts)
+Removed units: 25
+  - [Stormcast Eternals] stumblefoot gargant
+  - [Cities of Sigmar] stumblefoot gargant
+  - [Daughters of Khaine] stumblefoot gargant
+  - [Idoneth Deepkin] stumblefoot gargant
+  - [Kharadron Overlords] stumblefoot gargant
+  - [Lumineth Realm-lords] stumblefoot gargant
+  - [Seraphon] saurus oldblood
+  - [Seraphon] hunters of huanchi with starstone bolas
+  - [Seraphon] stumblefoot gargant
+  - [Sylvaneth] stumblefoot gargant
+  - [Blades of Khorne] stumblefoot gargant
+  - [Disciples of Tzeentch] stumblefoot gargant
+  - [Hedonites of Slaanesh] stumblefoot gargant
+  - [Maggotkin of Nurgle] stumblefoot gargant
+  - [Skaven] stumblefoot gargant
+  - [Slaves to Darkness] stumblefoot gargant
+  - [Helsmiths of Hashut] stumblefoot gargant
+  - [Flesh-eater Courts] stumblefoot gargant
+  - [Nighthaunt] stumblefoot gargant
+  - [Ossiarch Bonereapers] stumblefoot gargant
+  - [Soulblight Gravelords] stumblefoot gargant
+  - [Gloomspite Gitz] stumblefoot gargant
+  - [Ironjawz] stumblefoot gargant
+  - [Kruleboyz] stumblefoot gargant
+  - [Ogor Mawtribes] stumblefoot gargant
+Changed units: 1630
+  ~ [Stormcast Eternals] lordaquilor: url
+  ~ [Stormcast Eternals] lordcelestant on dracoth: url
+  ~ [Stormcast Eternals] lordvigilant on gryphstalker: url
+  ~ [Stormcast Eternals] vandus hammerhand: url
+  ~ [Stormcast Eternals] astreia solbright: abilities, url
+  ~ [Stormcast Eternals] lordarcanum on celestial dracoline: url
+  ~ [Stormcast Eternals] lordarcanum on gryphcharger: url
+  ~ [Stormcast Eternals] celestantprime hammer of sigmar: url
+  ~ [Stormcast Eternals] gardus steel soul: url
+  ~ [Stormcast Eternals] knightarcanum: url
+  ~ [Stormcast Eternals] knightazyros: weapons, url
+  ~ [Stormcast Eternals] knightjudicator with gryph hounds: url
+  ~ [Stormcast Eternals] knightquestor: url
+  ~ [Stormcast Eternals] knightrelictor: points, abilities, url (points 120 -> 110)
+  ~ [Stormcast Eternals] knightvexillor: url
+  ~ [Stormcast Eternals] lorai child of the abyss: abilities, url
+  ~ [Stormcast Eternals] lordcelestant: url
+  ~ [Stormcast Eternals] lordcommander bastian carthalos: points, url (points 190 -> 180)
+  ~ [Stormcast Eternals] lordimperatant: url
+  ~ [Stormcast Eternals] lordrelictor: url
+  ~ [Stormcast Eternals] lordterminos: url
+  ~ [Stormcast Eternals] lordveritant: url
+  ~ [Stormcast Eternals] neave blacktalon: abilities, url
+  ~ [Stormcast Eternals] tornus the redeemed: points, url (points 140 -> 130)
+  ~ [Stormcast Eternals] yndrasta the celestial spear: points, url (points 270 -> 260)
+  ~ [Stormcast Eternals] hamilcar beareater: base_size, url
+  ~ [Stormcast Eternals] gavriel sureheart: url
+  ~ [Stormcast Eternals] knightheraldor: abilities, url
+  ~ [Stormcast Eternals] knightincantor: url
+  ~ [Stormcast Eternals] knightvenator: url
+  ~ [Stormcast Eternals] knightzephyros: url
+  ~ [Stormcast Eternals] lordarcanum: url
+  ~ [Stormcast Eternals] lordcastellant: url
+  ~ [Stormcast Eternals] lordexorcist: url
+  ~ [Stormcast Eternals] lordordinator: url
+  ~ [Stormcast Eternals] drakesworn templar: points, abilities, weapons, url (points 390 -> 370)
+  ~ [Stormcast Eternals] ionus cryptborn warden of lost souls: abilities, url
+  ~ [Stormcast Eternals] iridan the witness: abilities, url
+  ~ [Stormcast Eternals] karazai the scarred: url
+  ~ [Stormcast Eternals] knightdraconis: points, url (points 200 -> 180)
+  ~ [Stormcast Eternals] krondys son of dracothion: abilities, url
+  ~ [Stormcast Eternals] lordcelestant on stardrake: points, url (points 490 -> 460)
+  ~ [Stormcast Eternals] lordvigilant on morrgryph: url
+  ~ [Stormcast Eternals] scourge of aqshy iridan the witness: abilities, url
+  ~ [Stormcast Eternals] scourge of ghyran iridan the witness: abilities, is_legends, url
+  ~ [Stormcast Eternals] aventis firestrike magister of hammerhal: abilities, url
+  ~ [Stormcast Eternals] lordarcanum on tauralon: abilities, url
+  ~ [Stormcast Eternals] aetherwings: url
+  ~ [Stormcast Eternals] gryphhounds: url
+  ~ [Stormcast Eternals] dracothian guard concussors: url
+  ~ [Stormcast Eternals] dracothian guard concussors 1 model: url
+  ~ [Stormcast Eternals] dracothian guard desolators: url
+  ~ [Stormcast Eternals] dracothian guard desolators 1 model: url
+  ~ [Stormcast Eternals] dracothian guard fulminators: url
+  ~ [Stormcast Eternals] dracothian guard fulminators 1 model: url
+  ~ [Stormcast Eternals] dracothian guard tempestors: url
+  ~ [Stormcast Eternals] dracothian guard tempestors 1 model: url
+  ~ [Stormcast Eternals] stormstrike palladors: url
+  ~ [Stormcast Eternals] vanguardpalladors with shock handaxes: url
+  ~ [Stormcast Eternals] vanguardpalladors with starstrike javelins: abilities, url
+  ~ [Stormcast Eternals] scourge of aqshy stormstrike palladors: points, flavor_text, url (points 210 -> 200)
+  ~ [Stormcast Eternals] evocators on celestial dracolines: url
+  ~ [Stormcast Eternals] annihilators: url
+  ~ [Stormcast Eternals] annihilators with meteoric grandhammers: url
+  ~ [Stormcast Eternals] liberators: url
+  ~ [Stormcast Eternals] neaves companions: url
+  ~ [Stormcast Eternals] praetors: url
+  ~ [Stormcast Eternals] prosecutors: points, url (points 150 -> 140)
+  ~ [Stormcast Eternals] questor soulsworn: url
+  ~ [Stormcast Eternals] reclusians: points, url (points 140 -> 130)
+  ~ [Stormcast Eternals] stormcoven: points, base_size, abilities, url (points 210 -> 200)
+  ~ [Stormcast Eternals] vanguardhunters: url
+  ~ [Stormcast Eternals] vanguardraptors with hurricane crossbows: url
+  ~ [Stormcast Eternals] vanguardraptors with longstrike crossbows: url
+  ~ [Stormcast Eternals] vanquishers: url
+  ~ [Stormcast Eternals] vigilors: url
+  ~ [Stormcast Eternals] vindictors: url
+  ~ [Stormcast Eternals] castigators: abilities, weapons, url
+  ~ [Stormcast Eternals] decimators: url
+  ~ [Stormcast Eternals] domitans stormcoven: abilities, url
+  ~ [Stormcast Eternals] evocators: url
+  ~ [Stormcast Eternals] judicators with boltstorm crossbows: url
+  ~ [Stormcast Eternals] judicators with skybolt bows: url
+  ~ [Stormcast Eternals] protectors: url
+  ~ [Stormcast Eternals] retributors: url
+  ~ [Stormcast Eternals] sequitors: url
+  ~ [Stormcast Eternals] steelhearts champions: url
+  ~ [Stormcast Eternals] stormsires cursebreakers: url
+  ~ [Stormcast Eternals] the farstriders: url
+  ~ [Stormcast Eternals] xandires truthseekers: base_size, url
+  ~ [Stormcast Eternals] stormdrake guard: points, url (points 290 -> 280)
+  ~ [Stormcast Eternals] stormdrake guard 1 model: points, url (points 150 -> 140)
+  ~ [Stormcast Eternals] stormstrike chariot: points, url (points 110 -> 100)
+  ~ [Stormcast Eternals] celestar ballista: url
+  ~ [Stormcast Eternals] stormreach portal: control, points, url (points 20 -> 0)
+  ~ [Stormcast Eternals] celestian vortex: url
+  ~ [Stormcast Eternals] dais arcanum: health, url
+  ~ [Stormcast Eternals] everblaze comet: url
+  ~ [Stormcast Eternals] bloodthirsty shiver: url
+  ~ [Stormcast Eternals] bundo whalebiter: points, flavor_text, url (points 360 -> 350)
+  ~ [Stormcast Eternals] cogfort raiders: points, url (points 410 -> 390)
+  ~ [Stormcast Eternals] dawnrider lance: points, url (points 260 -> 240)
+  ~ [Stormcast Eternals] drekkis privateers: url
+  ~ [Stormcast Eternals] drychas talons: url
+  ~ [Stormcast Eternals] elthwins thorns: url
+  ~ [Stormcast Eternals] gotrek gurnisson: points, url (points 320 -> 270)
+  ~ [Stormcast Eternals] khinerai death flight: url
+  ~ [Stormcast Eternals] krong the club: abilities, url
+  ~ [Stormcast Eternals] mask of the deceiver: url
+  ~ [Stormcast Eternals] namarti shore raid: points, abilities, url (points 270 -> 260)
+  ~ [Stormcast Eternals] norgrimms rune throng: abilities, is_legends, url
+  ~ [Stormcast Eternals] reinholts sharpshooters: url
+  ~ [Stormcast Eternals] rogue engine: url
+  ~ [Stormcast Eternals] saviours of cinderfall: url
+  ~ [Stormcast Eternals] sigil convocation: abilities, url
+  ~ [Stormcast Eternals] skyport profiteers: url
+  ~ [Stormcast Eternals] the crimson lash: url
+  ~ [Stormcast Eternals] the twisted branch: abilities, url
+  ~ [Stormcast Eternals] urrgars maulerguts: url
+  ~ [Stormcast Eternals] ven densts hounds: points, url (points 230 -> 210)
+  ~ [Stormcast Eternals] fjoris flamebearers: is_legends, url
+  ~ [Stormcast Eternals] heroes of the jade abbey: is_legends, url
+  ~ [Stormcast Eternals] snerks troggferhire: points, url (points 200 -> 190)
+  ~ [Cities of Sigmar] erasmus zonn the enlightened one: points, abilities, url (points 160 -> 150)
+  ~ [Cities of Sigmar] freeguild cavaliermarshal: url
+  ~ [Cities of Sigmar] alchemite warforger: flavor_text, url
+  ~ [Cities of Sigmar] amethyst knellmage: points, abilities, url (points 110 -> 100)
+  ~ [Cities of Sigmar] aqshian pyrocaster: abilities, url
+  ~ [Cities of Sigmar] callis and toll: points, base_size, url (points 240 -> 220)
+  ~ [Cities of Sigmar] freeguild marshal and relic envoy: abilities, flavor_text, url
+  ~ [Cities of Sigmar] fusilmajor on ogor warhulk: flavor_text, url
+  ~ [Cities of Sigmar] galen and doralia ven denst: points, url (points 140 -> 130)
+  ~ [Cities of Sigmar] jorvan kreel heir of the kraken: url
+  ~ [Cities of Sigmar] mallus forgepriest: points, url (points 130 -> 120)
+  ~ [Cities of Sigmar] pontifex zenestra matriarch of the great wheel: abilities, url
+  ~ [Cities of Sigmar] grombrindal the white dwarf: url
+  ~ [Cities of Sigmar] assassin: url
+  ~ [Cities of Sigmar] battlemage: url
+  ~ [Cities of Sigmar] black ark fleetmaster: url
+  ~ [Cities of Sigmar] bren tylis the renegade saint: is_legends, url
+  ~ [Cities of Sigmar] cogsmith: url
+  ~ [Cities of Sigmar] drasher vorn the rampaging beast: is_legends, url
+  ~ [Cities of Sigmar] drolf ironhead the grizzled explorer: is_legends, url
+  ~ [Cities of Sigmar] edmark valoran the manticore knight: is_legends, url
+  ~ [Cities of Sigmar] inara sion the cleansing blade: abilities, is_legends, url
+  ~ [Cities of Sigmar] jacobus vyne the jade wizard: abilities, is_legends, url
+  ~ [Cities of Sigmar] runelord: abilities, url
+  ~ [Cities of Sigmar] scourge of aqshy alchemite warforger: url
+  ~ [Cities of Sigmar] scourge of aqshy pontifex zenestra matriarch of the great wheel: abilities, url
+  ~ [Cities of Sigmar] scourge of ghyran pontifex zenestra matriarch of the great wheel: abilities, is_legends, url
+  ~ [Cities of Sigmar] sorceress: abilities, url
+  ~ [Cities of Sigmar] warden king: abilities, url
+  ~ [Cities of Sigmar] tahlia vedra lioness of the parch: points, url (points 340 -> 320)
+  ~ [Cities of Sigmar] battlemage on griffon: url
+  ~ [Cities of Sigmar] dreadlord on black dragon: abilities, url
+  ~ [Cities of Sigmar] freeguild marshal on griffon: url
+  ~ [Cities of Sigmar] sorceress on black dragon: url
+  ~ [Cities of Sigmar] cannonade cogfort: url
+  ~ [Cities of Sigmar] conqueror cogfort: points, url (points 420 -> 400)
+  ~ [Cities of Sigmar] the iron march immolator cogfort: url
+  ~ [Cities of Sigmar] the iron march linebreaker cogfort: points, abilities, url (points 450 -> 430)
+  ~ [Cities of Sigmar] battlemage on celestial hurricanum: url
+  ~ [Cities of Sigmar] battlemage on luminark of hysh: weapons, url
+  ~ [Cities of Sigmar] steam tank commander: url
+  ~ [Cities of Sigmar] freeguild cavaliers: abilities, url
+  ~ [Cities of Sigmar] dark riders: url
+  ~ [Cities of Sigmar] drakespawn knights: url
+  ~ [Cities of Sigmar] scourge of ghyran freeguild cavaliers: is_legends, url
+  ~ [Cities of Sigmar] allies of the free cities auric hearthguard: ward, abilities, flavor_text, url
+  ~ [Cities of Sigmar] allies of the free cities vanari auralan sentinels: weapons, url
+  ~ [Cities of Sigmar] allies of the free cities vanari auralan wardens: keywords, flavor_text, url
+  ~ [Cities of Sigmar] allies of the free cities vulkyn flameseekers: ward, flavor_text, url
+  ~ [Cities of Sigmar] freeguild command corps adjutants: url
+  ~ [Cities of Sigmar] freeguild command corps auxiliaries: url
+  ~ [Cities of Sigmar] freeguild command corps whisperblade: url
+  ~ [Cities of Sigmar] freeguild fusiliers: url
+  ~ [Cities of Sigmar] freeguild gallants: url
+  ~ [Cities of Sigmar] freeguild grenadiers: base_size, url
+  ~ [Cities of Sigmar] freeguild steelhelms: flavor_text, url
+  ~ [Cities of Sigmar] tolls companions: url
+  ~ [Cities of Sigmar] wildercorps hunters: points, flavor_text, url (points 120 -> 110)
+  ~ [Cities of Sigmar] black ark corsairs: url
+  ~ [Cities of Sigmar] black guard: url
+  ~ [Cities of Sigmar] bleakswords: url
+  ~ [Cities of Sigmar] darkshards: url
+  ~ [Cities of Sigmar] dreadspears: url
+  ~ [Cities of Sigmar] executioners: url
+  ~ [Cities of Sigmar] flagellants: url
+  ~ [Cities of Sigmar] hammerers: url
+  ~ [Cities of Sigmar] ironbreakers: url
+  ~ [Cities of Sigmar] irondrakes: flavor_text, url
+  ~ [Cities of Sigmar] longbeards: flavor_text, url
+  ~ [Cities of Sigmar] brethren of the bolt: abilities, url
+  ~ [Cities of Sigmar] hexbanes hunters: url
+  ~ [Cities of Sigmar] gate gargants: url
+  ~ [Cities of Sigmar] kharibdyss: abilities, url
+  ~ [Cities of Sigmar] war hydra: abilities, url
+  ~ [Cities of Sigmar] ironweld great cannon: points, flavor_text, url (points 140 -> 130)
+  ~ [Cities of Sigmar] celestial hurricanum: url
+  ~ [Cities of Sigmar] drakespawn chariot: url
+  ~ [Cities of Sigmar] gyrobomber: url
+  ~ [Cities of Sigmar] gyrocopter: url
+  ~ [Cities of Sigmar] luminark of hysh: weapons, url
+  ~ [Cities of Sigmar] scourgerunner chariot: url
+  ~ [Cities of Sigmar] steam tank: url
+  ~ [Cities of Sigmar] dawners triumph: url
+  ~ [Cities of Sigmar] wisper: is_legends, url
+  ~ [Cities of Sigmar] bloodthirsty shiver: url
+  ~ [Cities of Sigmar] bundo whalebiter: points, flavor_text, url (points 360 -> 350)
+  ~ [Cities of Sigmar] dawnrider lance: points, url (points 260 -> 240)
+  ~ [Cities of Sigmar] drekkis privateers: url
+  ~ [Cities of Sigmar] drychas talons: url
+  ~ [Cities of Sigmar] elthwins thorns: url
+  ~ [Cities of Sigmar] enforcers of the tithe: points, abilities, url (points 470 -> 450)
+  ~ [Cities of Sigmar] exile scavengers: points, url (points 390 -> 380)
+  ~ [Cities of Sigmar] fjoris flamebearers: is_legends, url
+  ~ [Cities of Sigmar] gotrek gurnisson: points, url (points 320 -> 270)
+  ~ [Cities of Sigmar] khinerai death flight: url
+  ~ [Cities of Sigmar] krong the club: abilities, url
+  ~ [Cities of Sigmar] mask of the deceiver: url
+  ~ [Cities of Sigmar] namarti shore raid: points, abilities, url (points 270 -> 260)
+  ~ [Cities of Sigmar] sigil convocation: abilities, url
+  ~ [Cities of Sigmar] skyport profiteers: url
+  ~ [Cities of Sigmar] the crimson lash: url
+  ~ [Cities of Sigmar] the horizon seekers: url
+  ~ [Cities of Sigmar] the scarlet jury: points, url (points 300 -> 290)
+  ~ [Cities of Sigmar] the twisted branch: abilities, url
+  ~ [Cities of Sigmar] urrgars maulerguts: url
+  ~ [Cities of Sigmar] valnirs stormwing: points, url (points 350 -> 320)
+  ~ [Cities of Sigmar] heroes of the jade abbey: is_legends, url
+  ~ [Cities of Sigmar] nurgles gift: url
+  ~ [Cities of Sigmar] snerks troggferhire: points, url (points 200 -> 190)
+  ~ [Cities of Sigmar] the blacktalons: url
+  ~ [Daughters of Khaine] bloodwrack medusa: url
+  ~ [Daughters of Khaine] hag queen: url
+  ~ [Daughters of Khaine] high gladiatrix: abilities, url
+  ~ [Daughters of Khaine] krethusa the croneseer: abilities, url
+  ~ [Daughters of Khaine] melusai ironscale: url
+  ~ [Daughters of Khaine] morathikhaine: abilities, url
+  ~ [Daughters of Khaine] slaughter queen: url
+  ~ [Daughters of Khaine] scourge of aqshy melusai ironscale: points, weapons, flavor_text, url (points 150 -> 170)
+  ~ [Daughters of Khaine] maleneth witchblade: url
+  ~ [Daughters of Khaine] the shadow queen: url
+  ~ [Daughters of Khaine] bloodwrack shrine: abilities, url
+  ~ [Daughters of Khaine] hag queen on cauldron of blood: url
+  ~ [Daughters of Khaine] slaughter queen on cauldron of blood: url
+  ~ [Daughters of Khaine] doomfire warlocks: url
+  ~ [Daughters of Khaine] blood hags: points, url (points 150 -> 140)
+  ~ [Daughters of Khaine] blood sisters: url
+  ~ [Daughters of Khaine] blood stalkers: url
+  ~ [Daughters of Khaine] khainite shadowstalkers: url
+  ~ [Daughters of Khaine] khinerai heartrenders: points, url (points 100 -> 110)
+  ~ [Daughters of Khaine] khinerai lifetakers: points, url (points 110 -> 120)
+  ~ [Daughters of Khaine] sisters of slaughter: points, url (points 110 -> 100)
+  ~ [Daughters of Khaine] witch aelves: points, url (points 120 -> 110)
+  ~ [Daughters of Khaine] scourge of aqshy khainite shadowstalkers: points, abilities, url (points 100 -> 120)
+  ~ [Daughters of Khaine] gryselles arenai: url
+  ~ [Daughters of Khaine] knives of the crone: url
+  ~ [Daughters of Khaine] morgwaeths bladecoven: url
+  ~ [Daughters of Khaine] the shadeborn: url
+  ~ [Daughters of Khaine] shrine of dark tribute: url
+  ~ [Daughters of Khaine] avatar of khaine: url
+  ~ [Daughters of Khaine] bladewind: url
+  ~ [Daughters of Khaine] bloodwrack viper: url
+  ~ [Daughters of Khaine] heart of fury: url
+  ~ [Daughters of Khaine] bloodthirsty shiver: url
+  ~ [Daughters of Khaine] bundo whalebiter: points, flavor_text, url (points 360 -> 350)
+  ~ [Daughters of Khaine] cogfort raiders: points, url (points 410 -> 390)
+  ~ [Daughters of Khaine] dawnrider lance: points, url (points 260 -> 240)
+  ~ [Daughters of Khaine] drekkis privateers: url
+  ~ [Daughters of Khaine] drychas talons: url
+  ~ [Daughters of Khaine] elthwins thorns: url
+  ~ [Daughters of Khaine] enforcers of the tithe: points, abilities, url (points 470 -> 450)
+  ~ [Daughters of Khaine] exile scavengers: points, url (points 390 -> 380)
+  ~ [Daughters of Khaine] fjoris flamebearers: is_legends, url
+  ~ [Daughters of Khaine] gotrek gurnisson: points, url (points 320 -> 270)
+  ~ [Daughters of Khaine] krong the club: abilities, url
+  ~ [Daughters of Khaine] mask of the deceiver: url
+  ~ [Daughters of Khaine] namarti shore raid: points, abilities, url (points 270 -> 260)
+  ~ [Daughters of Khaine] norgrimms rune throng: abilities, is_legends, url
+  ~ [Daughters of Khaine] reinholts sharpshooters: url
+  ~ [Daughters of Khaine] rogue engine: url
+  ~ [Daughters of Khaine] saviours of cinderfall: url
+  ~ [Daughters of Khaine] sigil convocation: abilities, url
+  ~ [Daughters of Khaine] skyport profiteers: url
+  ~ [Daughters of Khaine] the horizon seekers: url
+  ~ [Daughters of Khaine] the twisted branch: abilities, url
+  ~ [Daughters of Khaine] valnirs stormwing: points, url (points 350 -> 320)
+  ~ [Daughters of Khaine] ven densts hounds: points, url (points 230 -> 210)
+  ~ [Daughters of Khaine] heroes of the jade abbey: is_legends, url
+  ~ [Daughters of Khaine] nurgles gift: url
+  ~ [Daughters of Khaine] snerks troggferhire: points, url (points 200 -> 190)
+  ~ [Daughters of Khaine] the blacktalons: url
+  ~ [Fyreslayers] auric flamekeeper: url
+  ~ [Fyreslayers] auric runefather: url
+  ~ [Fyreslayers] auric runemaster: url
+  ~ [Fyreslayers] auric runesmiter: url
+  ~ [Fyreslayers] auric runeson: url
+  ~ [Fyreslayers] battlesmith: url
+  ~ [Fyreslayers] doomseeker: url
+  ~ [Fyreslayers] grimhold exile: url
+  ~ [Fyreslayers] grimwrath berzerker: points, url (points 120 -> 110)
+  ~ [Fyreslayers] grombrindal the white dwarf: url
+  ~ [Fyreslayers] auric runefather on magmadroth: url
+  ~ [Fyreslayers] auric runesmiter on magmadroth: url
+  ~ [Fyreslayers] auric runeson on magmadroth: url
+  ~ [Fyreslayers] scourge of aqshy auric runeson on magmadroth: abilities, flavor_text, url
+  ~ [Fyreslayers] scourge of ghyran auric runeson on magmadroth: is_legends, url
+  ~ [Fyreslayers] auric hearthguard: url
+  ~ [Fyreslayers] hearthguard berzerker with berzerker broadaxes: url
+  ~ [Fyreslayers] hearthguard berzerkers with flamestrike poleaxes: url
+  ~ [Fyreslayers] vulkite berzerkers with bladed slingshields: url
+  ~ [Fyreslayers] vulkite berzerkers with fyresteel weapons: url
+  ~ [Fyreslayers] vulkyn flameseekers: url
+  ~ [Fyreslayers] scourge of aqshy vulkyn flameseekers: url
+  ~ [Fyreslayers] the chosen axes: url
+  ~ [Fyreslayers] magmic battleforge: url
+  ~ [Fyreslayers] molten infernoth: url
+  ~ [Fyreslayers] runic fyrewall: url
+  ~ [Fyreslayers] zharrgron flamespitter: url
+  ~ [Fyreslayers] bloodthirsty shiver: url
+  ~ [Fyreslayers] bundo whalebiter: flavor_text, url
+  ~ [Fyreslayers] cogfort raiders: url
+  ~ [Fyreslayers] dawnrider lance: url
+  ~ [Fyreslayers] drekkis privateers: url
+  ~ [Fyreslayers] elthwins thorns: url
+  ~ [Fyreslayers] enforcers of the tithe: abilities, url
+  ~ [Fyreslayers] exile scavengers: url
+  ~ [Fyreslayers] heroes of the jade abbey: url
+  ~ [Fyreslayers] khinerai death flight: url
+  ~ [Fyreslayers] krong the club: abilities, url
+  ~ [Fyreslayers] mask of the deceiver: url
+  ~ [Fyreslayers] namarti shore raid: abilities, url
+  ~ [Fyreslayers] norgrimms rune throng: abilities, url
+  ~ [Fyreslayers] reinholts sharpshooters: url
+  ~ [Fyreslayers] rogue engine: url
+  ~ [Fyreslayers] saviours of cinderfall: url
+  ~ [Fyreslayers] sigil convocation: abilities, url
+  ~ [Fyreslayers] skyport profiteers: url
+  ~ [Fyreslayers] the crimson lash: url
+  ~ [Fyreslayers] the horizon seekers: url
+  ~ [Fyreslayers] urrgars maulerguts: url
+  ~ [Fyreslayers] valnirs stormwing: url
+  ~ [Fyreslayers] ven densts hounds: url
+  ~ [Fyreslayers] gotrek gurnisson: url
+  ~ [Fyreslayers] gotrek gurnisson: url
+  ~ [Fyreslayers] nurgles gift: url
+  ~ [Fyreslayers] stumblefoot gargant: url
+  ~ [Fyreslayers] the blacktalons: url
+  ~ [Idoneth Deepkin] akhelian king: url
+  ~ [Idoneth Deepkin] volturnos high king of the deep: points, url (points 190 -> 170)
+  ~ [Idoneth Deepkin] akhelian thrallmaster: abilities, url
+  ~ [Idoneth Deepkin] ikon of the sea: url
+  ~ [Idoneth Deepkin] ikon of the storm: points, abilities, url (points 130 -> 140)
+  ~ [Idoneth Deepkin] isharann soulrender: url
+  ~ [Idoneth Deepkin] isharann soulscryer: url
+  ~ [Idoneth Deepkin] isharann tidecaster: points, url (points 100 -> 110)
+  ~ [Idoneth Deepkin] lotann warden of the soul ledgers: abilities, url
+  ~ [Idoneth Deepkin] mathaela oracle of the abyss: points, abilities, url (points 150 -> 180)
+  ~ [Idoneth Deepkin] scourge of aqshy isharann tidecaster: points, url (points 120 -> 110)
+  ~ [Idoneth Deepkin] scourge of ghyran akhelian thrallmaster: is_legends, url
+  ~ [Idoneth Deepkin] eidolon of mathlann aspect of the sea: points, abilities, url (points 310 -> 290)
+  ~ [Idoneth Deepkin] eidolon of mathlann aspect of the storm: points, url (points 280 -> 260)
+  ~ [Idoneth Deepkin] akhelian allopex: points, url (points 160 -> 150)
+  ~ [Idoneth Deepkin] akhelian ishlaen guard: points, abilities, url (points 170 -> 160)
+  ~ [Idoneth Deepkin] akhelian morrsarr guard: points, url (points 160 -> 150)
+  ~ [Idoneth Deepkin] namarti reavers: points, url (points 110 -> 130)
+  ~ [Idoneth Deepkin] namarti thralls: url
+  ~ [Idoneth Deepkin] scourge of aqshy namarti reavers: points, flavor_text, url (points 100 -> 130)
+  ~ [Idoneth Deepkin] scourge of ghyran namarti thralls: is_legends, url
+  ~ [Idoneth Deepkin] cyrenis razors: url
+  ~ [Idoneth Deepkin] elathains soulraid: url
+  ~ [Idoneth Deepkin] akhelian leviadon: url
+  ~ [Idoneth Deepkin] abyssal tendril: url
+  ~ [Idoneth Deepkin] incarnate of the deep: url
+  ~ [Idoneth Deepkin] gloomtide shipwreck: control, points, unit_size, base_size, url (points  -> 0)
+  ~ [Idoneth Deepkin] bundo whalebiter: points, flavor_text, url (points 360 -> 350)
+  ~ [Idoneth Deepkin] cogfort raiders: points, url (points 410 -> 390)
+  ~ [Idoneth Deepkin] dawnrider lance: points, url (points 260 -> 240)
+  ~ [Idoneth Deepkin] drekkis privateers: url
+  ~ [Idoneth Deepkin] drychas talons: url
+  ~ [Idoneth Deepkin] elthwins thorns: url
+  ~ [Idoneth Deepkin] fjoris flamebearers: is_legends, url
+  ~ [Idoneth Deepkin] gotrek gurnisson: points, url (points 320 -> 270)
+  ~ [Idoneth Deepkin] khinerai death flight: url
+  ~ [Idoneth Deepkin] krong the club: abilities, url
+  ~ [Idoneth Deepkin] mask of the deceiver: url
+  ~ [Idoneth Deepkin] norgrimms rune throng: abilities, is_legends, url
+  ~ [Idoneth Deepkin] reinholts sharpshooters: url
+  ~ [Idoneth Deepkin] rogue engine: url
+  ~ [Idoneth Deepkin] saviours of cinderfall: url
+  ~ [Idoneth Deepkin] sigil convocation: abilities, url
+  ~ [Idoneth Deepkin] skyport profiteers: url
+  ~ [Idoneth Deepkin] the crimson lash: url
+  ~ [Idoneth Deepkin] the horizon seekers: url
+  ~ [Idoneth Deepkin] the lostsong spirits: url
+  ~ [Idoneth Deepkin] the twisted branch: abilities, url
+  ~ [Idoneth Deepkin] valnirs stormwing: points, url (points 350 -> 320)
+  ~ [Idoneth Deepkin] ven densts hounds: points, url (points 230 -> 210)
+  ~ [Idoneth Deepkin] heroes of the jade abbey: is_legends, url
+  ~ [Idoneth Deepkin] snerks troggferhire: points, url (points 200 -> 190)
+  ~ [Idoneth Deepkin] the blacktalons: url
+  ~ [Kharadron Overlords] aetherkhemist: url
+  ~ [Kharadron Overlords] aetheric navigator: url
+  ~ [Kharadron Overlords] arkanaut admiral: url
+  ~ [Kharadron Overlords] brokk grungsson lordmagnate of baraknar: points, url (points 260 -> 270)
+  ~ [Kharadron Overlords] codewright: url
+  ~ [Kharadron Overlords] drekki flynt: url
+  ~ [Kharadron Overlords] endrinmaster with dirigible suit: url
+  ~ [Kharadron Overlords] endrinmaster with endrinharness: url
+  ~ [Kharadron Overlords] nullkhemist: url
+  ~ [Kharadron Overlords] grombrindal the white dwarf: url
+  ~ [Kharadron Overlords] scourge of aqshy nullkhemist: url
+  ~ [Kharadron Overlords] scourge of ghyran codewright: abilities, is_legends, url
+  ~ [Kharadron Overlords] arkanaut company: points, url (points 80 -> 90)
+  ~ [Kharadron Overlords] endrinriggers: url
+  ~ [Kharadron Overlords] grundstok thunderers: url
+  ~ [Kharadron Overlords] skywardens: url
+  ~ [Kharadron Overlords] vongrim harpoon crew: url
+  ~ [Kharadron Overlords] vongrim salvagers: url
+  ~ [Kharadron Overlords] scourge of aqshy endrinriggers: abilities, flavor_text, url
+  ~ [Kharadron Overlords] thundriks profiteers: url
+  ~ [Kharadron Overlords] arkanaut frigate: points, abilities, url (points 280 -> 290)
+  ~ [Kharadron Overlords] arkanaut ironclad: points, url (points 430 -> 440)
+  ~ [Kharadron Overlords] autoendrin: url
+  ~ [Kharadron Overlords] grundstok gunhauler: abilities, url
+  ~ [Kharadron Overlords] scourge of ghyran grundstok gunhauler: is_legends, url
+  ~ [Kharadron Overlords] zontari endrin dock: url
+  ~ [Kharadron Overlords] bloodthirsty shiver: url
+  ~ [Kharadron Overlords] bundo whalebiter: points, flavor_text, url (points 360 -> 350)
+  ~ [Kharadron Overlords] cogfort raiders: points, url (points 410 -> 390)
+  ~ [Kharadron Overlords] dawnrider lance: points, url (points 260 -> 240)
+  ~ [Kharadron Overlords] elthwins thorns: url
+  ~ [Kharadron Overlords] enforcers of the tithe: points, abilities, url (points 470 -> 450)
+  ~ [Kharadron Overlords] fjoris flamebearers: is_legends, url
+  ~ [Kharadron Overlords] gotrek gurnisson: points, url (points 320 -> 270)
+  ~ [Kharadron Overlords] khinerai death flight: url
+  ~ [Kharadron Overlords] krong the club: abilities, url
+  ~ [Kharadron Overlords] mask of the deceiver: url
+  ~ [Kharadron Overlords] namarti shore raid: points, abilities, url (points 270 -> 260)
+  ~ [Kharadron Overlords] norgrimms rune throng: abilities, is_legends, url
+  ~ [Kharadron Overlords] reinholts sharpshooters: url
+  ~ [Kharadron Overlords] rogue engine: url
+  ~ [Kharadron Overlords] saviours of cinderfall: url
+  ~ [Kharadron Overlords] sigil convocation: abilities, url
+  ~ [Kharadron Overlords] the crimson lash: url
+  ~ [Kharadron Overlords] the horizon seekers: url
+  ~ [Kharadron Overlords] the scarlet jury: points, url (points 300 -> 290)
+  ~ [Kharadron Overlords] urrgars maulerguts: url
+  ~ [Kharadron Overlords] valnirs stormwing: points, url (points 350 -> 320)
+  ~ [Kharadron Overlords] ven densts hounds: points, url (points 230 -> 210)
+  ~ [Kharadron Overlords] heroes of the jade abbey: is_legends, url
+  ~ [Kharadron Overlords] nurgles gift: url
+  ~ [Kharadron Overlords] the blacktalons: url
+  ~ [Lumineth Realm-lords] lyrior uthralle warden of ymetrica: abilities, url
+  ~ [Lumineth Realm-lords] vanari lord regent on lightcourser: points, url (points 130 -> 110)
+  ~ [Lumineth Realm-lords] alarith stonemage: abilities, url
+  ~ [Lumineth Realm-lords] ellania and ellathor eclipsian warsages: abilities, url
+  ~ [Lumineth Realm-lords] hurakan windmage: abilities, url
+  ~ [Lumineth Realm-lords] scinari calligrave: url
+  ~ [Lumineth Realm-lords] scinari cathallar: url
+  ~ [Lumineth Realm-lords] scinari enlightener: abilities, url
+  ~ [Lumineth Realm-lords] scinari loreseeker: url
+  ~ [Lumineth Realm-lords] the light of eltharion: abilities, url
+  ~ [Lumineth Realm-lords] vanari bannerblade: url
+  ~ [Lumineth Realm-lords] vanari lord regent: base_size, url
+  ~ [Lumineth Realm-lords] scourge of aqshy alarith stonemage: points, abilities, url (points 140 -> 130)
+  ~ [Lumineth Realm-lords] scourge of aqshy scinari loreseeker: points, url (points 140 -> 120)
+  ~ [Lumineth Realm-lords] scourge of ghyran the light of eltharion: abilities, is_legends, url
+  ~ [Lumineth Realm-lords] scourge of ghyran vanari bannerblade: is_legends, url
+  ~ [Lumineth Realm-lords] archmage teclis and celennar spirit of hysh: points, abilities, url (points 640 -> 610)
+  ~ [Lumineth Realm-lords] avalenor the stoneheart king: points, url (points 390 -> 370)
+  ~ [Lumineth Realm-lords] sevireth lord of the seventh wind: url
+  ~ [Lumineth Realm-lords] hurakan windchargers: url
+  ~ [Lumineth Realm-lords] vanari dawnriders: points, weapons, url (points 200 -> 190)
+  ~ [Lumineth Realm-lords] alarith stoneguard: url
+  ~ [Lumineth Realm-lords] vanari auralan sentinels: url
+  ~ [Lumineth Realm-lords] vanari auralan wardens: url
+  ~ [Lumineth Realm-lords] vanari bladelords: points, url (points 140 -> 130)
+  ~ [Lumineth Realm-lords] ydrilan riverblades: keywords, abilities, url
+  ~ [Lumineth Realm-lords] myaris purifiers: abilities, url
+  ~ [Lumineth Realm-lords] thyrielles zephyrites: url
+  ~ [Lumineth Realm-lords] alarith spirit of the mountain: url
+  ~ [Lumineth Realm-lords] hurakan spirit of the wind: url
+  ~ [Lumineth Realm-lords] vanari starshard ballista: url
+  ~ [Lumineth Realm-lords] shrine luminor: url
+  ~ [Lumineth Realm-lords] hyshian twinstones: url
+  ~ [Lumineth Realm-lords] rune of petrification: url
+  ~ [Lumineth Realm-lords] sanctum of amyntok: abilities, url
+  ~ [Lumineth Realm-lords] bloodthirsty shiver: url
+  ~ [Lumineth Realm-lords] bundo whalebiter: points, flavor_text, url (points 360 -> 350)
+  ~ [Lumineth Realm-lords] cogfort raiders: points, url (points 410 -> 390)
+  ~ [Lumineth Realm-lords] drekkis privateers: url
+  ~ [Lumineth Realm-lords] drychas talons: url
+  ~ [Lumineth Realm-lords] elthwins thorns: url
+  ~ [Lumineth Realm-lords] exile scavengers: points, url (points 390 -> 380)
+  ~ [Lumineth Realm-lords] fjoris flamebearers: is_legends, url
+  ~ [Lumineth Realm-lords] gotrek gurnisson: points, url (points 320 -> 270)
+  ~ [Lumineth Realm-lords] khinerai death flight: url
+  ~ [Lumineth Realm-lords] krong the club: abilities, url
+  ~ [Lumineth Realm-lords] mask of the deceiver: url
+  ~ [Lumineth Realm-lords] namarti shore raid: points, abilities, url (points 270 -> 260)
+  ~ [Lumineth Realm-lords] norgrimms rune throng: abilities, is_legends, url
+  ~ [Lumineth Realm-lords] reinholts sharpshooters: url
+  ~ [Lumineth Realm-lords] rogue engine: url
+  ~ [Lumineth Realm-lords] saviours of cinderfall: url
+  ~ [Lumineth Realm-lords] skyport profiteers: url
+  ~ [Lumineth Realm-lords] the crimson lash: url
+  ~ [Lumineth Realm-lords] the horizon seekers: url
+  ~ [Lumineth Realm-lords] the twisted branch: abilities, url
+  ~ [Lumineth Realm-lords] valnirs stormwing: points, url (points 350 -> 320)
+  ~ [Lumineth Realm-lords] ven densts hounds: points, url (points 230 -> 210)
+  ~ [Lumineth Realm-lords] heroes of the jade abbey: is_legends, url
+  ~ [Lumineth Realm-lords] nurgles gift: url
+  ~ [Lumineth Realm-lords] snerks troggferhire: points, url (points 200 -> 190)
+  ~ [Lumineth Realm-lords] the blacktalons: url
+  ~ [Seraphon] ripperdactyl chief: points, abilities, weapons, flavor_text, url (points 110 -> 120)
+  ~ [Seraphon] saurus scarveteran on aggradon: points, abilities, weapons, flavor_text, url (points 140 -> 130)
+  ~ [Seraphon] terradon chief: points, abilities, weapons, flavor_text, url (points 100 -> 110)
+  ~ [Seraphon] scourge of aqshy saurus scarveteran on aggradon: abilities, flavor_text, url
+  ~ [Seraphon] lord kroak: move, health, ward, points, keywords, abilities, flavor_text, is_infantry, url (points 410 -> 330)
+  ~ [Seraphon] saurus astrolith bearer: points, abilities, weapons, flavor_text, url (points 100 -> 120)
+  ~ [Seraphon] skink starpriest: points, keywords, abilities, flavor_text, url (points 90 -> 100)
+  ~ [Seraphon] skink starseer: points, keywords, abilities, weapons, flavor_text, url (points 140 -> 120)
+  ~ [Seraphon] slann starmaster: move, ward, points, keywords, abilities, flavor_text, url (points 260 -> 230)
+  ~ [Seraphon] sunblood pack: abilities, weapons, flavor_text, options_text, url
+  ~ [Seraphon] scourge of aqshy slann starmaster: points, abilities, url (points 230 -> 210)
+  ~ [Seraphon] saurus oldblood on carnosaur: health, points, abilities, weapons, flavor_text, url (points 210 -> 300)
+  ~ [Seraphon] saurus scarveteran on carnosaur: health, points, abilities, weapons, flavor_text, url (points 190 -> 260)
+  ~ [Seraphon] skink oracle on troglodon: keywords, abilities, weapons, flavor_text, url
+  ~ [Seraphon] stegadon chief: points, abilities, weapons, flavor_text, options_text, url (points 160 -> 230)
+  ~ [Seraphon] scourge of ghyran saurus oldblood on carnosaur: is_legends, url
+  ~ [Seraphon] spawn of chotec: points, abilities, weapons, flavor_text, url (points 100 -> 130)
+  ~ [Seraphon] terrawings: save, points, abilities, weapons, flavor_text, url (points 70 -> 80)
+  ~ [Seraphon] aggradon lancers: points, abilities, weapons, flavor_text, url (points 200 -> 190)
+  ~ [Seraphon] raptadon chargers: health, points, abilities, weapons, flavor_text, url (points 140 -> 120)
+  ~ [Seraphon] raptadon hunters: health, points, abilities, weapons, flavor_text, url (points 120 -> 130)
+  ~ [Seraphon] ripperdactyl riders: points, abilities, weapons, flavor_text, url (points 100 -> 110)
+  ~ [Seraphon] ripperdactyl riders 2 models: abilities, weapons, flavor_text, url
+  ~ [Seraphon] terradon riders: points, abilities, weapons, flavor_text, url (points 90 -> 110)
+  ~ [Seraphon] terradon riders 2 models: abilities, weapons, flavor_text, url
+  ~ [Seraphon] hunters of huanchi: points, keywords, abilities, weapons, flavor_text, url (points 80 -> 90)
+  ~ [Seraphon] kroxigor: move, abilities, weapons, flavor_text, options_text, url
+  ~ [Seraphon] kroxigor warspawned: move, points, abilities, weapons, flavor_text, options_text, url (points 200 -> 220)
+  ~ [Seraphon] saurus guard: points, abilities, flavor_text, url (points 110 -> 120)
+  ~ [Seraphon] saurus warriors: abilities, flavor_text, url
+  ~ [Seraphon] skinks: points, abilities, weapons, flavor_text, url (points 70 -> 80)
+  ~ [Seraphon] the jaws of itzl: url
+  ~ [Seraphon] the starblood stalkers: url
+  ~ [Seraphon] bastiladon with ark of sotek: points, abilities, weapons, flavor_text, url (points 230 -> 220)
+  ~ [Seraphon] bastiladon with solar engine: abilities, weapons, flavor_text, url
+  ~ [Seraphon] engine of the gods: points, abilities, weapons, flavor_text, url (points 150 -> 200)
+  ~ [Seraphon] stegadon: abilities, weapons, flavor_text, options_text, url
+  ~ [Seraphon] realmshaper engine: control, points, abilities, flavor_text, options_text, url (points 0 -> 20)
+  ~ [Seraphon] bloodthirsty shiver: url
+  ~ [Seraphon] bundo whalebiter: points, flavor_text, url (points 360 -> 350)
+  ~ [Seraphon] cogfort raiders: points, url (points 410 -> 390)
+  ~ [Seraphon] dawnrider lance: points, url (points 260 -> 240)
+  ~ [Seraphon] drekkis privateers: url
+  ~ [Seraphon] drychas talons: url
+  ~ [Seraphon] elthwins thorns: url
+  ~ [Seraphon] exile scavengers: points, url (points 390 -> 380)
+  ~ [Seraphon] fjoris flamebearers: is_legends, url
+  ~ [Seraphon] gotrek gurnisson: points, url (points 320 -> 270)
+  ~ [Seraphon] khinerai death flight: url
+  ~ [Seraphon] krong the club: abilities, url
+  ~ [Seraphon] mask of the deceiver: url
+  ~ [Seraphon] namarti shore raid: points, abilities, url (points 270 -> 260)
+  ~ [Seraphon] norgrimms rune throng: abilities, is_legends, url
+  ~ [Seraphon] reinholts sharpshooters: url
+  ~ [Seraphon] rogue engine: url
+  ~ [Seraphon] saviours of cinderfall: url
+  ~ [Seraphon] sigil convocation: abilities, url
+  ~ [Seraphon] skyport profiteers: url
+  ~ [Seraphon] the crimson lash: url
+  ~ [Seraphon] the horizon seekers: url
+  ~ [Seraphon] the twisted branch: abilities, url
+  ~ [Seraphon] valnirs stormwing: points, url (points 350 -> 320)
+  ~ [Seraphon] ven densts hounds: points, url (points 230 -> 210)
+  ~ [Seraphon] heroes of the jade abbey: is_legends, url
+  ~ [Seraphon] snerks troggferhire: points, url (points 200 -> 190)
+  ~ [Seraphon] the blacktalons: url
+  ~ [Sylvaneth] kelthannor the forest prince: is_legends, url
+  ~ [Sylvaneth] archrevenant: url
+  ~ [Sylvaneth] branchwych: url
+  ~ [Sylvaneth] grove guardian: points, base_size, abilities, url (points 200 -> 190)
+  ~ [Sylvaneth] warsong revenant: points, url (points 190 -> 210)
+  ~ [Sylvaneth] alarielle the everqueen: points, abilities, url (points 620 -> 660)
+  ~ [Sylvaneth] belthanos first thorn of kurnoth: points, url (points 290 -> 300)
+  ~ [Sylvaneth] drycha hamadreth: points, abilities, url (points 250 -> 260)
+  ~ [Sylvaneth] spirit of durthu: url
+  ~ [Sylvaneth] the lady of vines: points, abilities, url (points 280 -> 260)
+  ~ [Sylvaneth] treelord ancient: abilities, url
+  ~ [Sylvaneth] scourge of aqshy treelord ancient: points, abilities, flavor_text, url (points 290 -> 260)
+  ~ [Sylvaneth] scourge of ghyran drycha hamadreth: abilities, is_legends, url
+  ~ [Sylvaneth] revenant seekers: points, url (points 180 -> 170)
+  ~ [Sylvaneth] spiterider lancers: points, url (points 230 -> 220)
+  ~ [Sylvaneth] scourge of ghyran revenant seekers: weapons, is_legends, url
+  ~ [Sylvaneth] kurnoths heralds: url
+  ~ [Sylvaneth] dryads: url
+  ~ [Sylvaneth] gossamid archers: url
+  ~ [Sylvaneth] kurnoth hunters with greatbows: points, url (points 190 -> 170)
+  ~ [Sylvaneth] kurnoth hunters with greatscythes: url
+  ~ [Sylvaneth] kurnoth hunters with greatswords: url
+  ~ [Sylvaneth] spiterevenants: points, url (points 100 -> 110)
+  ~ [Sylvaneth] the twistweald: keywords, url
+  ~ [Sylvaneth] treerevenants: url
+  ~ [Sylvaneth] scourge of aqshy kurnoth hunters with greatswords: points, flavor_text, url (points 220 -> 210)
+  ~ [Sylvaneth] skaeths wild hunt: url
+  ~ [Sylvaneth] yltharis guardians: url
+  ~ [Sylvaneth] treelord: url
+  ~ [Sylvaneth] awakened wyldwood: points, unit_size, base_size, url (points  -> 0)
+  ~ [Sylvaneth] gladewyrm: url
+  ~ [Sylvaneth] spiteswarm hive: url
+  ~ [Sylvaneth] vengeful skullroot: url
+  ~ [Sylvaneth] bloodthirsty shiver: url
+  ~ [Sylvaneth] bundo whalebiter: points, flavor_text, url (points 360 -> 350)
+  ~ [Sylvaneth] cogfort raiders: points, url (points 410 -> 390)
+  ~ [Sylvaneth] dawnrider lance: points, url (points 260 -> 240)
+  ~ [Sylvaneth] drekkis privateers: url
+  ~ [Sylvaneth] fjoris flamebearers: is_legends, url
+  ~ [Sylvaneth] gotrek gurnisson: points, url (points 320 -> 270)
+  ~ [Sylvaneth] khinerai death flight: url
+  ~ [Sylvaneth] krong the club: abilities, url
+  ~ [Sylvaneth] mask of the deceiver: url
+  ~ [Sylvaneth] namarti shore raid: points, abilities, url (points 270 -> 260)
+  ~ [Sylvaneth] norgrimms rune throng: abilities, is_legends, url
+  ~ [Sylvaneth] reinholts sharpshooters: url
+  ~ [Sylvaneth] rogue engine: url
+  ~ [Sylvaneth] saviours of cinderfall: url
+  ~ [Sylvaneth] sigil convocation: abilities, url
+  ~ [Sylvaneth] skyport profiteers: url
+  ~ [Sylvaneth] the crimson lash: url
+  ~ [Sylvaneth] the horizon seekers: url
+  ~ [Sylvaneth] valnirs stormwing: points, url (points 350 -> 320)
+  ~ [Sylvaneth] ven densts hounds: points, url (points 230 -> 210)
+  ~ [Sylvaneth] heroes of the jade abbey: is_legends, url
+  ~ [Sylvaneth] nurgles gift: url
+  ~ [Sylvaneth] the blacktalons: url
+  ~ [Blades of Khorne] karanak: points, abilities, url (points 110 -> 120)
+  ~ [Blades of Khorne] scyla anfingrimm: base_size, url
+  ~ [Blades of Khorne] lord of khorne on juggernaut: url
+  ~ [Blades of Khorne] skullmaster herald of khorne: weapons, url
+  ~ [Blades of Khorne] bloodmaster herald of khorne: points, url (points 120 -> 110)
+  ~ [Blades of Khorne] bloodsecrator: abilities, url
+  ~ [Blades of Khorne] bloodstoker: url
+  ~ [Blades of Khorne] deathbringer: points, url (points 110 -> 120)
+  ~ [Blades of Khorne] mighty lord of khorne: url
+  ~ [Blades of Khorne] realmgore ritualist: weapons, url
+  ~ [Blades of Khorne] skullgrinder: url
+  ~ [Blades of Khorne] skulltaker: points, url (points 120 -> 110)
+  ~ [Blades of Khorne] slaughterpriest: abilities, url
+  ~ [Blades of Khorne] khul ascended: abilities, url
+  ~ [Blades of Khorne] korghos khul: url
+  ~ [Blades of Khorne] skarr bloodwrath: url
+  ~ [Blades of Khorne] scourge of ghyran mighty lord of khorne: is_legends, url
+  ~ [Blades of Khorne] valkia the bloody: url
+  ~ [Blades of Khorne] bloodthirster of insensate rage: abilities, url
+  ~ [Blades of Khorne] bloodthirster of unfettered fury: abilities, url
+  ~ [Blades of Khorne] skarbrand: points, url (points 430 -> 420)
+  ~ [Blades of Khorne] wrath of khorne bloodthirster: abilities, url
+  ~ [Blades of Khorne] herald of khorne on blood throne: url
+  ~ [Blades of Khorne] flesh hounds: url
+  ~ [Blades of Khorne] bloodcrushers: weapons, url
+  ~ [Blades of Khorne] mighty skullcrushers: points, url (points 200 -> 190)
+  ~ [Blades of Khorne] scourge of ghyran bloodcrushers: weapons, is_legends, url
+  ~ [Blades of Khorne] blood warriors: url
+  ~ [Blades of Khorne] bloodletters: points, url (points 150 -> 160)
+  ~ [Blades of Khorne] bloodreavers: url
+  ~ [Blades of Khorne] claws of karanak: url
+  ~ [Blades of Khorne] skullreapers: url
+  ~ [Blades of Khorne] wrathmongers: url
+  ~ [Blades of Khorne] scourge of aqshy blood warriors: flavor_text, url
+  ~ [Blades of Khorne] scourge of aqshy bloodletters: abilities, url
+  ~ [Blades of Khorne] garreks reavers: url
+  ~ [Blades of Khorne] gorechosen of dromm: url
+  ~ [Blades of Khorne] kamandoras blades: abilities, weapons, flavor_text, url
+  ~ [Blades of Khorne] magores fiends: url
+  ~ [Blades of Khorne] khorgorath: points, url (points 120 -> 90)
+  ~ [Blades of Khorne] skull cannon: points, abilities, url (points 120 -> 110)
+  ~ [Blades of Khorne] skull altar: control, points, unit_size, base_size, abilities, url (points  -> 0)
+  ~ [Blades of Khorne] bleeding icon: url
+  ~ [Blades of Khorne] hexgorger skulls: url
+  ~ [Blades of Khorne] wrathaxe: url
+  ~ [Blades of Khorne] cogfort raiders: points, url (points 410 -> 390)
+  ~ [Blades of Khorne] diseased revellers: points, url (points 270 -> 250)
+  ~ [Blades of Khorne] godmarked ascendant: abilities, url
+  ~ [Blades of Khorne] krittoks clawpack: url
+  ~ [Blades of Khorne] krong the club: abilities, url
+  ~ [Blades of Khorne] lord skaldiors chosen: url
+  ~ [Blades of Khorne] oneeyed grunnock: points, abilities, url (points 410 -> 360)
+  ~ [Blades of Khorne] phulgoths shudderhood: url
+  ~ [Blades of Khorne] rogue engine: url
+  ~ [Blades of Khorne] seeker of the dread dirge: points, abilities, url (points 260 -> 250)
+  ~ [Blades of Khorne] the cursesteel battery: abilities, url
+  ~ [Blades of Khorne] the pustules: url
+  ~ [Blades of Khorne] voltklaws enginecoven: points, url (points 380 -> 360)
+  ~ [Blades of Khorne] brands oathbound: points, url (points 190 -> 200)
+  ~ [Blades of Khorne] hargaxs pitbeasts: url
+  ~ [Blades of Khorne] snerks troggferhire: points, url (points 200 -> 190)
+  ~ [Blades of Khorne] squires of the everchosen: url
+  ~ [Disciples of Tzeentch] gaunt summoner on disc of tzeentch: abilities, url
+  ~ [Disciples of Tzeentch] magister on disc of tzeentch: url
+  ~ [Disciples of Tzeentch] tzaangor shaman: url
+  ~ [Disciples of Tzeentch] fatemaster on disc of tzeentch: url
+  ~ [Disciples of Tzeentch] fluxmaster herald of tzeentch on disc: url
+  ~ [Disciples of Tzeentch] the blue scribes: abilities, url
+  ~ [Disciples of Tzeentch] changecaster herald of tzeentch: abilities, url
+  ~ [Disciples of Tzeentch] curseling eye of tzeentch: abilities, url
+  ~ [Disciples of Tzeentch] fatemaster: points, url (points 150 -> 170)
+  ~ [Disciples of Tzeentch] gaunt summoner: abilities, url
+  ~ [Disciples of Tzeentch] magister: url
+  ~ [Disciples of Tzeentch] ogroid thaumaturge: abilities, url
+  ~ [Disciples of Tzeentch] the changeling: abilities, url
+  ~ [Disciples of Tzeentch] pyrofane fusilmajor on ogor warhulk: url
+  ~ [Disciples of Tzeentch] scourge of aqshy ogroid thaumaturge: abilities, url
+  ~ [Disciples of Tzeentch] scourge of ghyran ogroid thaumaturge: is_legends, url
+  ~ [Disciples of Tzeentch] kairos fateweaver: points, abilities, url (points 400 -> 380)
+  ~ [Disciples of Tzeentch] lord of change: points, abilities, url (points 380 -> 390)
+  ~ [Disciples of Tzeentch] fateskimmer herald of tzeentch on burning chariot: url
+  ~ [Disciples of Tzeentch] chaos spawn of tzeentch: points, url (points 60 -> 70)
+  ~ [Disciples of Tzeentch] screamers of tzeentch: url
+  ~ [Disciples of Tzeentch] scourge of aqshy screamers of tzeentch: abilities, url
+  ~ [Disciples of Tzeentch] tzaangor enlightened: url
+  ~ [Disciples of Tzeentch] tzaangor skyfires: url
+  ~ [Disciples of Tzeentch] blue horrors and brimstone horrors: points, url (points 120 -> 130)
+  ~ [Disciples of Tzeentch] exalted flamer of tzeentch: url
+  ~ [Disciples of Tzeentch] flamers of tzeentch: url
+  ~ [Disciples of Tzeentch] jade obelisk: url
+  ~ [Disciples of Tzeentch] kairic acolytes: url
+  ~ [Disciples of Tzeentch] pink horrors: points, url (points 170 -> 160)
+  ~ [Disciples of Tzeentch] tzaangor enlightened on foot: url
+  ~ [Disciples of Tzeentch] tzaangors: url
+  ~ [Disciples of Tzeentch] pyrofane fusiliers: url
+  ~ [Disciples of Tzeentch] pyrofane steelhelms: url
+  ~ [Disciples of Tzeentch] scourge of ghyran kairic acolytes: points, is_legends, url (points 100 -> 110)
+  ~ [Disciples of Tzeentch] ephilims pandaemonium: url
+  ~ [Disciples of Tzeentch] eyes of the nine: url
+  ~ [Disciples of Tzeentch] burning chariot of tzeentch: points, abilities, url (points 130 -> 140)
+  ~ [Disciples of Tzeentch] pyrofane great cannon: url
+  ~ [Disciples of Tzeentch] argent shard: url
+  ~ [Disciples of Tzeentch] burning sigil of tzeentch: url
+  ~ [Disciples of Tzeentch] daemonic simulacrum: url
+  ~ [Disciples of Tzeentch] tome of eyes: url
+  ~ [Disciples of Tzeentch] cogfort raiders: points, url (points 410 -> 390)
+  ~ [Disciples of Tzeentch] diseased revellers: points, url (points 270 -> 250)
+  ~ [Disciples of Tzeentch] godmarked ascendant: abilities, url
+  ~ [Disciples of Tzeentch] krittoks clawpack: url
+  ~ [Disciples of Tzeentch] krong the club: abilities, url
+  ~ [Disciples of Tzeentch] lord skaldiors chosen: url
+  ~ [Disciples of Tzeentch] mistclad revellers: points, url (points 260 -> 240)
+  ~ [Disciples of Tzeentch] oneeyed grunnock: points, abilities, url (points 410 -> 360)
+  ~ [Disciples of Tzeentch] phulgoths shudderhood: url
+  ~ [Disciples of Tzeentch] rogue engine: url
+  ~ [Disciples of Tzeentch] seeker of the dread dirge: points, abilities, url (points 260 -> 250)
+  ~ [Disciples of Tzeentch] the accursed reflection: abilities, url
+  ~ [Disciples of Tzeentch] the cursesteel battery: abilities, url
+  ~ [Disciples of Tzeentch] the exiled one: url
+  ~ [Disciples of Tzeentch] the pustules: url
+  ~ [Disciples of Tzeentch] the red revelation: abilities, url
+  ~ [Disciples of Tzeentch] voltklaws enginecoven: points, url (points 380 -> 360)
+  ~ [Disciples of Tzeentch] brands oathbound: points, url (points 190 -> 200)
+  ~ [Disciples of Tzeentch] hargaxs pitbeasts: url
+  ~ [Disciples of Tzeentch] snerks troggferhire: points, url (points 200 -> 190)
+  ~ [Disciples of Tzeentch] squires of the everchosen: url
+  ~ [Hedonites of Slaanesh] contorted epitome: url
+  ~ [Hedonites of Slaanesh] infernal enrapturess herald of slaanesh: url
+  ~ [Hedonites of Slaanesh] lord of hubris: url
+  ~ [Hedonites of Slaanesh] lord of hysteria: url
+  ~ [Hedonites of Slaanesh] lord of pain: url
+  ~ [Hedonites of Slaanesh] shardspeaker of slaanesh: abilities, url
+  ~ [Hedonites of Slaanesh] sigvald prince of slaanesh: points, url (points 240 -> 230)
+  ~ [Hedonites of Slaanesh] syllesske the vengeful allegiance: points, abilities, url (points 240 -> 220)
+  ~ [Hedonites of Slaanesh] the masque: url
+  ~ [Hedonites of Slaanesh] thricefold discord: abilities, options_text, url
+  ~ [Hedonites of Slaanesh] scourge of aqshy infernal enrapturess herald of slaanesh: points, url (points 80 -> 60)
+  ~ [Hedonites of Slaanesh] scourge of ghyran syllesske the vengeful allegiance: abilities, is_legends, url
+  ~ [Hedonites of Slaanesh] viceleader herald of slaanesh: is_legends, url
+  ~ [Hedonites of Slaanesh] dexcessa the talon of slaanesh: points, url (points 260 -> 240)
+  ~ [Hedonites of Slaanesh] keeper of secrets: points, abilities, url (points 410 -> 400)
+  ~ [Hedonites of Slaanesh] shalaxi helbane: abilities, url
+  ~ [Hedonites of Slaanesh] synessa the voice of slaanesh: points, abilities, url (points 220 -> 200)
+  ~ [Hedonites of Slaanesh] glutos orscollion lord of gluttony: points, abilities, url (points 460 -> 440)
+  ~ [Hedonites of Slaanesh] bladebringer herald on exalted chariot: weapons, url
+  ~ [Hedonites of Slaanesh] bladebringer herald on hellflayer: is_legends, url
+  ~ [Hedonites of Slaanesh] bladebringer herald on seeker chariot: is_legends, url
+  ~ [Hedonites of Slaanesh] fiends: points, url (points 150 -> 140)
+  ~ [Hedonites of Slaanesh] blissbarb seekers: url
+  ~ [Hedonites of Slaanesh] seekers: url
+  ~ [Hedonites of Slaanesh] slickblade seekers: points, url (points 170 -> 160)
+  ~ [Hedonites of Slaanesh] hellstriders: url
+  ~ [Hedonites of Slaanesh] scourge of aqshy blissbarb seekers: flavor_text, url
+  ~ [Hedonites of Slaanesh] blissbarb archers: url
+  ~ [Hedonites of Slaanesh] daemonettes: points, url (points 100 -> 90)
+  ~ [Hedonites of Slaanesh] myrmidesh painbringers: url
+  ~ [Hedonites of Slaanesh] slaangor fiendbloods: points, url (points 140 -> 130)
+  ~ [Hedonites of Slaanesh] symbaresh twinsouls: points, url (points 120 -> 110)
+  ~ [Hedonites of Slaanesh] scourge of ghyran slaangor fiendbloods: weapons, is_legends, url
+  ~ [Hedonites of Slaanesh] the dread pageant: url
+  ~ [Hedonites of Slaanesh] the thricefold discord: url
+  ~ [Hedonites of Slaanesh] hellflayer: abilities, weapons, url
+  ~ [Hedonites of Slaanesh] seeker chariot: url
+  ~ [Hedonites of Slaanesh] exalted chariot: url
+  ~ [Hedonites of Slaanesh] fane of slaanesh: url
+  ~ [Hedonites of Slaanesh] dreadful visage: url
+  ~ [Hedonites of Slaanesh] mesmerising mirror: url
+  ~ [Hedonites of Slaanesh] wheels of excruciation: url
+  ~ [Hedonites of Slaanesh] cogfort raiders: points, url (points 410 -> 390)
+  ~ [Hedonites of Slaanesh] diseased revellers: points, url (points 270 -> 250)
+  ~ [Hedonites of Slaanesh] godmarked ascendant: abilities, url
+  ~ [Hedonites of Slaanesh] krittoks clawpack: url
+  ~ [Hedonites of Slaanesh] krong the club: abilities, url
+  ~ [Hedonites of Slaanesh] lord skaldiors chosen: url
+  ~ [Hedonites of Slaanesh] mask of the deceiver: url
+  ~ [Hedonites of Slaanesh] oneeyed grunnock: points, abilities, url (points 410 -> 360)
+  ~ [Hedonites of Slaanesh] phulgoths shudderhood: url
+  ~ [Hedonites of Slaanesh] rogue engine: url
+  ~ [Hedonites of Slaanesh] seeker of the dread dirge: points, abilities, url (points 260 -> 250)
+  ~ [Hedonites of Slaanesh] seekers of silver: points, abilities, url (points 380 -> 370)
+  ~ [Hedonites of Slaanesh] the coven of thryx: abilities, url
+  ~ [Hedonites of Slaanesh] the cursesteel battery: abilities, url
+  ~ [Hedonites of Slaanesh] the exiled one: url
+  ~ [Hedonites of Slaanesh] the pustules: url
+  ~ [Hedonites of Slaanesh] the red revelation: abilities, url
+  ~ [Hedonites of Slaanesh] voltklaws enginecoven: points, url (points 380 -> 360)
+  ~ [Hedonites of Slaanesh] brands oathbound: points, url (points 190 -> 200)
+  ~ [Hedonites of Slaanesh] hargaxs pitbeasts: url
+  ~ [Hedonites of Slaanesh] snerks troggferhire: points, url (points 200 -> 190)
+  ~ [Hedonites of Slaanesh] squires of the everchosen: url
+  ~ [Maggotkin of Nurgle] harbinger of decay: points, abilities, url (points 140 -> 150)
+  ~ [Maggotkin of Nurgle] horticulous slimux: url
+  ~ [Maggotkin of Nurgle] lord of afflictions: points, url (points 170 -> 150)
+  ~ [Maggotkin of Nurgle] belga the cystwitch: points, abilities, url (points 130 -> 140)
+  ~ [Maggotkin of Nurgle] cankerborn: url
+  ~ [Maggotkin of Nurgle] gelgus pust the prince of sores: url
+  ~ [Maggotkin of Nurgle] gutrot spume: abilities, url
+  ~ [Maggotkin of Nurgle] lord of blights: url
+  ~ [Maggotkin of Nurgle] lord of plagues: url
+  ~ [Maggotkin of Nurgle] poxbringer herald of nurgle: url
+  ~ [Maggotkin of Nurgle] rotbringer sorcerer: url
+  ~ [Maggotkin of Nurgle] shaman foulhoof: abilities, url
+  ~ [Maggotkin of Nurgle] sloppity bilepiper herald of nurgle: url
+  ~ [Maggotkin of Nurgle] spoilpox scrivener herald of nurgle: url
+  ~ [Maggotkin of Nurgle] doktor festus: abilities, weapons, url
+  ~ [Maggotkin of Nurgle] epidemius tallyman of nurgle: url
+  ~ [Maggotkin of Nurgle] bloab rotspawned: abilities, url
+  ~ [Maggotkin of Nurgle] festus the leechlord: points, abilities, flavor_text, url (points 290 -> 270)
+  ~ [Maggotkin of Nurgle] great unclean one: points, abilities, url (points 380 -> 360)
+  ~ [Maggotkin of Nurgle] morbidex twiceborn: abilities, url
+  ~ [Maggotkin of Nurgle] orghotts daemonspew: abilities, url
+  ~ [Maggotkin of Nurgle] rotigus: abilities, url
+  ~ [Maggotkin of Nurgle] the glottkin: abilities, url
+  ~ [Maggotkin of Nurgle] scourge of ghyran rotigus: abilities, is_legends, url
+  ~ [Maggotkin of Nurgle] beast of nurgle: url
+  ~ [Maggotkin of Nurgle] nurglings: url
+  ~ [Maggotkin of Nurgle] plague drones: points, url (points 150 -> 140)
+  ~ [Maggotkin of Nurgle] pusgoyle blightlords: points, abilities, url (points 190 -> 180)
+  ~ [Maggotkin of Nurgle] pusgoyle blightlords 1 model: url
+  ~ [Maggotkin of Nurgle] sloven knights: url
+  ~ [Maggotkin of Nurgle] scourge of aqshy sloven knights: points, url (points 180 -> 170)
+  ~ [Maggotkin of Nurgle] pestigors: url
+  ~ [Maggotkin of Nurgle] plaguebearers: url
+  ~ [Maggotkin of Nurgle] poxwretches: points, url (points 110 -> 120)
+  ~ [Maggotkin of Nurgle] putrid blightkings: url
+  ~ [Maggotkin of Nurgle] rotmire creed: url
+  ~ [Maggotkin of Nurgle] rotswords: url
+  ~ [Maggotkin of Nurgle] scourge of aqshy putrid blightkings: points, abilities, url (points 140 -> 150)
+  ~ [Maggotkin of Nurgle] grandfathers gardeners: url
+  ~ [Maggotkin of Nurgle] the wurmspat: url
+  ~ [Maggotkin of Nurgle] feculent gnarlmaw: control, points, unit_size, base_size, url (points  -> 0)
+  ~ [Maggotkin of Nurgle] cogfort raiders: points, url (points 410 -> 390)
+  ~ [Maggotkin of Nurgle] godmarked ascendant: abilities, url
+  ~ [Maggotkin of Nurgle] krittoks clawpack: url
+  ~ [Maggotkin of Nurgle] krong the club: abilities, url
+  ~ [Maggotkin of Nurgle] lord skaldiors chosen: url
+  ~ [Maggotkin of Nurgle] mask of the deceiver: url
+  ~ [Maggotkin of Nurgle] mistclad revellers: points, url (points 260 -> 240)
+  ~ [Maggotkin of Nurgle] oneeyed grunnock: points, abilities, url (points 410 -> 360)
+  ~ [Maggotkin of Nurgle] rogue engine: url
+  ~ [Maggotkin of Nurgle] seeker of the dread dirge: points, abilities, url (points 260 -> 250)
+  ~ [Maggotkin of Nurgle] seekers of silver: points, abilities, url (points 380 -> 370)
+  ~ [Maggotkin of Nurgle] the accursed reflection: abilities, url
+  ~ [Maggotkin of Nurgle] the coven of thryx: abilities, url
+  ~ [Maggotkin of Nurgle] the cursesteel battery: abilities, url
+  ~ [Maggotkin of Nurgle] the exiled one: url
+  ~ [Maggotkin of Nurgle] the red revelation: abilities, url
+  ~ [Maggotkin of Nurgle] voltklaws enginecoven: points, url (points 380 -> 360)
+  ~ [Maggotkin of Nurgle] brands oathbound: points, url (points 190 -> 200)
+  ~ [Maggotkin of Nurgle] hargaxs pitbeasts: url
+  ~ [Maggotkin of Nurgle] snerks troggferhire: points, url (points 200 -> 190)
+  ~ [Maggotkin of Nurgle] squires of the everchosen: url
+  ~ [Skaven] clawlord on gnawbeast: url
+  ~ [Skaven] archwarlock: points, flavor_text, url (points 140 -> 130)
+  ~ [Skaven] clawlord: url
+  ~ [Skaven] deathmaster: url
+  ~ [Skaven] grey seer: url
+  ~ [Skaven] krittok foulblade: abilities, url
+  ~ [Skaven] master moulder: url
+  ~ [Skaven] warlock bombardier: url
+  ~ [Skaven] warlock engineer: points, url (points 100 -> 90)
+  ~ [Skaven] warlock galvaneer: points, weapons, url (points 120 -> 110)
+  ~ [Skaven] deathmaster crixxit: url
+  ~ [Skaven] plague priest: url
+  ~ [Skaven] lord skreech verminking: abilities, url
+  ~ [Skaven] thanquol on boneripper: abilities, url
+  ~ [Skaven] verminlord corruptor: url
+  ~ [Skaven] verminlord deceiver: points, url (points 360 -> 340)
+  ~ [Skaven] verminlord warbringer: url
+  ~ [Skaven] verminlord warpseer: points, abilities, url (points 300 -> 280)
+  ~ [Skaven] vizzik skour prophet of the horned rat: abilities, url
+  ~ [Skaven] scourge of aqshy verminlord corruptor: points, url (points 290 -> 260)
+  ~ [Skaven] grey seer on screaming bell: abilities, url
+  ~ [Skaven] plague priest on plague furnace: url
+  ~ [Skaven] scourge of aqshy grey seer on screaming bell: abilities, weapons, url
+  ~ [Skaven] scourge of ghyran grey seer on screaming bell: abilities, is_legends, url
+  ~ [Skaven] acolyte globadiers: url
+  ~ [Skaven] clanrats: url
+  ~ [Skaven] plague monks: url
+  ~ [Skaven] plaguepack: points, abilities, url (points 130 -> 120)
+  ~ [Skaven] rat ogors: url
+  ~ [Skaven] ratling guns: url
+  ~ [Skaven] stormfiends: url
+  ~ [Skaven] stormvermin: points, url (points 110 -> 120)
+  ~ [Skaven] warpfire throwers: url
+  ~ [Skaven] warplock jezzails: url
+  ~ [Skaven] warpvolt scourgers: url
+  ~ [Skaven] gutter runners: points, keywords, abilities, flavor_text, options_text, url (points 150 -> 140)
+  ~ [Skaven] night runners: flavor_text, url
+  ~ [Skaven] plague censer bearers: url
+  ~ [Skaven] skabbiks plaguepack: options_text, url
+  ~ [Skaven] skittershanks clawpack: url
+  ~ [Skaven] spiteclaws swarm: url
+  ~ [Skaven] zikkits tunnelpack: abilities, flavor_text, url
+  ~ [Skaven] brood terror: url
+  ~ [Skaven] hell pit abomination: points, url (points 200 -> 190)
+  ~ [Skaven] scourge of ghyran brood terror: is_legends, url
+  ~ [Skaven] doomflayers: abilities, url
+  ~ [Skaven] doomwheel: url
+  ~ [Skaven] plagueclaw: url
+  ~ [Skaven] ratling warpblaster: url
+  ~ [Skaven] warp lightning cannon: url
+  ~ [Skaven] warpgrinder: points, url (points 100 -> 90)
+  ~ [Skaven] gnawhole: control, url
+  ~ [Skaven] bell of doom: url
+  ~ [Skaven] vermintide: url
+  ~ [Skaven] warp lightning vortex: url
+  ~ [Skaven] cogfort raiders: points, url (points 410 -> 390)
+  ~ [Skaven] diseased revellers: points, url (points 270 -> 250)
+  ~ [Skaven] enforcers of the tithe: points, abilities, url (points 470 -> 450)
+  ~ [Skaven] krong the club: abilities, url
+  ~ [Skaven] lord skaldiors chosen: url
+  ~ [Skaven] mask of the deceiver: url
+  ~ [Skaven] mistclad revellers: points, url (points 260 -> 240)
+  ~ [Skaven] oneeyed grunnock: points, abilities, url (points 410 -> 360)
+  ~ [Skaven] phulgoths shudderhood: url
+  ~ [Skaven] rogue engine: url
+  ~ [Skaven] seeker of the dread dirge: points, abilities, url (points 260 -> 250)
+  ~ [Skaven] seekers of silver: points, abilities, url (points 380 -> 370)
+  ~ [Skaven] the accursed reflection: abilities, url
+  ~ [Skaven] the coven of thryx: abilities, url
+  ~ [Skaven] the cursesteel battery: abilities, url
+  ~ [Skaven] the exiled one: url
+  ~ [Skaven] the pustules: url
+  ~ [Skaven] the red revelation: abilities, url
+  ~ [Skaven] urrgars maulerguts: url
+  ~ [Skaven] nurgles gift: url
+  ~ [Skaven] snerks troggferhire: points, url (points 200 -> 190)
+  ~ [Skaven] hargaxs pitbeasts: url
+  ~ [Skaven] brands oathbound: points, url (points 190 -> 200)
+  ~ [Slaves to Darkness] centaurion marshal: points, url (points 120 -> 100)
+  ~ [Slaves to Darkness] chaos lord on daemonic mount: url
+  ~ [Slaves to Darkness] chaos lord on karkadrak: url
+  ~ [Slaves to Darkness] darkoath chieftain on warsteed: url
+  ~ [Slaves to Darkness] eternus blade of the first prince: weapons, url
+  ~ [Slaves to Darkness] gaunt summoner on disc of tzeentch: abilities, url
+  ~ [Slaves to Darkness] singri brand: base_size, url
+  ~ [Slaves to Darkness] scourge of aqshy chaos lord on karkadrak: points, abilities, url (points 200 -> 190)
+  ~ [Slaves to Darkness] chaos lord: url
+  ~ [Slaves to Darkness] chaos sorcerer lord: url
+  ~ [Slaves to Darkness] daemon prince: url
+  ~ [Slaves to Darkness] darkoath chieftain: url
+  ~ [Slaves to Darkness] darkoath warqueen: abilities, url
+  ~ [Slaves to Darkness] exalted hero of chaos: url
+  ~ [Slaves to Darkness] gaunt summoner: abilities, url
+  ~ [Slaves to Darkness] gunnar brand: points, url (points 180 -> 190)
+  ~ [Slaves to Darkness] ogroid myrmidon: url
+  ~ [Slaves to Darkness] athol khul: abilities, url
+  ~ [Slaves to Darkness] abraxia spear of the everchosen: points, weapons, url (points 230 -> 220)
+  ~ [Slaves to Darkness] archaon the everchosen: points, url (points 780 -> 760)
+  ~ [Slaves to Darkness] belakor the dark master: abilities, url
+  ~ [Slaves to Darkness] scourge of ghyran abraxia spear of the everchosen: abilities, weapons, is_legends, url
+  ~ [Slaves to Darkness] chaos lord on manticore: url
+  ~ [Slaves to Darkness] chaos sorcerer lord on manticore: url
+  ~ [Slaves to Darkness] chaos warshrine: abilities, url
+  ~ [Slaves to Darkness] chaos spawn: url
+  ~ [Slaves to Darkness] darkoath wilderfiend: points, url (points 120 -> 130)
+  ~ [Slaves to Darkness] raptoryx: url
+  ~ [Slaves to Darkness] legion of the first prince beasts of nurgle: abilities, flavor_text, options_text, url
+  ~ [Slaves to Darkness] legion of the first prince fiends: options_text, url
+  ~ [Slaves to Darkness] legion of the first prince screamers of tzeentch: flavor_text, options_text, url
+  ~ [Slaves to Darkness] chaos knights: url
+  ~ [Slaves to Darkness] darkoath fellriders: url
+  ~ [Slaves to Darkness] varanguard: url
+  ~ [Slaves to Darkness] legion of the first prince bloodcrushers: points, abilities, flavor_text, options_text, url (points 150 -> 160)
+  ~ [Slaves to Darkness] chaos chosen: url
+  ~ [Slaves to Darkness] chaos furies: url
+  ~ [Slaves to Darkness] chaos legionnaires: keywords, url
+  ~ [Slaves to Darkness] chaos warriors: url
+  ~ [Slaves to Darkness] darkoath marauders: url
+  ~ [Slaves to Darkness] darkoath savagers: points, url (points 90 -> 110)
+  ~ [Slaves to Darkness] ogroid theridons: url
+  ~ [Slaves to Darkness] the oathsworn kin: abilities, url
+  ~ [Slaves to Darkness] legion of the first prince bloodletters: points, options_text, url (points 170 -> 180)
+  ~ [Slaves to Darkness] legion of the first prince flamers of tzeentch: abilities, flavor_text, options_text, url
+  ~ [Slaves to Darkness] legion of the first prince plaguebearers: options_text, url
+  ~ [Slaves to Darkness] scourge of aqshy chaos warriors: url
+  ~ [Slaves to Darkness] corvus cabal: url
+  ~ [Slaves to Darkness] cypher lords: url
+  ~ [Slaves to Darkness] godsworn hunt: url
+  ~ [Slaves to Darkness] horns of hashut: url
+  ~ [Slaves to Darkness] iron golem: url
+  ~ [Slaves to Darkness] khagras ravagers: url
+  ~ [Slaves to Darkness] scions of the flame: url
+  ~ [Slaves to Darkness] spire tyrants: url
+  ~ [Slaves to Darkness] splintered fang: url
+  ~ [Slaves to Darkness] tarantulos brood: url
+  ~ [Slaves to Darkness] the gnarlspirit pack: url
+  ~ [Slaves to Darkness] the unmade: url
+  ~ [Slaves to Darkness] untamed beasts: url
+  ~ [Slaves to Darkness] fomoroid crusher: url
+  ~ [Slaves to Darkness] mindstealer sphiranx: url
+  ~ [Slaves to Darkness] mutalith vortex beast: url
+  ~ [Slaves to Darkness] slaughterbrute: url
+  ~ [Slaves to Darkness] soul grinder: url
+  ~ [Slaves to Darkness] chaos chariot: url
+  ~ [Slaves to Darkness] gorebeast chariot: url
+  ~ [Slaves to Darkness] legion of the first prince hellflayer: abilities, flavor_text, options_text, url
+  ~ [Slaves to Darkness] nexus chaotica: control, url
+  ~ [Slaves to Darkness] darkfire daemonrift: url
+  ~ [Slaves to Darkness] eightfold doomsigil: url
+  ~ [Slaves to Darkness] realmscourge rupture: url
+  ~ [Slaves to Darkness] cogfort raiders: points, url (points 410 -> 390)
+  ~ [Slaves to Darkness] diseased revellers: points, url (points 270 -> 250)
+  ~ [Slaves to Darkness] exile scavengers: points, url (points 390 -> 380)
+  ~ [Slaves to Darkness] krittoks clawpack: url
+  ~ [Slaves to Darkness] krong the club: abilities, url
+  ~ [Slaves to Darkness] mask of the deceiver: url
+  ~ [Slaves to Darkness] mistclad revellers: points, url (points 260 -> 240)
+  ~ [Slaves to Darkness] oneeyed grunnock: points, abilities, url (points 410 -> 360)
+  ~ [Slaves to Darkness] phulgoths shudderhood: url
+  ~ [Slaves to Darkness] rogue engine: url
+  ~ [Slaves to Darkness] seeker of the dread dirge: points, abilities, url (points 260 -> 250)
+  ~ [Slaves to Darkness] seekers of silver: points, abilities, url (points 380 -> 370)
+  ~ [Slaves to Darkness] the accursed reflection: abilities, url
+  ~ [Slaves to Darkness] the coven of thryx: abilities, url
+  ~ [Slaves to Darkness] the cursesteel battery: abilities, url
+  ~ [Slaves to Darkness] the exiled one: url
+  ~ [Slaves to Darkness] the pustules: url
+  ~ [Slaves to Darkness] the red revelation: abilities, url
+  ~ [Slaves to Darkness] the scarlet jury: points, url (points 300 -> 290)
+  ~ [Slaves to Darkness] urrgars maulerguts: url
+  ~ [Slaves to Darkness] voltklaws enginecoven: points, abilities, url (points 380 -> 360)
+  ~ [Slaves to Darkness] nurgles gift: url
+  ~ [Slaves to Darkness] snerks troggferhire: points, url (points 200 -> 190)
+  ~ [Slaves to Darkness] squires of the everchosen: url
+  ~ [Helsmiths of Hashut] ashen elder: url
+  ~ [Helsmiths of Hashut] daemonsmith: url
+  ~ [Helsmiths of Hashut] war despot: url
+  ~ [Helsmiths of Hashut] scourge of ghyran war despot: abilities, is_legends, url
+  ~ [Helsmiths of Hashut] daemonsmith on infernal taurus: url
+  ~ [Helsmiths of Hashut] urak taar the first daemonsmith: abilities, url
+  ~ [Helsmiths of Hashut] scourge of aqshy daemonsmith on infernal taurus: url
+  ~ [Helsmiths of Hashut] anointed sentinels: url
+  ~ [Helsmiths of Hashut] bull centaurs: url
+  ~ [Helsmiths of Hashut] scourge of aqshy anointed sentinels: url
+  ~ [Helsmiths of Hashut] hobgrot vandalz: points, url (points 70 -> 80)
+  ~ [Helsmiths of Hashut] infernal cohort with hashutite blades: url
+  ~ [Helsmiths of Hashut] infernal cohort with hashutite spears: url
+  ~ [Helsmiths of Hashut] infernal razers with blunderbusses: url
+  ~ [Helsmiths of Hashut] infernal razers with flamehurlers: url
+  ~ [Helsmiths of Hashut] scourge of ghyran infernal cohort with hashutite blades: abilities, flavor_text, is_legends, url
+  ~ [Helsmiths of Hashut] the blood of the bull: flavor_text, url
+  ~ [Helsmiths of Hashut] deathshrieker rocket battery: url
+  ~ [Helsmiths of Hashut] dominator engine with bane maces: url
+  ~ [Helsmiths of Hashut] dominator engine with immolation cannons: abilities, url
+  ~ [Helsmiths of Hashut] tormentor bombard: points, url (points 140 -> 130)
+  ~ [Helsmiths of Hashut] cogfort raiders: points, url (points 410 -> 390)
+  ~ [Helsmiths of Hashut] diseased revellers: points, url (points 270 -> 250)
+  ~ [Helsmiths of Hashut] enforcers of the tithe: points, abilities, url (points 470 -> 450)
+  ~ [Helsmiths of Hashut] krong the club: abilities, url
+  ~ [Helsmiths of Hashut] lord skaldiors chosen: url
+  ~ [Helsmiths of Hashut] mask of the deceiver: url
+  ~ [Helsmiths of Hashut] mistclad revellers: points, url (points 260 -> 240)
+  ~ [Helsmiths of Hashut] oneeyed grunnock: points, abilities, url (points 410 -> 360)
+  ~ [Helsmiths of Hashut] phulgoths shudderhood: url
+  ~ [Helsmiths of Hashut] rogue engine: url
+  ~ [Helsmiths of Hashut] seekers of silver: points, abilities, url (points 380 -> 370)
+  ~ [Helsmiths of Hashut] the accursed reflection: abilities, url
+  ~ [Helsmiths of Hashut] the exiled one: url
+  ~ [Helsmiths of Hashut] the pustules: url
+  ~ [Helsmiths of Hashut] the red revelation: abilities, url
+  ~ [Helsmiths of Hashut] urrgars maulerguts: url
+  ~ [Helsmiths of Hashut] brands oathbound: points, url (points 190 -> 200)
+  ~ [Helsmiths of Hashut] hargaxs pitbeasts: url
+  ~ [Helsmiths of Hashut] nurgles gift: url
+  ~ [Flesh-eater Courts] abhorrant archregent: points, abilities, url (points 140 -> 120)
+  ~ [Flesh-eater Courts] abhorrant cardinal: points, abilities, url (points 130 -> 120)
+  ~ [Flesh-eater Courts] abhorrant ghoul king: points, abilities, url (points 100 -> 90)
+  ~ [Flesh-eater Courts] abhorrant gorewarden: points, url (points 140 -> 120)
+  ~ [Flesh-eater Courts] crypt haunter courtier: points, url (points 120 -> 100)
+  ~ [Flesh-eater Courts] crypt infernal courtier: points, url (points 140 -> 120)
+  ~ [Flesh-eater Courts] grand justice gormayne: points, abilities, url (points 110 -> 100)
+  ~ [Flesh-eater Courts] high falconer felgryn: points, abilities, url (points 120 -> 110)
+  ~ [Flesh-eater Courts] marrowscroll herald: url
+  ~ [Flesh-eater Courts] royal decapitator: points, url (points 100 -> 80)
+  ~ [Flesh-eater Courts] scourge of aqshy royal decapitator: points, url (points 100 -> 90)
+  ~ [Flesh-eater Courts] scourge of ghyran abhorrant ghoul king: abilities, is_legends, url
+  ~ [Flesh-eater Courts] scourge of ghyran abhorrant gorewarden: is_legends, url
+  ~ [Flesh-eater Courts] crypt ghast courtier: url
+  ~ [Flesh-eater Courts] abhorrant ghoul king on royal terrorgheist: points, abilities, url (points 400 -> 390)
+  ~ [Flesh-eater Courts] abhorrant ghoul king on royal zombie dragon: points, abilities, url (points 400 -> 390)
+  ~ [Flesh-eater Courts] nagash supreme lord of the undead: abilities, url
+  ~ [Flesh-eater Courts] ushoran mortarch of delusion: points, abilities, url (points 450 -> 430)
+  ~ [Flesh-eater Courts] varghulf courtier: points, base_size, url (points 100 -> 80)
+  ~ [Flesh-eater Courts] scourge of aqshy varghulf courtier: points, abilities, url (points 110 -> 90)
+  ~ [Flesh-eater Courts] morbheg knights: url
+  ~ [Flesh-eater Courts] crypt flayers: points, url (points 140 -> 120)
+  ~ [Flesh-eater Courts] crypt flayers 2 models: url
+  ~ [Flesh-eater Courts] crypt ghouls: url
+  ~ [Flesh-eater Courts] crypt horrors: points, url (points 150 -> 140)
+  ~ [Flesh-eater Courts] crypt horrors 2 models: url
+  ~ [Flesh-eater Courts] cryptguard: url
+  ~ [Flesh-eater Courts] royal beastflayers: points, abilities, url (points 120 -> 110)
+  ~ [Flesh-eater Courts] the grymwatch: url
+  ~ [Flesh-eater Courts] the skinnerkin: url
+  ~ [Flesh-eater Courts] royal terrorgheist: url
+  ~ [Flesh-eater Courts] royal zombie dragon: url
+  ~ [Flesh-eater Courts] charnel throne: points, url (points 10 -> 0)
+  ~ [Flesh-eater Courts] cadaverous barricade: url
+  ~ [Flesh-eater Courts] chalice of ushoran: url
+  ~ [Flesh-eater Courts] corpsemare stampede: url
+  ~ [Flesh-eater Courts] big drogg fortkicka: points, abilities, url (points 440 -> 370)
+  ~ [Flesh-eater Courts] blades of the hollow king: url
+  ~ [Flesh-eater Courts] casket of resurrections: points, url (points 180 -> 170)
+  ~ [Flesh-eater Courts] cogfort raiders: points, url (points 410 -> 390)
+  ~ [Flesh-eater Courts] craventhrone executioners: url
+  ~ [Flesh-eater Courts] enforcers of the tithe: points, abilities, url (points 470 -> 450)
+  ~ [Flesh-eater Courts] heralds of the bonetithe: abilities, url
+  ~ [Flesh-eater Courts] karahtets siege breaker: abilities, url
+  ~ [Flesh-eater Courts] krong the club: abilities, url
+  ~ [Flesh-eater Courts] mask of the deceiver: url
+  ~ [Flesh-eater Courts] rogue engine: url
+  ~ [Flesh-eater Courts] scions of the necropolis: points, url (points 770 -> 720)
+  ~ [Flesh-eater Courts] the beast of castle sternieste: url
+  ~ [Flesh-eater Courts] the liches hand: abilities, url
+  ~ [Flesh-eater Courts] the lostsong spirits: url
+  ~ [Flesh-eater Courts] urrgars maulerguts: url
+  ~ [Flesh-eater Courts] neferatas royal echelon: points, abilities, url (points 710 -> 690)
+  ~ [Flesh-eater Courts] nurgles gift: url
+  ~ [Flesh-eater Courts] the sorrowmourn choir: abilities, url
+  ~ [Flesh-eater Courts] the sternieste garrison: abilities, url
+  ~ [Flesh-eater Courts] veremords shamblers: url
+  ~ [Nighthaunt] knight of shrouds on ethereal steed: points, url (points 160 -> 140)
+  ~ [Nighthaunt] reikenor the grimhailer: abilities, url
+  ~ [Nighthaunt] guardian of souls: url
+  ~ [Nighthaunt] knight of shrouds: url
+  ~ [Nighthaunt] krulghast cruciator: points, url (points 150 -> 160)
+  ~ [Nighthaunt] kurdoss valentian the craven king: url
+  ~ [Nighthaunt] lady olynder mortarch of grief: points, abilities, url (points 320 -> 300)
+  ~ [Nighthaunt] lord executioner: points, url (points 160 -> 150)
+  ~ [Nighthaunt] lord vitriolic: url
+  ~ [Nighthaunt] scriptor mortis: weapons, url
+  ~ [Nighthaunt] spirit torment: url
+  ~ [Nighthaunt] cairn wraith: url
+  ~ [Nighthaunt] tomb banshee: weapons, url
+  ~ [Nighthaunt] scourge of ghyran kurdoss valentian the craven king: is_legends, url
+  ~ [Nighthaunt] nagash supreme lord of the undead: abilities, url
+  ~ [Nighthaunt] awlrach the drowner: url
+  ~ [Nighthaunt] dreadblade harrows: points, url (points 120 -> 110)
+  ~ [Nighthaunt] hexwraiths: url
+  ~ [Nighthaunt] bladegheist revenants: points, url (points 200 -> 190)
+  ~ [Nighthaunt] chainghasts: url
+  ~ [Nighthaunt] chainrasps: url
+  ~ [Nighthaunt] craventhrone guard: url
+  ~ [Nighthaunt] dreadscythe harridans: url
+  ~ [Nighthaunt] grimghast reapers: url
+  ~ [Nighthaunt] myrmourn banshees: url
+  ~ [Nighthaunt] pyregheists: keywords, abilities, url
+  ~ [Nighthaunt] spirit hosts: url
+  ~ [Nighthaunt] glaivewraith stalkers: abilities, weapons, url
+  ~ [Nighthaunt] scourge of aqshy spirit hosts: url
+  ~ [Nighthaunt] the headsmens curse: weapons, url
+  ~ [Nighthaunt] thorns of the briar queen: weapons, url
+  ~ [Nighthaunt] black coach: url
+  ~ [Nighthaunt] scourge of aqshy black coach: abilities, url
+  ~ [Nighthaunt] scourge of ghyran black coach: weapons, is_legends, url
+  ~ [Nighthaunt] nexus of grief: url
+  ~ [Nighthaunt] mortalis terminexus: abilities, url
+  ~ [Nighthaunt] shyish reaper: url
+  ~ [Nighthaunt] vault of souls: url
+  ~ [Nighthaunt] big drogg fortkicka: points, abilities, url (points 440 -> 370)
+  ~ [Nighthaunt] blades of the hollow king: url
+  ~ [Nighthaunt] cogfort raiders: points, url (points 410 -> 390)
+  ~ [Nighthaunt] heralds of the bonetithe: abilities, url
+  ~ [Nighthaunt] karahtets siege breaker: abilities, url
+  ~ [Nighthaunt] krong the club: abilities, url
+  ~ [Nighthaunt] mask of the deceiver: url
+  ~ [Nighthaunt] rogue engine: url
+  ~ [Nighthaunt] scions of the necropolis: points, url (points 770 -> 720)
+  ~ [Nighthaunt] the beast of castle sternieste: url
+  ~ [Nighthaunt] the horror of hallows watch: points, url (points 230 -> 220)
+  ~ [Nighthaunt] the liches hand: abilities, url
+  ~ [Nighthaunt] the lostsong spirits: url
+  ~ [Nighthaunt] the scarlet jury: points, url (points 300 -> 290)
+  ~ [Nighthaunt] jerrions delegation: points, url (points 480 -> 460)
+  ~ [Nighthaunt] neferatas royal echelon: points, abilities, url (points 710 -> 690)
+  ~ [Nighthaunt] the sternieste garrison: abilities, url
+  ~ [Nighthaunt] the summerkings entourage: abilities, url
+  ~ [Nighthaunt] veremords shamblers: url
+  ~ [Ossiarch Bonereapers] archkavalos zandtos: url
+  ~ [Ossiarch Bonereapers] liegekavalos: url
+  ~ [Ossiarch Bonereapers] katakros mortarch of the necropolis: points, abilities, url (points 450 -> 420)
+  ~ [Ossiarch Bonereapers] liegemortek: url
+  ~ [Ossiarch Bonereapers] mortisan boneshaper: url
+  ~ [Ossiarch Bonereapers] mortisan ossifector: url
+  ~ [Ossiarch Bonereapers] mortisan soulmason: abilities, url
+  ~ [Ossiarch Bonereapers] mortisan soulreaper: url
+  ~ [Ossiarch Bonereapers] vokmortian master of the bonetithe: abilities, url
+  ~ [Ossiarch Bonereapers] scourge of aqshy vokmortian master of the bonetithe: abilities, url
+  ~ [Ossiarch Bonereapers] scourge of ghyran mortisan boneshaper: is_legends, url
+  ~ [Ossiarch Bonereapers] arkhan the black mortarch of sacrament: abilities, url
+  ~ [Ossiarch Bonereapers] nagash supreme lord of the undead: abilities, url
+  ~ [Ossiarch Bonereapers] the grand necromystic: abilities, url
+  ~ [Ossiarch Bonereapers] liegekavalos on war chariot: points, url (points 180 -> 150)
+  ~ [Ossiarch Bonereapers] teratic cohort: url
+  ~ [Ossiarch Bonereapers] kavalos deathriders: url
+  ~ [Ossiarch Bonereapers] immortis guard: url
+  ~ [Ossiarch Bonereapers] morghast archai: url
+  ~ [Ossiarch Bonereapers] morghast harbingers: url
+  ~ [Ossiarch Bonereapers] mortek guard: weapons, url
+  ~ [Ossiarch Bonereapers] mortek triaxes: url
+  ~ [Ossiarch Bonereapers] mortis reapers: url
+  ~ [Ossiarch Bonereapers] necropolis stalkers: url
+  ~ [Ossiarch Bonereapers] scourge of aqshy mortis reapers: points, url (points 90 -> 80)
+  ~ [Ossiarch Bonereapers] scourge of ghyran mortek guard: points, abilities, is_legends, url (points 110 -> 100)
+  ~ [Ossiarch Bonereapers] kainans reapers: keywords, url
+  ~ [Ossiarch Bonereapers] thanateks tithe: url
+  ~ [Ossiarch Bonereapers] gothizzar harvester: url
+  ~ [Ossiarch Bonereapers] kavalos war chariot: points, url (points 140 -> 120)
+  ~ [Ossiarch Bonereapers] mortek crawler: url
+  ~ [Ossiarch Bonereapers] bonetithe nexus: abilities, url
+  ~ [Ossiarch Bonereapers] bonetithe shrieker: url
+  ~ [Ossiarch Bonereapers] nightmare predator: url
+  ~ [Ossiarch Bonereapers] soulstealer carrion: url
+  ~ [Ossiarch Bonereapers] big drogg fortkicka: points, abilities, url (points 440 -> 370)
+  ~ [Ossiarch Bonereapers] blades of the hollow king: url
+  ~ [Ossiarch Bonereapers] casket of resurrections: points, url (points 180 -> 170)
+  ~ [Ossiarch Bonereapers] cogfort raiders: points, url (points 410 -> 390)
+  ~ [Ossiarch Bonereapers] craventhrone executioners: url
+  ~ [Ossiarch Bonereapers] exile scavengers: points, url (points 390 -> 380)
+  ~ [Ossiarch Bonereapers] krong the club: abilities, url
+  ~ [Ossiarch Bonereapers] mask of the deceiver: url
+  ~ [Ossiarch Bonereapers] rogue engine: url
+  ~ [Ossiarch Bonereapers] skyport profiteers: abilities, url
+  ~ [Ossiarch Bonereapers] the beast of castle sternieste: url
+  ~ [Ossiarch Bonereapers] the horror of hallows watch: points, url (points 230 -> 220)
+  ~ [Ossiarch Bonereapers] the lostsong spirits: url
+  ~ [Ossiarch Bonereapers] the scarlet jury: points, url (points 300 -> 290)
+  ~ [Ossiarch Bonereapers] urrgars maulerguts: url
+  ~ [Ossiarch Bonereapers] jerrions delegation: points, url (points 480 -> 460)
+  ~ [Ossiarch Bonereapers] neferatas royal echelon: points, abilities, url (points 710 -> 690)
+  ~ [Ossiarch Bonereapers] snerks troggferhire: points, url (points 200 -> 190)
+  ~ [Ossiarch Bonereapers] the sorrowmourn choir: abilities, url
+  ~ [Ossiarch Bonereapers] the sternieste garrison: abilities, url
+  ~ [Ossiarch Bonereapers] the summerkings entourage: abilities, url
+  ~ [Ossiarch Bonereapers] veremords shamblers: url
+  ~ [Soulblight Gravelords] belladamma volga first of the vyrkos: points, abilities, url (points 200 -> 180)
+  ~ [Soulblight Gravelords] vampire lord on nightmare steed: points, url (points 170 -> 150)
+  ~ [Soulblight Gravelords] wight king on skeletal steed: url
+  ~ [Soulblight Gravelords] wight lord on skeletal steed: url
+  ~ [Soulblight Gravelords] blades of the hollow king: abilities, flavor_text, url
+  ~ [Soulblight Gravelords] ivya volga the outcast: points, abilities, url (points 100 -> 90)
+  ~ [Soulblight Gravelords] kritza the rat prince: url
+  ~ [Soulblight Gravelords] lady annika the thirsting blade: url
+  ~ [Soulblight Gravelords] necromancer: url
+  ~ [Soulblight Gravelords] radukar the wolf: abilities, url
+  ~ [Soulblight Gravelords] sekhar fang of nulahmia: points, abilities, url (points 160 -> 140)
+  ~ [Soulblight Gravelords] vampire lord: points, url (points 140 -> 120)
+  ~ [Soulblight Gravelords] wight king: url
+  ~ [Soulblight Gravelords] cado ezechiar the hollow king: abilities, url
+  ~ [Soulblight Gravelords] gorslav the gravekeeper: abilities, url
+  ~ [Soulblight Gravelords] scourge of ghyran sekhar fang of nulahmia: abilities, is_legends, url
+  ~ [Soulblight Gravelords] torgillius the chamberlain: abilities, url
+  ~ [Soulblight Gravelords] watch captain halgrim: url
+  ~ [Soulblight Gravelords] lauka vai mother of nightmares: abilities, url
+  ~ [Soulblight Gravelords] mannfred von carstein mortarch of night: abilities, url
+  ~ [Soulblight Gravelords] nagash supreme lord of the undead: abilities, url
+  ~ [Soulblight Gravelords] neferata mortarch of blood: points, abilities, url (points 450 -> 430)
+  ~ [Soulblight Gravelords] prince vhordrai: abilities, url
+  ~ [Soulblight Gravelords] radukar the beast: points, abilities, url (points 250 -> 240)
+  ~ [Soulblight Gravelords] vengorian lord: url
+  ~ [Soulblight Gravelords] scourge of aqshy vengorian lord: flavor_text, url
+  ~ [Soulblight Gravelords] vampire lord on zombie dragon: url
+  ~ [Soulblight Gravelords] coven throne: points, url (points 210 -> 190)
+  ~ [Soulblight Gravelords] mortis engine: points, url (points 210 -> 190)
+  ~ [Soulblight Gravelords] bloodseeker palanquin: abilities, url
+  ~ [Soulblight Gravelords] dire wolves: url
+  ~ [Soulblight Gravelords] fell bats: points, url (points 90 -> 100)
+  ~ [Soulblight Gravelords] vargskyr: url
+  ~ [Soulblight Gravelords] barrow knights: url
+  ~ [Soulblight Gravelords] blood knights: points, url (points 210 -> 190)
+  ~ [Soulblight Gravelords] askurgan trueblades: points, abilities, url (points 150 -> 160)
+  ~ [Soulblight Gravelords] barrow guard: url
+  ~ [Soulblight Gravelords] deadwalker zombies: url
+  ~ [Soulblight Gravelords] deathrattle skeletons: url
+  ~ [Soulblight Gravelords] vargheists: url
+  ~ [Soulblight Gravelords] kosargi nightguard: url
+  ~ [Soulblight Gravelords] vyrkos bloodborn: abilities, url
+  ~ [Soulblight Gravelords] the crimson court: url
+  ~ [Soulblight Gravelords] the exiled dead: url
+  ~ [Soulblight Gravelords] the sepulchral guard: url
+  ~ [Soulblight Gravelords] the sons of velmorn: url
+  ~ [Soulblight Gravelords] zondaras gravebreakers: url
+  ~ [Soulblight Gravelords] revenant draconith: url
+  ~ [Soulblight Gravelords] scourge of aqshy revenant draconith: points, abilities, url (points 290 -> 270)
+  ~ [Soulblight Gravelords] terrorgheist: url
+  ~ [Soulblight Gravelords] corpse cart: url
+  ~ [Soulblight Gravelords] scourge of ghyran corpse cart: is_legends, url
+  ~ [Soulblight Gravelords] cursed sepulchre: control, url
+  ~ [Soulblight Gravelords] hand of nagash: url
+  ~ [Soulblight Gravelords] sanguine swarm: url
+  ~ [Soulblight Gravelords] unholy reliquary: url
+  ~ [Soulblight Gravelords] big drogg fortkicka: points, abilities, url (points 440 -> 370)
+  ~ [Soulblight Gravelords] casket of resurrections: points, url (points 180 -> 170)
+  ~ [Soulblight Gravelords] cogfort raiders: points, url (points 410 -> 390)
+  ~ [Soulblight Gravelords] craventhrone executioners: url
+  ~ [Soulblight Gravelords] enforcers of the tithe: points, abilities, url (points 470 -> 450)
+  ~ [Soulblight Gravelords] exile scavengers: points, url (points 390 -> 380)
+  ~ [Soulblight Gravelords] heralds of the bonetithe: abilities, url
+  ~ [Soulblight Gravelords] karahtets siege breaker: abilities, url
+  ~ [Soulblight Gravelords] krong the club: abilities, url
+  ~ [Soulblight Gravelords] mask of the deceiver: url
+  ~ [Soulblight Gravelords] rogue engine: url
+  ~ [Soulblight Gravelords] scions of the necropolis: points, url (points 770 -> 720)
+  ~ [Soulblight Gravelords] skyport profiteers: abilities, url
+  ~ [Soulblight Gravelords] the horror of hallows watch: points, url (points 230 -> 220)
+  ~ [Soulblight Gravelords] the liches hand: abilities, url
+  ~ [Soulblight Gravelords] the lostsong spirits: url
+  ~ [Soulblight Gravelords] the scarlet jury: points, url (points 300 -> 290)
+  ~ [Soulblight Gravelords] urrgars maulerguts: url
+  ~ [Soulblight Gravelords] jerrions delegation: points, url (points 480 -> 460)
+  ~ [Soulblight Gravelords] snerks troggferhire: points, url (points 200 -> 190)
+  ~ [Soulblight Gravelords] the sorrowmourn choir: abilities, url
+  ~ [Soulblight Gravelords] the summerkings entourage: abilities, url
+  ~ [Gloomspite Gitz] droggz da sunchompa: points, url (points 150 -> 130)
+  ~ [Gloomspite Gitz] loonboss on giant cave squig: abilities, url
+  ~ [Gloomspite Gitz] snarlboss: points, url (points 100 -> 90)
+  ~ [Gloomspite Gitz] scuttleboss on gigantic spider: url
+  ~ [Gloomspite Gitz] fungoid caveshaman: url
+  ~ [Gloomspite Gitz] loonboss: points, url (points 80 -> 70)
+  ~ [Gloomspite Gitz] rabblerowza: url
+  ~ [Gloomspite Gitz] skragrott the loonking: points, abilities, url (points 200 -> 190)
+  ~ [Gloomspite Gitz] squigboss with gnashasquig: url
+  ~ [Gloomspite Gitz] webspinner shaman: abilities, url
+  ~ [Gloomspite Gitz] loonboss with giant cave squig: url
+  ~ [Gloomspite Gitz] madcap shaman: url
+  ~ [Gloomspite Gitz] mollog: url
+  ~ [Gloomspite Gitz] dankhold troggboss: url
+  ~ [Gloomspite Gitz] kragnos the end of empires: url
+  ~ [Gloomspite Gitz] loonboss on mangler squigs: url
+  ~ [Gloomspite Gitz] trugg the troggoth king: points, url (points 340 -> 320)
+  ~ [Gloomspite Gitz] webspinner shaman on arachnarok spider: url
+  ~ [Gloomspite Gitz] frazzlegit shaman on warwheela: points, url (points 120 -> 110)
+  ~ [Gloomspite Gitz] snarlboss on warwheela: points, url (points 120 -> 110)
+  ~ [Gloomspite Gitz] squig herd: url
+  ~ [Gloomspite Gitz] boingrot bounderz: url
+  ~ [Gloomspite Gitz] snarlfang riders: url
+  ~ [Gloomspite Gitz] snarlpack cavalry: points, url (points 100 -> 90)
+  ~ [Gloomspite Gitz] spider riders: url
+  ~ [Gloomspite Gitz] squig hoppers: url
+  ~ [Gloomspite Gitz] wolfgit retinue: url
+  ~ [Gloomspite Gitz] rippas snarlfangs: url
+  ~ [Gloomspite Gitz] fellwater troggoths: points, url (points 160 -> 150)
+  ~ [Gloomspite Gitz] gobbapalooza: points, url (points 150 -> 140)
+  ~ [Gloomspite Gitz] loonsmasha fanatics: url
+  ~ [Gloomspite Gitz] moonclan shootas: url
+  ~ [Gloomspite Gitz] moonclan stabbas: url
+  ~ [Gloomspite Gitz] rockgut troggoths: url
+  ~ [Gloomspite Gitz] sneaky snufflers: url
+  ~ [Gloomspite Gitz] sporesplatta fanatics: url
+  ~ [Gloomspite Gitz] scourge of aqshy fellwater troggoths: url
+  ~ [Gloomspite Gitz] scourge of ghyran loonsmasha fanatics: is_legends, url
+  ~ [Gloomspite Gitz] scourge of ghyran sporesplatta fanatics: is_legends, url
+  ~ [Gloomspite Gitz] borgits beastgrabbaz: url
+  ~ [Gloomspite Gitz] grinkraks looncourt: url
+  ~ [Gloomspite Gitz] zarbags gitz: url
+  ~ [Gloomspite Gitz] arachnarok spider with flinger: points, url (points 210 -> 190)
+  ~ [Gloomspite Gitz] arachnarok spider with spiderfang warparty: points, url (points 200 -> 180)
+  ~ [Gloomspite Gitz] dankhold troggoth: url
+  ~ [Gloomspite Gitz] mangler squigs: url
+  ~ [Gloomspite Gitz] skitterstrand arachnarok: points, url (points 180 -> 160)
+  ~ [Gloomspite Gitz] aleguzzler gargant: url
+  ~ [Gloomspite Gitz] doom diver catapult: url
+  ~ [Gloomspite Gitz] sunsteala wheelas: url
+  ~ [Gloomspite Gitz] scourge of aqshy sunsteala wheelas: weapons, flavor_text, url
+  ~ [Gloomspite Gitz] bad moon loonshrine: url
+  ~ [Gloomspite Gitz] malevolent moon: url
+  ~ [Gloomspite Gitz] morks mighty mushroom: url
+  ~ [Gloomspite Gitz] scrapskuttles arachnacauldron: url
+  ~ [Gloomspite Gitz] scuttletide: url
+  ~ [Gloomspite Gitz] big drogg fortkicka: points, abilities, url (points 440 -> 370)
+  ~ [Gloomspite Gitz] bundo whalebiter: points, flavor_text, url (points 360 -> 350)
+  ~ [Gloomspite Gitz] cogfort raiders: points, url (points 410 -> 390)
+  ~ [Gloomspite Gitz] da hurtlin hogz: url
+  ~ [Gloomspite Gitz] da kountin krew: abilities, url
+  ~ [Gloomspite Gitz] enforcers of the tithe: points, abilities, url (points 470 -> 450)
+  ~ [Gloomspite Gitz] exile scavengers: points, url (points 390 -> 380)
+  ~ [Gloomspite Gitz] krong the club: abilities, url
+  ~ [Gloomspite Gitz] mask of the deceiver: url
+  ~ [Gloomspite Gitz] odo godswallow: points, abilities, url (points 410 -> 420)
+  ~ [Gloomspite Gitz] okars torrbad: abilities, url
+  ~ [Gloomspite Gitz] oneeyed grunnock: points, abilities, url (points 410 -> 360)
+  ~ [Gloomspite Gitz] rogue engine: url
+  ~ [Gloomspite Gitz] urrgars maulerguts: url
+  ~ [Gloomspite Gitz] big grikks kruleshots: url
+  ~ [Gloomspite Gitz] goroan scions: abilities, url
+  ~ [Gloomspite Gitz] nurgles gift: url
+  ~ [Ironjawz] ardboy big boss: url
+  ~ [Ironjawz] megaboss: url
+  ~ [Ironjawz] warchanter: url
+  ~ [Ironjawz] weirdnob shaman: url
+  ~ [Ironjawz] zoggrok anvilsmasha: url
+  ~ [Ironjawz] scourge of aqshy megaboss: abilities, flavor_text, url
+  ~ [Ironjawz] gordrakk the fist of gork: url
+  ~ [Ironjawz] kragnos the end of empires: url
+  ~ [Ironjawz] megaboss on mawkrusha: url
+  ~ [Ironjawz] tuskboss on mawgrunta: points, abilities, url (points 270 -> 250)
+  ~ [Ironjawz] dakkbad grotkicker: abilities, url
+  ~ [Ironjawz] goregruntas: url
+  ~ [Ironjawz] scourge of ghyran goregruntas: is_legends, url
+  ~ [Ironjawz] ardboyz: url
+  ~ [Ironjawz] brute ragerz: url
+  ~ [Ironjawz] brutes: abilities, url
+  ~ [Ironjawz] weirdbrute wrekkaz: url
+  ~ [Ironjawz] scourge of aqshy brutes: abilities, url
+  ~ [Ironjawz] scourge of ghyran weirdbrute wrekkaz: is_legends, url
+  ~ [Ironjawz] ironskulls boyz: weapons, url
+  ~ [Ironjawz] morgoks krushas: url
+  ~ [Ironjawz] mawgrunta gougers: url
+  ~ [Ironjawz] mawgrunta with hakkin krew: points, url (points 250 -> 230)
+  ~ [Ironjawz] bossrokk tower: control, url
+  ~ [Ironjawz] foot of gork: url
+  ~ [Ironjawz] gorkroara: url
+  ~ [Ironjawz] morkspit marsh: url
+  ~ [Ironjawz] da kountin krew: abilities, url
+  ~ [Ironjawz] big drogg fortkicka: points, abilities, url (points 440 -> 370)
+  ~ [Ironjawz] bundo whalebiter: points, flavor_text, url (points 360 -> 350)
+  ~ [Ironjawz] cogfort raiders: points, url (points 410 -> 390)
+  ~ [Ironjawz] exile scavengers: points, url (points 390 -> 380)
+  ~ [Ironjawz] krong the club: abilities, url
+  ~ [Ironjawz] mask of the deceiver: url
+  ~ [Ironjawz] odo godswallow: points, abilities, url (points 410 -> 420)
+  ~ [Ironjawz] okars torrbad: abilities, url
+  ~ [Ironjawz] oneeyed grunnock: points, abilities, url (points 410 -> 360)
+  ~ [Ironjawz] rogue engine: url
+  ~ [Ironjawz] skulkriks loonladz: url
+  ~ [Ironjawz] the scarlet jury: points, url (points 300 -> 290)
+  ~ [Ironjawz] the shinestealaz: url
+  ~ [Ironjawz] urrgars maulerguts: url
+  ~ [Ironjawz] big grikks kruleshots: url
+  ~ [Ironjawz] braggits bottlesnatchaz: abilities, url
+  ~ [Ironjawz] goroan scions: abilities, url
+  ~ [Ironjawz] nurgles gift: url
+  ~ [Ironjawz] snerks troggferhire: points, url (points 200 -> 190)
+  ~ [Kruleboyz] killaboss on great gnashtoof: abilities, url
+  ~ [Kruleboyz] scourge of aqshy killaboss on great gnashtoof: weapons, url
+  ~ [Kruleboyz] scourge of ghyran killaboss on great gnashtoof: is_legends, url
+  ~ [Kruleboyz] hobgrot slittaboss: url
+  ~ [Kruleboyz] killaboss with stabgrot: abilities, url
+  ~ [Kruleboyz] murknob with belchabanna: url
+  ~ [Kruleboyz] swampcalla shaman with potgrot: url
+  ~ [Kruleboyz] scourge of aqshy killaboss with stabgrot: flavor_text, url
+  ~ [Kruleboyz] breakaboss on mirebrute troggoth: url
+  ~ [Kruleboyz] gobsprakk the mouth of mork: abilities, url
+  ~ [Kruleboyz] killaboss on corpserippa vulcha: abilities, url
+  ~ [Kruleboyz] kragnos the end of empires: url
+  ~ [Kruleboyz] snatchaboss on sludgeraker beast: points, url (points 180 -> 170)
+  ~ [Kruleboyz] swampboss skumdrekk: url
+  ~ [Kruleboyz] scourge of ghyran swampboss skumdrekk: is_legends, url
+  ~ [Kruleboyz] gutrippaz: url
+  ~ [Kruleboyz] hobgrot slittaz: url
+  ~ [Kruleboyz] manskewer boltboyz: url
+  ~ [Kruleboyz] monstakillaz: url
+  ~ [Kruleboyz] da kunnin krew: url
+  ~ [Kruleboyz] daggoks stabladz: url
+  ~ [Kruleboyz] beastskewer killbow: points, url (points 130 -> 120)
+  ~ [Kruleboyz] marshcrawla sloggoth: url
+  ~ [Kruleboyz] skaregob totem: control, points, unit_size, url (points 20 -> 0)
+  ~ [Kruleboyz] foot of gork: ward, keywords, url
+  ~ [Kruleboyz] gorkroara: abilities, url
+  ~ [Kruleboyz] morkspit marsh: url
+  ~ [Kruleboyz] da hurtlin hogz: url
+  ~ [Kruleboyz] big drogg fortkicka: points, abilities, url (points 440 -> 370)
+  ~ [Kruleboyz] bundo whalebiter: points, flavor_text, url (points 360 -> 350)
+  ~ [Kruleboyz] cogfort raiders: points, url (points 410 -> 390)
+  ~ [Kruleboyz] enforcers of the tithe: points, abilities, url (points 470 -> 450)
+  ~ [Kruleboyz] exile scavengers: points, url (points 390 -> 380)
+  ~ [Kruleboyz] krong the club: abilities, url
+  ~ [Kruleboyz] mask of the deceiver: url
+  ~ [Kruleboyz] odo godswallow: points, abilities, url (points 410 -> 420)
+  ~ [Kruleboyz] okars torrbad: abilities, url
+  ~ [Kruleboyz] oneeyed grunnock: points, abilities, url (points 410 -> 360)
+  ~ [Kruleboyz] rogue engine: url
+  ~ [Kruleboyz] skulkriks loonladz: url
+  ~ [Kruleboyz] the scarlet jury: points, url (points 300 -> 290)
+  ~ [Kruleboyz] the shinestealaz: url
+  ~ [Kruleboyz] urrgars maulerguts: url
+  ~ [Kruleboyz] braggits bottlesnatchaz: abilities, url
+  ~ [Kruleboyz] goroan scions: abilities, url
+  ~ [Kruleboyz] nurgles gift: url
+  ~ [Kruleboyz] snerks troggferhire: points, url (points 200 -> 190)
+  ~ [Ogor Mawtribes] bloodpelt hunter: url
+  ~ [Ogor Mawtribes] butcher: url
+  ~ [Ogor Mawtribes] grell firefist: url
+  ~ [Ogor Mawtribes] mantrapper: abilities, url
+  ~ [Ogor Mawtribes] tyrant: abilities, url
+  ~ [Ogor Mawtribes] firebelly: url
+  ~ [Ogor Mawtribes] icebrow hunter: abilities, url
+  ~ [Ogor Mawtribes] slaughtermaster: url
+  ~ [Ogor Mawtribes] gorlok blackpowder: base_size, keywords, url
+  ~ [Ogor Mawtribes] hrothgorn mantrapper: keywords, url
+  ~ [Ogor Mawtribes] frostlord on stonehorn: points, url (points 340 -> 320)
+  ~ [Ogor Mawtribes] frostlord on thundertusk: points, url (points 280 -> 260)
+  ~ [Ogor Mawtribes] huskard on stonehorn: url
+  ~ [Ogor Mawtribes] huskard on thundertusk: points, url (points 280 -> 260)
+  ~ [Ogor Mawtribes] kragnos the end of empires: url
+  ~ [Ogor Mawtribes] morga the mighty overtyrant: points, url (points 420 -> 400)
+  ~ [Ogor Mawtribes] tyrant on glutthorn: url
+  ~ [Ogor Mawtribes] scourge of aqshy frostlord on thundertusk: keywords, url
+  ~ [Ogor Mawtribes] scourge of aqshy huskard on thundertusk: keywords, url
+  ~ [Ogor Mawtribes] redd the maw high slaughtermaster: abilities, url
+  ~ [Ogor Mawtribes] frost sabres: points, url (points 70 -> 80)
+  ~ [Ogor Mawtribes] maulbeast cavalry: points, url (points 280 -> 270)
+  ~ [Ogor Mawtribes] maulbeast raiders: points, url (points 210 -> 190)
+  ~ [Ogor Mawtribes] mournfang pack: url
+  ~ [Ogor Mawtribes] cleavers: points, abilities, url (points 220 -> 210)
+  ~ [Ogor Mawtribes] gluttons: points, url (points 210 -> 220)
+  ~ [Ogor Mawtribes] gorger mawpack: points, abilities, weapons, url (points 240 -> 250)
+  ~ [Ogor Mawtribes] gutseers: points, url (points 200 -> 190)
+  ~ [Ogor Mawtribes] hunters with sabrefangs: points, url (points 170 -> 180)
+  ~ [Ogor Mawtribes] ironguts: points, url (points 200 -> 190)
+  ~ [Ogor Mawtribes] gnoblars: url
+  ~ [Ogor Mawtribes] icefall yhetees: url
+  ~ [Ogor Mawtribes] leadbelchers: url
+  ~ [Ogor Mawtribes] maneaters: url
+  ~ [Ogor Mawtribes] stonehorn beastriders: url
+  ~ [Ogor Mawtribes] thundertusk beastriders: url
+  ~ [Ogor Mawtribes] gnoblar scraplauncher: url
+  ~ [Ogor Mawtribes] ironblaster: url
+  ~ [Ogor Mawtribes] scourge of ghyran gnoblar scraplauncher: is_legends, url
+  ~ [Ogor Mawtribes] scourge of ghyran ironblaster: is_legends, url
+  ~ [Ogor Mawtribes] mawpit: abilities, url
+  ~ [Ogor Mawtribes] great mawpot: abilities, url
+  ~ [Ogor Mawtribes] big drogg fortkicka: points, abilities, url (points 440 -> 370)
+  ~ [Ogor Mawtribes] bundo whalebiter: points, flavor_text, url (points 360 -> 350)
+  ~ [Ogor Mawtribes] cogfort raiders: points, url (points 410 -> 390)
+  ~ [Ogor Mawtribes] da hurtlin hogz: url
+  ~ [Ogor Mawtribes] drekkis privateers: url
+  ~ [Ogor Mawtribes] enforcers of the tithe: points, abilities, url (points 470 -> 450)
+  ~ [Ogor Mawtribes] exile scavengers: points, url (points 390 -> 380)
+  ~ [Ogor Mawtribes] krong the club: abilities, url
+  ~ [Ogor Mawtribes] mask of the deceiver: url
+  ~ [Ogor Mawtribes] odo godswallow: points, abilities, url (points 410 -> 420)
+  ~ [Ogor Mawtribes] oneeyed grunnock: points, abilities, url (points 410 -> 360)
+  ~ [Ogor Mawtribes] rogue engine: url
+  ~ [Ogor Mawtribes] skulkriks loonladz: url
+  ~ [Ogor Mawtribes] skyport profiteers: url
+  ~ [Ogor Mawtribes] the scarlet jury: points, url (points 300 -> 290)
+  ~ [Ogor Mawtribes] the shinestealaz: url
+  ~ [Ogor Mawtribes] big grikks kruleshots: url
+  ~ [Ogor Mawtribes] braggits bottlesnatchaz: abilities, url
+  ~ [Ogor Mawtribes] goroan scions: abilities, url
+  ~ [Ogor Mawtribes] nurgles gift: url
+  ~ [Ogor Mawtribes] snerks troggferhire: points, url (points 200 -> 190)
+  ~ [Sons of Behemat] beastsmasher megagargant: points, abilities, flavor_text, url (points 380 -> 340)
+  ~ [Sons of Behemat] gatebreaker megagargant: points, url (points 400 -> 360)
+  ~ [Sons of Behemat] king brodd: points, abilities, flavor_text, url (points 430 -> 390)
+  ~ [Sons of Behemat] kragnos the end of empires: flavor_text, url
+  ~ [Sons of Behemat] krakeneater megagargant: points, abilities, url (points 370 -> 340)
+  ~ [Sons of Behemat] ma maegran chooser of the mighty: points, abilities, url (points 370 -> 340)
+  ~ [Sons of Behemat] warstomper megagargant: points, abilities, flavor_text, url (points 390 -> 350)
+  ~ [Sons of Behemat] scourge of aqshy gatebreaker megagargant: points, url (points 490 -> 360)
+  ~ [Sons of Behemat] scourge of ghyran krakeneater megagargant: is_legends, url
+  ~ [Sons of Behemat] ancient ghyrochs: flavor_text, url
+  ~ [Sons of Behemat] bossstompers: points, abilities, url (points 370 -> 350)
+  ~ [Sons of Behemat] mancrusher gargant: points, url (points 140 -> 120)
+  ~ [Sons of Behemat] rockhurlers: points, abilities, weapons, url (points 380 -> 360)
+  ~ [Sons of Behemat] scourge of aqshy mancrusher gargant: points, url (points 120 -> 130)
+  ~ [Sons of Behemat] cogfort raiders: points, url (points 410 -> 390)
+  ~ [Sons of Behemat] da hurtlin hogz: url
+  ~ [Sons of Behemat] da kountin krew: abilities, url
+  ~ [Sons of Behemat] enforcers of the tithe: points, abilities, url (points 470 -> 450)
+  ~ [Sons of Behemat] exile scavengers: points, url (points 390 -> 380)
+  ~ [Sons of Behemat] okars torrbad: abilities, url
+  ~ [Sons of Behemat] rogue engine: url
+  ~ [Sons of Behemat] skulkriks loonladz: url
+  ~ [Sons of Behemat] the scarlet jury: points, url (points 300 -> 290)
+  ~ [Sons of Behemat] the shinestealaz: url
+  ~ [Sons of Behemat] big grikks kruleshots: url
+  ~ [Sons of Behemat] braggits bottlesnatchaz: abilities, url
+  ~ [Sons of Behemat] goroan scions: abilities, url
+  ~ [Sons of Behemat] nurgles gift: url
+  ~ [Endless Spells] aethervoid pendulum: abilities, url
+  ~ [Endless Spells] chronomantic cogs: abilities, url
+  ~ [Endless Spells] quicksilver swords: abilities, url
+  ~ [Endless Spells] horrorghast: abilities, url
+  ~ [Endless Spells] lauchon the soulseeker: health, abilities, url
+  ~ [Endless Spells] soulscream bridge: abilities, options_text, url
+  ~ [Endless Spells] shards of valagharr: control, abilities, options_text, url
+  ~ [Endless Spells] krondspine incarnate of ghur: abilities, options_text, url
+  ~ [Endless Spells] malevolent maelstrom: url
+  ~ [Endless Spells] purple sun of shyish: abilities, weapons, url
+  ~ [Endless Spells] soulsnare shackles: keywords, abilities, url
+  ~ [Endless Spells] suffocating gravetide: abilities, weapons, options_text, url
+  ~ [Endless Spells] the burning head: abilities, url
+  ~ [Endless Spells] emerald lifeswarm: abilities, weapons, url
+  ~ [Endless Spells] ravenaks gnashing jaws: keywords, abilities, url
+  ~ [Endless Spells] geminids of uhlgysh: abilities, options_text, url
+  ~ [Endless Spells] prismatic palisade: abilities, options_text, url
+  ~ [Endless Spells] umbral spellportal: abilities, options_text, url
+faction_battle_traits: +16 -7 ~11
+  + khazalite-holds: THORGRIM'S BEARD! THERE ARE GRUDGES TO BE SETTLED!
+  + khazalite-holds: RECLAIM THE KARAKS
+  + khazalite-holds: LET IT BE KNOWN!
+  + khazalite-holds: GAZUL, REMEMBER THE FALLEN!
+  + khazalite-holds: WE HONOUR VALAYA!
+  + khazalite-holds: INGHILDE, OUR LIGHT IN THE DARKNESS
+  + khazalite-holds: GRIMNIR'S WRATH WILL BURN BRIGHT!
+  + khazalite-holds: BY GRUNGNI, STAND FIRM!
+  + khazalite-holds: ENLIGHTEN US WITH YOUR WISDOM, GROMBRINDAL!
+  + seraphon: WILL OF THE OLD ONES
+  + seraphon: HEED THE STARS
+  + seraphon: COILS OF SOTEK
+  + seraphon: EYE OF TEPOK
+  + seraphon: RAYS OF CHOTEC
+  + seraphon: JAWS OF ITZL
+  + sons-of-behemat: WRATHFUL RAMPAGING
+  - seraphon: THE GREAT PLAN
+  - seraphon: FURTHER THE GREAT PLAN
+  - seraphon: ITZL THE TAMER
+  - seraphon: QUETZL THE PRESERVER
+  - seraphon: SOTEK THE DELIVERER
+  - seraphon: TEPOK THE SEER
+  - sons-of-behemat: WRATHFUL RAMPAGE
+  ~ fyreslayers: RUNE OF FARSIGHT
+  ~ idoneth-deepkin: TWIN TIDES
+  ~ idoneth-deepkin: TIDES OF THE STORM / INEXORABLE TIDE
+  ~ maggotkin-of-nurgle: BLESSED BY THE PLAGUEFATHER
+  ~ flesh-eater-courts: A KINGDOM DELUDED
+  ~ gloomspite-gitz: CREEPING GLOOM
+  ~ ironjawz: IRONJAWZ WAAAGH!
+  ~ ogor-mawtribes: EAT 'EM ALIVE
+  ~ sons-of-behemat: TAKE A RUN AT IT
+  ~ sons-of-behemat: ARGY BARGY
+  ~ sons-of-behemat: THE BIG ONE
+faction_battle_formations: +16 -14 ~10
+  + stormcast-eternals: Vanguard Wing / PEERLESS MANOEUVRES
+  + khazalite-holds: War Callers / BELLICOSE BELLIGERENTS
+  + khazalite-holds: Unyielding Anvil / STALWART RESOLVE
+  + khazalite-holds: Hearthsworn Defenders / LOCK SHIELDS!
+  + khazalite-holds: Wayfarer Nomads / WELL-TRAVELLED ROAMERS
+  + seraphon: Thunderquake Warhost / LIVING BASTIONS
+  + seraphon: Brightfang Warhost / EXPERT BEASTHANDLERS
+  + seraphon: Shadowstrike Warhost / STEALTHY STALKERS
+  + seraphon: Swiftfeather Warhost / AGILE SKIRMISHERS
+  + slaves-to-darkness: General / YOU WILL SERVE!
+  + helsmiths-of-hashut: General / AMASSED LEGIONS
+  + helsmiths-of-hashut: General / BULLS OF THE ZIGGURAT
+  + helsmiths-of-hashut: General / EXPERIMENTAL MUNITIONS
+  + helsmiths-of-hashut: General / ARCANE DOMINANCE
+  + nighthaunt: General / THERE IS NO ESCAPE
+  + soulblight-gravelords: Cryptmasters / UNHALLOWED SITE
+  - stormcast-eternals: Vanguard Wing / PEERLESS MANOEUVERS
+  - seraphon: Eternal Starhost / CELESTIAL TRANSLOCATION
+  - seraphon: Sunclaw Starhost / VENGEANCE OF AZYR
+  - seraphon: Shadowstrike Starhost / NIMBLE AND QUICK
+  - seraphon: Thunderquake Starhost / SCALY MONSTROSITIES
+  - sylvaneth: Wargrove of the Burgeoning / WALK THE HIDDEN PATHS
+  - sylvaneth: Wargrove of Everdusk / SPITEFUL DUSK
+  - slaves-to-darkness: Despoilers / FERAL RUIN
+  - helsmiths-of-hashut: Hashutite Host / AMASSED LEGIONS
+  - helsmiths-of-hashut: The Bullfather's Horns / BULLS OF THE ZIGGURAT
+  - helsmiths-of-hashut: Castigation Battery / EXPERIMENTAL MUNITIONS
+  - helsmiths-of-hashut: Daemonsmith Cabal / ARCANE DOMINANCE
+  - nighthaunt: Death Stalkers / THERE IS NO ESCAPE
+  - soulblight-gravelords: Cryptmasters / UNHOLY SITE
+  ~ maggotkin-of-nurgle: Plague Cyst / VECTORS OF CONTAGION
+  ~ maggotkin-of-nurgle: Nurgle's Menagerie / DENIZENS OF THE GARDEN
+  ~ maggotkin-of-nurgle: Affliction Cyst / FILTH-LADEN DAEMONIC BLOOMS
+  ~ skaven: Kill Pack / KILL-KILL! SCURRY-FLEE!
+  ~ helsmiths-of-hashut: Industrial Polluters / SMOG AND SMOKE
+  ~ soulblight-gravelords: Legion of Shyish / HORROR UNENDING
+  ~ soulblight-gravelords: Deathmarch / TIDE OF BONES AND BLADES
+  ~ soulblight-gravelords: Legions of Ulfenkarn / WARDENS OF THE WOLF
+  ~ gloomspite-gitz: Gittish Tide / GROTS UPON GROTS
+  ~ ogor-mawtribes: Maw-Cult Fanatics / GRUB'S UP, MATEYS!
+faction_extra_rules: +57 -11 ~90
+  + khazalite-holds: heroic_traits / LONG OF BEARD OR BRAID
+  + khazalite-holds: heroic_traits / INNATE RESONANCE
+  + khazalite-holds: heroic_traits / SWORN TO VENGEANCE
+  + khazalite-holds: artefacts / HEARTHFLARES
+  + khazalite-holds: artefacts / FLAMESCALE RUNE CLOAK
+  + khazalite-holds: artefacts / DEEP-EARTH RUNIC WEAPON
+  + khazalite-holds: spell_lore / RUNE OF MIGHT
+  + khazalite-holds: spell_lore / RUNE OF SANCTUARY
+  + khazalite-holds: spell_lore / RUNE OF WARDING
+  + khazalite-holds: spell_lore / RUNE OF DISMAY
+  + khazalite-holds: spell_lore / RUNE OF COURAGE
+  + khazalite-holds: spell_lore / RUNE OF THE FURNACE
+  + khazalite-holds: prayer_lore / RECITATION TO VALAYA
+  + khazalite-holds: prayer_lore / RECITATION TO GAZUL
+  + khazalite-holds: prayer_lore / RECITATION TO GRIMNIR
+  + khazalite-holds: prayer_lore / ICHOR OF THE UR-SALAMANDER
+  + khazalite-holds: prayer_lore / BLAZING IMPETUS
+  + khazalite-holds: prayer_lore / FURY OF VULCATRIX
+  + khazalite-holds: manifestation_lore / SUMMON RUNIC FYREWALL
+  + khazalite-holds: manifestation_lore / SUMMON MOLTEN INFERNOTH
+  + khazalite-holds: manifestation_lore / SUMMON ZHARRGRON FLAME-SPITTER
+  + khazalite-holds: other / Other Enhancements / THICKENED SCALES
+  + khazalite-holds: other / Other Enhancements / AUREATE HIDE
+  + khazalite-holds: other / Other Enhancements / INTENSE FYRESTREAM
+  + khazalite-holds: other / Other Enhancements / PEERLESS LINEAGE
+  + khazalite-holds: other / Other Enhancements / INCANDESCENT BLAZE
+  + khazalite-holds: other / The Duardin Ascendant / DUARDRAZHAL
+  + khazalite-holds: other / The Duardin Ascendant / 'AS THE ANCESTORS INTENDED!'
+  + khazalite-holds: other / The Duardin Ascendant / 'PAH! NOW THIS IS A SHOT...'
+  + khazalite-holds: other / The Duardin Ascendant / 'AS ONE, KINFOLK!'
+  + khazalite-holds: other / The Duardin Ascendant / 'SETTLE EVERY GRUDGE! KHAZUK!'
+  + khazalite-holds: other / The Duardin Ascendant / TIRELESS PURPOSE
+  + khazalite-holds: other / The Duardin Ascendant / VALAYAN HEARTH-BANNER
+  + seraphon: heroic_traits / CHOSEN HUNTER
+  + seraphon: heroic_traits / ARCANE RECEPTIVITY
+  + seraphon: artefacts / CREST OF CHOTEC
+  + seraphon: artefacts / GOLDEN ALMANAC
+  + seraphon: spell_lore / EMPOWER CELESTITE
+  + seraphon: spell_lore / CELESTIAL REINFORCEMENTS
+  + seraphon: prayer_lore / BITE OF CHOTEC
+  + seraphon: prayer_lore / SPEED OF HUANCHI
+  + seraphon: prayer_lore / TEACHINGS OF TEPOK
+  + seraphon: other / Claws of Tepok / DISPERSED FORMATIONS
+  + seraphon: other / Claws of Tepok / HARMLESS HOPPING
+  + seraphon: other / Claws of Tepok / BLOT TOAD
+  + seraphon: other / Claws of Tepok / CIRCLING FLOCKS
+  + seraphon: other / Claws of Tepok / TOAD STINK
+  + seraphon: other / Claws of Tepok / TOAD BAIT
+  + seraphon: other / Claws of Tepok / SHIELD OF TEPOK
+  + seraphon: other / Claws of Tepok / SWIFT PROGNOSTICATION
+  + seraphon: other / Claws of Tepok / WRATH OF XAPATI
+  + seraphon: other / Claws of Tepok / FURY OF THE FLOCK
+  + blades-of-khorne: other / Brazen Mutations / BLADE-LIMBS
+  + ossiarch-bonereapers: artefacts / SHARD OF THE NECRIS
+  + gloomspite-gitz: spell_lore / ITCHY NUISANCE
+  + gloomspite-gitz: spell_lore / LOONSHRINE GLOW
+  + gloomspite-gitz: spell_lore / PUFFBALLOONS
+  - seraphon: heroic_traits / REPTILIAN CUNNING
+  - seraphon: heroic_traits / BEASTMASTER
+  - seraphon: artefacts / INCANDESCENT RECTRICES
+  - seraphon: artefacts / BLOODRAGE PENDANT
+  - seraphon: spell_lore / MYSTICAL UNFORGING
+  - seraphon: spell_lore / SPEED OF HUANCHI
+  - seraphon: spell_lore / LIGHT OF CHOTEC
+  - seraphon: spell_lore / THE EARTH TREMBLES
+  - seraphon: spell_lore / EMPOWERED CELESTITE
+  - blades-of-khorne: other / Brazen Mutations / FRENZIED TASKMASTER
+  - ossiarch-bonereapers: artefacts / SHARD OF NECRIS
+  ~ stormcast-eternals: heroic_traits / STAUNCH DEFENDER
+  ~ stormcast-eternals: artefacts / PENNANT OF AZYRITE MAJESTY
+  ~ stormcast-eternals: manifestation_lore / SUMMON DAIS ARCANUM
+  ~ stormcast-eternals: manifestation_lore / SUMMON CELESTIAN VORTEX
+  ~ stormcast-eternals: manifestation_lore / SUMMON EVERBLAZE COMET
+  ~ stormcast-eternals: other / Scars of War / PYROTECHNIC SOULS
+  ~ stormcast-eternals: other / Astral Templars / THRIVE ON THE ATTACK
+  ~ stormcast-eternals: other / Astral Templars / LIVE OFF THE LAND
+  ~ stormcast-eternals: other / Astral Templars / HUNTER'S PROWESS
+  ~ stormcast-eternals: other / Astral Templars / TENACIOUS TRACKERS
+  ~ stormcast-eternals: other / Astral Templars / CHAMPION OF URSRICHT
+  ~ stormcast-eternals: other / Astral Templars / GODBEAST PLATE
+  ~ stormcast-eternals: other / Astral Templars / SPEED OF THE RIGHTEOUS
+  ~ stormcast-eternals: other / Astral Templars / SUMMON EVERBLAZE COMET
+  ~ cities-of-sigmar: other / Decorations for Valour / TWIN-TAILED COMET OF HONOUR
+  ~ cities-of-sigmar: other / The Duardin Ascendant / DUARDRAZHAL
+  ~ cities-of-sigmar: other / The Duardin Ascendant / 'SETTLE EVERY GRUDGE! KHAZUK!'
+  ~ daughters-of-khaine: prayer_lore / SCATHSCALE
+  ~ daughters-of-khaine: manifestation_lore / SUMMON BLOODWRACK VIPER
+  ~ daughters-of-khaine: manifestation_lore / SUMMON HEART OF FURY
+  ~ fyreslayers: prayer_lore / ICHOR OF THE UR SALAMANDER
+  ~ fyreslayers: other / Marks of Vulcatrix / THICKENED SCALES
+  ~ idoneth-deepkin: heroic_traits / HUNTER OF SOULS
+  ~ idoneth-deepkin: heroic_traits / NIGHTMARE LEGACY
+  ~ kharadron-overlords: artefacts / PERSISTENT DRILLBILL
+  ~ kharadron-overlords: artefacts / HEAT-SEEKING AUTO ENDRIN
+  ~ kharadron-overlords: other / The Duardin Ascendant / DUARDRAZHAL
+  ~ kharadron-overlords: other / The Duardin Ascendant / 'SETTLE EVERY GRUDGE! KHAZUK!'
+  ~ lumineth-realm-lords: artefacts / SILVER WAND
+  ~ lumineth-realm-lords: spell_lore / BEAM OF HYSH
+  ~ lumineth-realm-lords: manifestation_lore / SUMMON RUNE OF PETRIFICATION
+  ~ seraphon: heroic_traits / BEING OF THE STARS
+  ~ seraphon: artefacts / COATL FAMILIAR
+  ~ seraphon: spell_lore / COMET'S CALL
+  ~ seraphon: other / Monstrous Traits / TITANIC SLAM
+  ~ sylvaneth: artefacts / GLAMOURWEAVE
+  ~ sylvaneth: artefacts / ACORN OF THE AGES
+  ~ sylvaneth: artefacts / DANCING MYSTIFLIES
+  ~ sylvaneth: prayer_lore / SONG OF THE LOST
+  ~ blades-of-khorne: other / Brazen Mutations / SCORPION TAILS
+  ~ disciples-of-tzeentch: spell_lore / WYRDFLAME HAZE
+  ~ maggotkin-of-nurgle: artefacts / THE CARRION DIRGE
+  ~ skaven: heroic_traits / DEVIOUS UNDERLING
+  ~ skaven: heroic_traits / ESSENCE OF THE GNAW
+  ~ skaven: manifestation_lore / SUMMON WARP LIGHTNING VORTEX
+  ~ skaven: manifestation_lore / SUMMON VERMINTIDE
+  ~ skaven: manifestation_lore / SUMMON BELL OF DOOM
+  ~ slaves-to-darkness: artefacts / DARKFLAME PENDANT
+  ~ slaves-to-darkness: manifestation_lore / SUMMON DARKFIRE DAEMONRIFT
+  ~ slaves-to-darkness: manifestation_lore / SUMMON EIGHTFOLD DOOM-SIGIL
+  ~ slaves-to-darkness: manifestation_lore / SUMMON REALMSCOURGE RUPTURE
+  ~ slaves-to-darkness: other / Ensorcelled Banners / THE BLASTED STANDARD
+  ~ slaves-to-darkness: other / Brands of the Dark Gods / BRAND OF UNBREAKABLE BONDS
+  ~ slaves-to-darkness: other / Brands of the Dark Gods / BRAND OF THE UNALIGNED
+  ~ helsmiths-of-hashut: artefacts / GEM OF UTORAK
+  ~ helsmiths-of-hashut: other / Accursed Devices / OVERDRIVE SWITCH
+  ~ helsmiths-of-hashut: other / Accursed Devices / EARTHWRACK STABILISERS
+  ~ flesh-eater-courts: heroic_traits / SAVAGE BEYOND REASON
+  ~ flesh-eater-courts: other / Monstrous Traits / REVERED MONSTROSITY
+  ~ ossiarch-bonereapers: artefacts / AMULET OF GNOSIS
+  ~ ossiarch-bonereapers: artefacts / BANNER OF OLD OSSIA
+  ~ ossiarch-bonereapers: other / Mortisan Refinements / ELONGATED TIBIAS
+  ~ ossiarch-bonereapers: other / Mortisan Refinements / UTTERLY UNQUESTIONING
+  ~ soulblight-gravelords: heroic_traits / IMMORTAL EGO
+  ~ soulblight-gravelords: manifestation_lore / SUMMON HAND OF NAGASH
+  ~ soulblight-gravelords: manifestation_lore / SUMMON SANGUINE SWARM
+  ~ soulblight-gravelords: manifestation_lore / SUMMON UNHOLY RELIQUARY
+  ~ gloomspite-gitz: spell_lore / BRIGHT FRIGHT
+  ~ gloomspite-gitz: spell_lore / GITSPEED
+  ~ gloomspite-gitz: spell_lore / GAZE OF GLAREFACE
+  ~ gloomspite-gitz: manifestation_lore / SUMMON MORK'S MIGHTY MUSHROOM
+  ~ gloomspite-gitz: manifestation_lore / SUMMON SCUTTLETIDE
+  ~ gloomspite-gitz: manifestation_lore / SUMMON SCRAPSKUTTLE'S ARACHNACAULDRON
+  ~ gloomspite-gitz: manifestation_lore / SUMMON MALEVOLENT MOON
+  ~ ironjawz: artefacts / AMBERBONE WHETSTONE
+  ~ ironjawz: prayer_lore / KILLA BEAT
+  ~ ironjawz: other / Ironsunz / 'UP AND AT 'EM!'
+  ~ ironjawz: other / Ironsunz / 'LET'S TRY DIS...'
+  ~ ironjawz: other / Ironsunz / KEEP ON SMASHIN'
+  ~ ironjawz: other / Ironsunz / IRONSUNZ WAAAGH!
+  ~ ironjawz: other / Ironsunz / SOULKRUMPA
+  ~ ironjawz: other / Ironsunz / SEEN DAT BEFORE
+  ~ ironjawz: other / Ironsunz / SUMMON FOOT OF GORK
+  ~ kruleboyz: artefacts / SWAMP STAFF
+  ~ kruleboyz: artefacts / WOGGLY BOGSTIKK
+  ~ kruleboyz: spell_lore / MORK'S KUNNIN'
+  ~ sons-of-behemat: heroic_traits / ONE-HIT WONDER
+  ~ sons-of-behemat: artefacts / PROTECTY BITS
+  ~ sons-of-behemat: prayer_lore / ROCK BOTTOM
+  ~ sons-of-behemat: prayer_lore / VOCAL TECTONICS

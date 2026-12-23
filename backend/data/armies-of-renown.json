@@ -8530,5 +8530,676 @@
    "Kurnoth Hunters with Greatswords",
    "You cannot include Regiments of Renown"
   ]
+ },
+ {
+  "faction_slug": "khazalite-holds",
+  "name": "The Duardin Ascendant",
+  "intro": "When you pick the Khazalite Holds, Kharadron Overlords or Cities of Sigmar faction for your army, you can choose it to be a Duardin Ascendant Army of Renown. If you do so, use the faction rules on these pages instead of the Khazalite Holds, Kharadron Overlords or Cities of Sigmar faction rules. Every unit in your army must be drawn from the units listed in the organisation below. All units in your army gain the DUARDIN ASCENDANT keyword.",
+  "roster_options": "ROSTER OPTIONSGrombrindal (must be included and must be your general)Any ORDER DUARDIN unitROSTERYou cannot include Regiments of RenownYou cannot include MANIFESTATIONSYou cannot include faction terrain",
+  "errata": "",
+  "sections": {
+   "Battle Traits": [
+    {
+     "name": "DUARDRAZHAL",
+     "timing": "Passive",
+     "declare": "",
+     "effect": "Friendly DUARDIN ASCENDANT units are unified while they are wholly within 12\" of at least 1 KHAZALITE HOLDS, 1 KHARADRON OVERLORDS and 1 CITIES OF SIGMAR DUARDIN unit.",
+     "bullets": [],
+     "keywords": "",
+     "lore_text": "Grombrindal's goal is no less than the reunification of all the scattered, noble duardin nations.",
+     "casting_value": null
+    },
+    {
+     "name": "'AS THE ANCESTORS INTENDED!'",
+     "timing": "Once Per Turn (Army), Your Hero Phase",
+     "declare": "Pick a friendly unified DUARDIN ASCENDANT PRIEST to be the target.",
+     "effect": "Add 1 to chanting rolls for the target for the rest of the turn.",
+     "bullets": [],
+     "keywords": "",
+     "lore_text": "To stand with far-flung kin in hours of crisis bolsters every duardin preacher.",
+     "casting_value": null
+    },
+    {
+     "name": "'PAH! NOW THIS IS A SHOT...'",
+     "timing": "Once Per Turn (Army), Your Shooting Phase",
+     "declare": "Pick a friendly unified DUARDIN ASCENDANT INFANTRY unit to be the target.",
+     "effect": "Add 1 to the Attacks characteristic of the target's ranged weapons for the rest of the turn .",
+     "bullets": [],
+     "keywords": "",
+     "lore_text": "Duardin gunners of every creed never miss an opportunity to show their superior craft before their kin.",
+     "casting_value": null
+    },
+    {
+     "name": "'AS ONE, KINFOLK!'",
+     "timing": "Once Per Turn (Army), Your Charge Phase",
+     "declare": "Pick up to 3 friendly unified DUARDIN ASCENDANT INFANTRY units to be the targets.",
+     "effect": "For the rest of the turn, add 1 to the number of dice rolled when making charge rolls for the targets, to a maximum of 3.",
+     "bullets": [],
+     "keywords": "",
+     "lore_text": "The children of the ancestor gods surge across the field as one mighty throng.",
+     "casting_value": null
+    },
+    {
+     "name": "'SETTLE EVERY GRUDGE! KHAZUK!'",
+     "timing": "Once Per Turn (Army), Any Combat Phase",
+     "declare": "Pick a friendly unified DUARDIN ASCENDANT INFANTRY unit to be the target.",
+     "effect": "Add 1 to the Attacks characteristic of the target's melee weapons for the rest of the turn.",
+     "bullets": [],
+     "keywords": "",
+     "lore_text": "When fighting as one, the duardin are a red-handed force of raw vengeance.",
+     "casting_value": null
+    }
+   ],
+   "Heroic Traits": [
+    {
+     "name": "TIRELESS PURPOSE",
+     "timing": "Passive",
+     "declare": "",
+     "effect": "Each time a friendly DUARDIN ASCENDANT INFANTRY unit wholly within 12\" of this unit uses the 'Normal Move' ability, add 2\" to the distance that unit can move as part of that ability.",
+     "bullets": [],
+     "keywords": "",
+     "lore_text": "This duardin lord shares Grombrindal's vision for their people, and their fervour is infectious.",
+     "casting_value": null
+    }
+   ],
+   "Artefacts of Power": [
+    {
+     "name": "VALAYAN HEARTH-BANNER",
+     "timing": "Once Per Battle, Your Hero Phase",
+     "declare": "Pick each friendly unified DUARDIN ASCENDANT unit on the battlefield to be the targets.",
+     "effect": "Heal (D3) each target.",
+     "bullets": [],
+     "keywords": "",
+     "lore_text": "Wrought in the image of she who guards hold and hearth, this runic standard is a salve to even severe wounds - for those who believe.",
+     "casting_value": null
+    }
+   ],
+   "Prayer Lore": [
+    {
+     "name": "SPIRIT OF THE WHITE DWARF",
+     "timing": "Your Hero Phase",
+     "declare": "Pick a friendly DUARDIN ASCENDANT PRIEST to chant this prayer, pick a visible friendly DUARDIN ASCENDANT unit within 18\" of them to be the target, then make a chanting roll of D6.",
+     "effect": "The target is unified until the start of your next turn. If the chanting roll was 8+, you can pick 2 targets instead of 1.",
+     "bullets": [],
+     "keywords": "PRAYER, UNLIMITED",
+     "lore_text": "When Grombrindal takes the field, even the most sceptical Kharadron cannot help but feel a flicker of divine awe.",
+     "casting_value": "4"
+    },
+    {
+     "name": "OATH OF RESTORATION",
+     "timing": "Your Hero Phase",
+     "declare": "Pick a friendly DUARDIN ASCENDANT PRIEST to chant this prayer, pick a visible objective within 18\" of them that is contested by 2 or more friendly unified units to be the target, then make a chanting roll of D6.",
+     "effect": "Until the start of your next turn, friendly DUARDIN ASCENDANT units have WARD (6+) while they have any models contesting the target. If the chanting roll was 7+, friendly DUARDIN ASCENDANT units have WARD (5+) while they have any models contesting the target instead.",
+     "bullets": [],
+     "keywords": "PRAYER",
+     "lore_text": "All that which once belonged to the duardin will be theirs anew - so swear those who hold faith in Grombrindal.",
+     "casting_value": "4"
+    }
+   ]
+  },
+  "roster_lines": [
+   "Grombrindal (must be included and must be your general)",
+   "Any ORDER DUARDIN unit",
+   "You cannot include Regiments of Renown",
+   "You cannot include MANIFESTATIONS",
+   "You cannot include faction terrain",
+   "ROSTER OPTIONS"
+  ]
+ },
+ {
+  "faction_slug": "khazalite-holds",
+  "name": "Lofnir Drothkeepers",
+  "intro": "The Lofnir lodge is said to be the most dedicated to Vulcatrix, the Ur-Salamander. Their fanaticism runs so deeply that even other Fyreslayers treat them warily. Masters of the art of beast-taming, Lofnir Drothkeepers search the length and breadth of the realms for the eggs of Magmadroths, said to be Vulcatrix's spawn.When you pick the Khazalite Holds faction for your army, you can choose for it to be a Lofnir Drothkeepers Army of Renown. If you do so, use the faction rules on these pages instead of the Khazalite Holds faction rules. Every unit in your army must be drawn from the units listed in the roster options box below. All units in your army gain the DROTHKEEPERS keyword.",
+  "roster_options": "ROSTER OPTIONSAuric Runefather on MagmadrothAuric Runesmiter on MagmadrothAuric Runeson on MagmadrothAuric RunemasterAuric RunesmiterAuric RunesonVulkyn FlameseekersOrmyr and AshtongueYou cannot include Regiments of Renown or faction terrainREGIMENT OPTIONSDROTHKEEPERS Auric Runeson and Auric Runesmiter units can be added to regiments led by a DROTHKEEPERS Auric Runefather on Magmadroth.",
+  "errata": "",
+  "sections": {
+   "Battle Traits": [
+    {
+     "name": "REARING STRIKE",
+     "timing": "Once Per Turn (Army), Any Combat Phase",
+     "declare": "Pick a friendly DROTHKEEPERS MONSTER that has not used a RAMPAGE ability this turn to use this ability, then pick an enemy unit in combat with it to be the target.",
+     "effect": "Roll 2 dice. Add 2 to each roll if the target is a MONSTER. For each 5+, inflict D3 mortal damage on the target.",
+     "bullets": [],
+     "keywords": "RAMPAGE",
+     "lore_text": "The Magmadroth raises itself up and comes crashing down on its prey, its claws lacerating flesh and its sheer weight cruising bones and metal.",
+     "casting_value": null
+    },
+    {
+     "name": "DARING TAMERS",
+     "timing": "Passive",
+     "declare": "",
+     "effect": "Enemy MONSTERS have STRIKE-LAST while they are in combat with 2 or more friendly DROTHKEEPERS Vulkyn Flameseekers units.",
+     "bullets": [],
+     "keywords": "",
+     "lore_text": "Vulkyn Flameseekers are professional corrallers of huge, wild creatures.",
+     "casting_value": null
+    },
+    {
+     "name": "SKILLED DROTHWRANGLERS",
+     "timing": "Passive",
+     "declare": "",
+     "effect": "The timing of friendly Auric Runeson on Magmadroth units' 'Packdroth' ability is 'Reaction: You declared a non-CHARGE MOVE ability for this unit' instead of 'Once Per Turn (Army), Reaction: You declared a MOVE ability for this unit in your movement phase'.",
+     "bullets": [],
+     "keywords": "",
+     "lore_text": "The Lofnir Drothkeepers are unmatched in their bond with their Magmadroth companions.",
+     "casting_value": null
+    },
+    {
+     "name": "SEARING CLAWS",
+     "timing": "Once Per Turn (Army), Any Combat Phase",
+     "declare": "Pick a friendly DROTHKEEPERS MONSTER that has not used a RAMPAGE ability this turn to use this ability, then pick an enemy unit in combat with it to be the target.",
+     "effect": "Roll a dice. On a 3+, for the rest of the turn, add 1 to the Rend characteristic of melee weapons used for attacks that target that enemy unit.",
+     "bullets": [],
+     "keywords": "RAMPAGE",
+     "lore_text": "A Magmadroth's claws radiate such intense heat that they can melt steel. Even if an enemy is not slain by a raking blow, their armour will be left pitted and useless.",
+     "casting_value": null
+    },
+    {
+     "name": "FEROCIOUS HEAT",
+     "timing": "Once Per Turn (Army), Any Combat Phase",
+     "declare": "Pick a friendly DROTHKEEPERS MONSTER that has not used a RAMPAGE ability this turn to use this ability, then pick an enemy unit in combat with it to be the target.",
+     "effect": "Roll a dice. On a 3+, ward rolls cannot be made for the target for the rest of the turn.",
+     "bullets": [],
+     "keywords": "RAMPAGE",
+     "lore_text": "The hero stirs the rage of their Magmadroth, stoking its smouldering aura to such heights that it burns through arcane wards and enchantments.",
+     "casting_value": null
+    },
+    {
+     "name": "BLAZING VENGEANCE",
+     "timing": "Passive",
+     "declare": "",
+     "effect": "Each time a friendly DROTHKEEPERS MONSTER is slain, give 1 grudge mark to each friendly DROTHKEEPERS unit within 6\" of it.",
+     "bullets": [],
+     "keywords": "",
+     "lore_text": "The final roar of a fallen Magmadroth provokes a zealous furore among the Lofnir Drothkeepers fighting alongside it.",
+     "casting_value": null
+    }
+   ],
+   "Heroic Traits": [
+    {
+     "name": "RAISED AROUND BEASTS",
+     "timing": "Passive",
+     "declare": "",
+     "effect": "The melee weapons of friendly non-MONSTER units have Anti-MONSTER (+1 Rend) while they are wholly within 9\" of this unit.",
+     "bullets": [],
+     "keywords": "",
+     "lore_text": "This general knows the precise weak points of the mightiest creatures of the Mortal Realms.",
+     "casting_value": null
+    }
+   ],
+   "Artefacts of Power": [
+    {
+     "name": "MASTERY OVER MONSTERS",
+     "timing": "Passive",
+     "declare": "",
+     "effect": "While this unit is contesting an objective, enemy MONSTERS contesting that objective each have a maximum control score of 2.",
+     "bullets": [],
+     "keywords": "",
+     "lore_text": "This ur-gold icon identifies the bearer as an authority on behemoths and an expert at breaking their will.",
+     "casting_value": null
+    }
+   ],
+   "Manifestation Lore": [
+    {
+     "name": "SUMMON MOLTEN INFERNOTH",
+     "timing": "Your Hero Phase",
+     "declare": "If there is not a friendly Molten Infernoth on the battlefield, pick a friendly DROTHKEEPERS PRIEST to chant this prayer, then make a chanting roll of D6.",
+     "effect": "Set up a Molten Infernoth wholly within 12\" of the chanter, visible to them and more than 9\" from all enemy units.",
+     "bullets": [],
+     "keywords": "PRAYER, SUMMON",
+     "lore_text": "An elemental manifestation that personifies the blazing wrath of Vulcatrix, a Molten Infernoth can be drawn to battle by a Zharrgrim priest. Bursting out of the realm's crust, the ferocious entity lumbers across the battlefield, inspiring Fyreslayers while blasting the enemy with raging torrents of lava.",
+     "casting_value": "6"
+    }
+   ],
+   "Prayer Lore": [
+    {
+     "name": "BREATH OF VULCATRIX",
+     "timing": "Your Hero Phase",
+     "declare": "Pick a friendly DROTHKEEPERS PRIEST to chant this prayer, pick a visible friendly DROTHKEEPERS MONSTER wholly within 12\" of them to be a target, then make a chanting roll of D6.",
+     "effect": "Until the start of your next turn, the Damage characteristic of the target's Roaring Fyrestream is 3 instead of D3.",
+     "bullets": [],
+     "keywords": "PRAYER, UNLIMITED",
+     "lore_text": "Fyreslayer priests awaken the divine energy within this Magmadroth's boiling blood, causing the creature to unleash a torrent of sacred flame.",
+     "casting_value": "4"
+    }
+   ]
+  },
+  "roster_lines": [
+   "Auric Runefather on Magmadroth",
+   "Auric Runesmiter on Magmadroth",
+   "Auric Runeson on Magmadroth",
+   "Auric Runemaster",
+   "Auric Runesmiter",
+   "Auric Runeson",
+   "Vulkyn Flameseekers",
+   "Ormyr and Ashtongue",
+   "You cannot include Regiments of Renown or faction terrain",
+   "DROTHKEEPERS Auric Runeson and Auric Runesmiter units can be added to regiments led by a DROTHKEEPERS Auric Runefather on Magmadroth.",
+   "ROSTER OPTIONS",
+   "REGIMENT OPTIONS"
+  ]
+ },
+ {
+  "faction_slug": "khazalite-holds",
+  "name": "Throngankor Alliance",
+  "intro": "When you pick the Khazalite Holds faction for your army, you can choose for it to be a Throngankor Alliance Army of Renown. If you do so, use the faction rules on these pages instead of the Khazalite Holds faction rules. Every unit in your army must be drawn from the units listed in the roster options below. All units in your army gain the THRONGANKOR ALLIANCE keyword.To use this Army of Renown, you will need the warscrolls from Battletome: Kharadron Overlords.",
+  "roster_options": "ROSTER OPTIONSAny KHAZALITE HOLDS unitsAny KHARADRON OVERLORDS unitsYou cannot include Regiments of Renown",
+  "errata": "",
+  "sections": {
+   "Battle Traits": [
+    {
+     "name": "STONE AND SKY",
+     "timing": "Once Per Turn (Army), Start of Battle Round",
+     "declare": "Pick a friendly non-HERO KHAZALITE HOLDS INFANTRY unit and a friendly non-HERO KHARADRON OVERLORDS INFANTRY unit that are within 1 2\" of each other to be the targets.",
+     "effect": "For the rest of the battle round, while the targets are within 1 2\" of each other:",
+     "bullets": [
+      "The targets have the STONE AND SKY keyword.",
+      "Subtract 1 from wound rolls for attacks that target those friendly units."
+     ],
+     "keywords": "",
+     "lore_text": "When the duardin of karak and sky port unite, their alliance is strong indeed.",
+     "casting_value": null
+    },
+    {
+     "name": "TRANSPORT DUARDIN",
+     "timing": "Once Per Turn (Army), Reaction: You declared a MOVE ability for a friendly Skyvessel in your movement phase",
+     "declare": "Pick a number of THRONGANKOR ALLIANCE INFANTRY units up to that SKYVESSEL'S Transport Capacity (see its warscroll) that are wholly within 6\" of it, visible to it and not in combat to be the targets. Units that have been transported this turn cannot be targets.",
+     "effect": "Remove the targets from the battlefield. After the SKYVESSEL ends its move, you must set up each target unit on the battlefield, wholly within 6\" of that SKYVESSEL and not in combat. Those units have been transported. A unit cannot use CHARGE abilities if it was transported in the same turn. For this ability, treat that SKYVESSEL's Transport Capacity as referring to THRONGANKOR ALLIANCE instead of KHARADRON OVERLORDS.",
+     "bullets": [],
+     "keywords": "",
+     "lore_text": "The duardin take to the skies upon the deck of the Kharadron skyvessel.",
+     "casting_value": null
+    },
+    {
+     "name": "DUARDIN PRIDE",
+     "timing": "Passive",
+     "declare": "",
+     "effect": "Add 10 to the control scores of friendly THRONGANKOR ALLIANCE units while they are wholly within 12\" of and visible to any friendly STONE AND SKY units.",
+     "bullets": [],
+     "keywords": "",
+     "lore_text": "No self-respecting duardin would falter while their allies watch on.",
+     "casting_value": null
+    },
+    {
+     "name": "THE VICE",
+     "timing": "Once Per Turn (Army), Any Combat Phase",
+     "declare": "Pick a friendly non-STONE AND SKY KHAZALITE HOLDS unit and a friendly non-STONE AND SKY KHARADRON OVERLORDS unit that are in combat with the same enemy unit to be the friendly targets. Then, pick an enemy unit in combat with both friendly targets to be the enemy target.",
+     "effect": "For the rest of the turn, the friendly targets' melee weapons have Crit (Mortal) for combat attacks that target the enemy target.",
+     "bullets": [],
+     "keywords": "",
+     "lore_text": "The Throngankor warriors are skilled at trapping their enemies in a crushing offensive.",
+     "casting_value": null
+    },
+    {
+     "name": "HAMMER AND ANVIL",
+     "timing": "Once Per Turn (Army), Your Shooting Phase",
+     "declare": "Pick a friendly non-STONE AND SKY THRONGANKOR ALLIANCE unit that is in combat to be the anvil. Then, pick an enemy unit in combat with the anvil to be the workpiece. Finally, pick a friendly THRONGANKOR ALLIANCE unit that is not in combat and does not have the same faction keyword (i.e. KHAZALITE HOLDS or KHARADRON OVERLORDS) as the anvil to be the hammer.",
+     "effect": "For the rest of the turn, the hammer's ranged weapons have Crit (2 Hits) for shooting attacks that target the workpiece.",
+     "bullets": [],
+     "keywords": "",
+     "lore_text": "The hammer shall crush that which lies between it and the anvil.",
+     "casting_value": null
+    },
+    {
+     "name": "ALLIED GRUDGEMENT",
+     "timing": "Once Per Battle Round (Army), Reaction: Opponent declared a command for a unit within 12\" of and visible to a STONE AND SKY unit in your army",
+     "declare": "",
+     "effect": "Pick a friendly THRONGANKOR ALLIANCE unit and give it 1 grudge mark.",
+     "bullets": [],
+     "keywords": "",
+     "lore_text": "The Throngankor Alliance have many grudges to settle.",
+     "casting_value": null
+    }
+   ],
+   "Heroic Traits": [
+    {
+     "name": "STRONGER WHEN ALLOYED",
+     "timing": "Passive",
+     "declare": "",
+     "effect": "If this unit is a KHAZALITE HOLDS unit, add 2 to the Attacks characteristic of its melee weapons while it is within 3\" of any visible friendly KHARADRON OVERLORDS units. If this unit is a KHARADRON OVERLORDS unit, add 2 to the Attacks characteristic of its melee weapons while it is within 3\" of any visible friendly KHAZALITE HOLDS units.",
+     "bullets": [],
+     "keywords": "",
+     "lore_text": "This hero is the Throngankor Alliance personified: far stronger when fighting alongside their comrades.",
+     "casting_value": null
+    }
+   ],
+   "Artefacts of Power": [
+    {
+     "name": "THRONGANKOR FLARE",
+     "timing": "Once Per Battle, Your Hero Phase",
+     "declare": "Pick a friendly non-UNIQUE THRONGANKOR ALLIANCE INFANTRY unit that has been destroyed to be the target.",
+     "effect": "Set up a replacement unit with half the number of models from the target unit (rounding up) wholly within 12\" of this unit and more than 3\" from all enemy units.",
+     "bullets": [],
+     "keywords": "",
+     "lore_text": "Upon firing this flare, a fully laden skyvessel swoops down, allowing fresh duardin warriors to disembark onto the battlefield before rejoining the skyfleet high above.",
+     "casting_value": null
+    }
+   ],
+   "Spell Lore": [
+    {
+     "name": "RUNE OF SPIRIT",
+     "timing": "Your Hero Phase",
+     "declare": "Pick a friendly THRONGANKOR ALLIANCE WIZARD to cast this spell, then make a casting roll of 2D6.",
+     "effect": "Until the start of your next turn, while there is another visible friendly KHAZALITE HOLDS unit and a visible friendly KHARADRON OVERLORDS unit wholly within 12\" of the caster, add 2\" to the Move characteristic of friendly THRONGANKOR ALLIANCE units while they are wholly within 12\" of the caster.",
+     "bullets": [],
+     "keywords": "SPELL, UNLIMITED",
+     "lore_text": "Striking this rune, the Runewright creates a bond with their allies, infusing all nearby with energy and enthusiasm.",
+     "casting_value": "6"
+    },
+    {
+     "name": "RUNE OF DEFENCE",
+     "timing": "Your Hero Phase",
+     "declare": "Pick a friendly THRONGANKOR ALLIANCE WIZARD to cast this spell, then make a casting roll of 2D6.",
+     "effect": "Until the start of your next turn, while there is another visible friendly KHAZALITE HOLDS unit and a visible friendly KHARADRON OVERLORDS unit wholly within 12\" of the caster, subtract 1 from hit rolls for attacks that target friendly THRONGANKOR ALLIANCE units wholly within 12\" of the caster.",
+     "bullets": [],
+     "keywords": "SPELL",
+     "lore_text": "An ancient rune indeed, when struck in the presence of duardin who rally together, the enemy's blows struggle to find purchase.",
+     "casting_value": "6"
+    }
+   ],
+   "Prayer Lore": [
+    {
+     "name": "REDECLARATION OF ALLIANCE",
+     "timing": "Your Hero Phase",
+     "declare": "Pick a friendly THRONGANKOR ALLIANCE PRIEST to chant this prayer, then make a chanting roll of D6.",
+     "effect": "Until the start of your next turn, subtract 1 from the Attacks characteristic of weapons used by visible enemy units while they are within 9\" of this unit, in combat with any friendly KHAZALITE HOLDS units and in combat with any friendly KHARADRON OVERLORDS units. If the chanting roll was 10+, add 3\" to the range of this ability.",
+     "bullets": [],
+     "keywords": "PRAYER, UNLIMITED",
+     "lore_text": "The priest leads nearby allies in a chant proclaiming duardin unity, augmenting the volume and resonance of their voices until the weapons of nearby enemies vibrate uncontrollably.",
+     "casting_value": "5"
+    }
+   ]
+  },
+  "roster_lines": [
+   "Any KHAZALITE HOLDS units",
+   "Any KHARADRON OVERLORDS units",
+   "You cannot include Regiments of Renown",
+   "ROSTER OPTIONS"
+  ]
+ },
+ {
+  "faction_slug": "khazalite-holds",
+  "name": "Valankrom's War Throng",
+  "intro": "When you pick the Khazalite Holds faction for your army, you can choose for it to be a Valankrom's War Throng Army of Renown. If you do so, use the faction rules on these pages instead of the Khazalite Holds faction rules. Every unit in your army must be drawn from the units listed in the roster options below. All units in your army gain the VALANKROM'S WAR THRONG keyword.",
+  "roster_options": "ROSTER OPTIONSHigh Kyng Valankrom (must be included)Any KROMDRON unitsAny GHOLEM unitsYou cannot include Regiments of Renown",
+  "errata": "",
+  "sections": {
+   "Battle Traits": [
+    {
+     "name": "VENERATED SENTINELS",
+     "timing": "Once Per Battle (Army), Deployment Phase",
+     "declare": "Pick a visible friendly GHOLEM unit within 3\" of the friendly High Kyng Valankrom to be the venerated sentinels.",
+     "effect": "For the rest of the battle:",
+     "bullets": [
+      "While the friendly venerated sentinels are within the friendly High Kyng Valankrom's combat range, both those units have WARD (5+).",
+      "Add 1 to hit rolls for the friendly venerated sentinels' attacks that target an enemy unit in combat with the friendly High Kyng Valankrom."
+     ],
+     "keywords": "",
+     "lore_text": "These protectors have guarded the War Throng for generations.",
+     "casting_value": null
+    },
+    {
+     "name": "THE AUDACITY!",
+     "timing": "Once Per Turn (Army), End of Any Turn",
+     "declare": "Pick each enemy unit that used an ability that inflicted any damage on the friendly High Kyng Valankrom this turn to be the targets.",
+     "effect": "Each target is a wrongdoer for the rest of the battle.",
+     "bullets": [],
+     "keywords": "",
+     "lore_text": "Who dares attempt to lay a hand on our High Kyng?",
+     "casting_value": null
+    },
+    {
+     "name": "GRUDGEBEARING HIGH KYNG",
+     "timing": "Deployment Phase",
+     "declare": "Pick up to D3 enemy units that are visible to the friendly High Kyng Valankrom to be the targets.",
+     "effect": "Each target is a wrongdoer for the rest of the battle.",
+     "bullets": [],
+     "keywords": "",
+     "lore_text": "As battle draws near, the High Kyng instructs the Royal Grudgebearer to proclaim which grudges shall be settled this day.",
+     "casting_value": null
+    },
+    {
+     "name": "REMEMBER THEIR PERFIDY",
+     "timing": "Passive",
+     "declare": "",
+     "effect": "Friendly VALANKROM'S WAR THRONG units are treated as having 1 grudge mark while they are in combat with an enemy wrongdoer.",
+     "bullets": [],
+     "keywords": "",
+     "lore_text": "Retribution is long overdue, and it shall be meted out in earnest.",
+     "casting_value": null
+    },
+    {
+     "name": "DRENG TROMM!",
+     "timing": "Passive",
+     "declare": "",
+     "effect": "If the friendly High Kyng Valankrom has been destroyed, add 1 to the Attacks characteristic of friendly VALANKROM'S WAR THRONG units' melee weapons for the rest of the battle.",
+     "bullets": [],
+     "keywords": "",
+     "lore_text": "The High Kyng has fallen!",
+     "casting_value": null
+    },
+    {
+     "name": "HOLD THEM TO ACCOUNT FOR THEIR MISDEEDS",
+     "timing": "Once Per Turn (Army), Your Hero Phase",
+     "declare": "Pick an enemy unit within 12\" of and visible to the friendly High Kyng Valankrom to be the target.",
+     "effect": "The target is a wrongdoer for the rest of the battle.",
+     "bullets": [],
+     "keywords": "",
+     "lore_text": "With a gesture evoking a long-held grudge, Valankrom reminds his warriors of an enemy that has besmirched the clans.",
+     "casting_value": null
+    },
+    {
+     "name": "TIME FOR A RECKONING",
+     "timing": "Once Per Battle (Army), Your Shooting Phase",
+     "declare": "Pick a friendly VALANKROM'S WAR THRONG unit to be the target.",
+     "effect": "For the rest of the phase, the target is treated as having 1 grudge mark but can only pick enemy wrongdoer units to be the targets of its shooting attacks.",
+     "bullets": [],
+     "keywords": "",
+     "lore_text": "These warriors bring their guns to bear upon the perpetrators.",
+     "casting_value": null
+    }
+   ],
+   "Heroic Traits": [
+    {
+     "name": "HONOUR-BOUND AND FEARLESS",
+     "timing": "Passive",
+     "declare": "",
+     "effect": "Add 1 to charge rolls for friendly VALANKROM'S WAR THRONG units while they are wholly within 12\" of and visible to this unit.",
+     "bullets": [],
+     "keywords": "",
+     "lore_text": "This duardin's long list of impressive deeds and inspiring presence fill their fellow clanfolk with courage and eagerness to get to grips with the foe.",
+     "casting_value": null
+    }
+   ],
+   "Artefacts of Power": [
+    {
+     "name": "GROMBRINDALIAN PIPE",
+     "timing": "Once Per Battle (Army), Any Combat Phase",
+     "declare": "",
+     "effect": "This unit has STRIKE-FIRST for the rest of the turn.",
+     "bullets": [],
+     "keywords": "",
+     "lore_text": "This finely wrought pipe, its bowl carved in the likeness of the Whitebeard, is laced with Hyshian aetherquartz and gives the one who draws on it a surge of acuity.",
+     "casting_value": null
+    }
+   ],
+   "Spell Lore": [
+    {
+     "name": "RUNE OF VIGOUR",
+     "timing": "Your Hero Phase",
+     "declare": "Pick a friendly VALANKROM'S WAR THRONG WIZARD to cast this spell, then make a casting roll of 2D6.",
+     "effect": "Until the start of your next turn, add 2\" to the Move characteristic of visible friendly VALANKROM'S WAR THRONG units while they are wholly within 12\" of the caster.",
+     "bullets": [],
+     "keywords": "SPELL, UNLIMITED",
+     "lore_text": "Striking this rune with a swift cadence and confident strikes imbues duardin with a burst of stamina.",
+     "casting_value": "7"
+    },
+    {
+     "name": "RUNE OF BANISHMENT",
+     "timing": "Your Hero Phase",
+     "declare": "Pick a friendly VALANKROM'S WAR THRONG WIZARD to cast this spell, then make a casting roll of 2D6.",
+     "effect": "Until the start of your next turn:",
+     "bullets": [
+      "Subtract 1 from casting rolls, chanting rolls and unbinding rolls for enemy units while they are within 12\" of this unit.",
+      "Add 1 to the number of dice rolled when making banishment rolls for friendly units while they are wholly within 12\" of this unit, to a maximum of 3."
+     ],
+     "keywords": "SPELL",
+     "lore_text": "This rune must be struck a single time with great force and conviction for it to have the desired effect: the dissipation of arcane motes not anchored in the surety of runeform.",
+     "casting_value": "6"
+    },
+    {
+     "name": "RUNE OF UPHEAVAL",
+     "timing": "Your Hero Phase",
+     "declare": "Pick a friendly VALANKROM'S WAR THRONG WIZARD to cast this spell, then make a casting roll of 2D6.",
+     "effect": "Until the start of your next turn, each time a visible enemy unit within 12\" of the caster uses a command, roll a dice as a reaction. On a 6+, that command has no effect, it counts as having been used and the command points spent to use the command are still lost.",
+     "bullets": [],
+     "keywords": "SPELL",
+     "lore_text": "Precise diminution with rolling strikes are key to awakening this rune. In response, the earth rumbles, violently shaking enemies and breaking their concentration.",
+     "casting_value": "6"
+    }
+   ]
+  },
+  "roster_lines": [
+   "High Kyng Valankrom (must be included)",
+   "Any KROMDRON units",
+   "Any GHOLEM units",
+   "You cannot include Regiments of Renown",
+   "ROSTER OPTIONS"
+  ]
+ },
+ {
+  "faction_slug": "khazalite-holds",
+  "name": "Fyrd of Fyrepeak",
+  "intro": "When you pick the Khazalite Holds faction for your army, you can choose for it to be a Fyrd of Fyrepeak Army of Renown. If you do so, use the faction rules on these pages instead of the Khazalite Holds faction rules. Every unit in your army must be drawn from the units listed in the roster options below. All units in your army gain the FYRD OF FYREPEAK keyword.",
+  "roster_options": "ROSTER OPTIONSAny GRIMMDRON unitsYou cannot include Regiments of Renown",
+  "errata": "",
+  "sections": {
+   "Battle Traits": [
+    {
+     "name": "GRIMMDRON GRUDGES",
+     "timing": "Passive",
+     "declare": "",
+     "effect": "Each time a friendly FYRD OF FYREPEAK unit destroys an enemy unit, give that friendly unit 1 grudge mark.",
+     "bullets": [],
+     "keywords": "",
+     "lore_text": "The blood of the foe stokes the flames of vengeance in the Fyreslayers.",
+     "casting_value": null
+    },
+    {
+     "name": "RUNE OF GUARDING",
+     "timing": "Once Per Battle (Army), Any Hero Phase",
+     "declare": "",
+     "effect": "You can only use this ability if you have not used any UR-GOLD RUNE abilities this battle round. For the rest of the battle round, ignore the first damage point that would be allocated to each friendly FYRD OF FYREPEAK unit in each phase.",
+     "bullets": [],
+     "keywords": "UR-GOLD RUNE",
+     "lore_text": "Hammered into arms and shoulders, when empowered, this rune exerts a force that repels incoming strikes.",
+     "casting_value": null
+    },
+    {
+     "name": "RUNE OF FORTUNE",
+     "timing": "Once Per Battle (Army), Any Hero Phase",
+     "declare": "",
+     "effect": "You can only use this ability if you have not used any UR-GOLD RUNE abilities this battle round. For the rest of the battle round, if the unmodified hit roll for a shooting attack that targets a friendly FYRD OF FYREPEAK unit is 1-4, the attack fails and the attack sequence ends.",
+     "bullets": [],
+     "keywords": "UR-GOLD RUNE",
+     "lore_text": "To be felled at range is an ignominious end for a disciple of the Berserker. Fortunately, the Runesmiters have a rune to tip fate in the Grimmdron's favour, should they come under fire.",
+     "casting_value": null
+    },
+    {
+     "name": "RUNE OF SPEED",
+     "timing": "Once Per Battle (Army), Any Hero Phase",
+     "declare": "",
+     "effect": "You can only use this ability if you have not used any UR-GOLD RUNE abilities this battle round. For the rest of the battle round, you can re-roll run rolls and charge rolls for friendly FYRD OF FYREPEAK units.",
+     "bullets": [],
+     "keywords": "UR-GOLD RUNE",
+     "lore_text": "This rune is commonly embedded in the legs of Fyreslayer warriors. When awakened, it sees them hurtle towards the enemy lines with fearsome swiftness.",
+     "casting_value": null
+    },
+    {
+     "name": "RUNE OF SPELLBREAKING",
+     "timing": "Once Per Battle (Army), Any Hero Phase",
+     "declare": "",
+     "effect": "You can only use this ability if you have not used any UR-GOLD RUNE abilities this battle round. For the rest of the battle round:",
+     "bullets": [
+      "Subtract 2 from casting rolls and chanting rolls for enemy units.",
+      "Add 1 to chanting rolls for friendly FYRD OF FYREPEAK units."
+     ],
+     "keywords": "UR-GOLD RUNE",
+     "lore_text": "Grimnir was never one for spellcraft, seeing it as the province of the craven. This rune honours his disdain, smothering the craft of enemy mystics while allowing the Zharrgrim to better channel their own power.",
+     "casting_value": null
+    },
+    {
+     "name": "RUNE OF STRIKING",
+     "timing": "Once Per Battle (Army), Any Hero Phase",
+     "declare": "",
+     "effect": "You can only use this ability if you have not used any UR-GOLD RUNE abilities this battle round. For the rest of the battle round, add 1 to hit rolls and wound rolls for attacks made by friendly FYRD OF FYREPEAK units.",
+     "bullets": [],
+     "keywords": "UR-GOLD RUNE",
+     "lore_text": "Upon being awakened, this rune floods the axe-arms of the Grimmdron with the power to cleave ceaselessly and with fearsome strength.",
+     "casting_value": null
+    }
+   ],
+   "Heroic Traits": [
+    {
+     "name": "FOESEEKER",
+     "timing": "Deployment Phase",
+     "declare": "Pick an enemy HERO to be the nemesis for the rest of the battle. You can pick an enemy unit in reserve.",
+     "effect": "If the enemy nemesis is destroyed by this unit, after removing the destroyed unit from play, give each friendly FYRD OF FYREPEAK unit on the battlefield 1 grudge mark. If this unit is within 12\" of the enemy nemesis when it is destroyed but it did not destroy the enemy nemesis, after removing the destroyed unit from play, give each visible friendly FYRD OF FYREPEAK unit wholly within 12\" of this unit 1 grudge mark.",
+     "bullets": [],
+     "keywords": "",
+     "lore_text": "There is one among the enemy whose transgressions against the Grimmdron are grave in the extreme. This Fyreslayer has sworn to have their head.",
+     "casting_value": null
+    }
+   ],
+   "Artefacts of Power": [
+    {
+     "name": "RELIC OF THE LODGE",
+     "timing": "Passive",
+     "declare": "",
+     "effect": "While this unit is damaged and the number of damage points allocated to it is equal to or greater than half its Health characteristic, rounding down, other friendly FYRD OF FYREPEAK units' melee weapons have Crit (Mortal) while they are wholly within 6\" of and visible to this unit.",
+     "bullets": [],
+     "keywords": "",
+     "lore_text": "This artefact, preserved from the destruction of a magmahold, holds deep significance for its displaced people, and they will fight with terrifying vigour to protect the one who bears it.",
+     "casting_value": null
+    }
+   ],
+   "Prayer Lore": [
+    {
+     "name": "GRIMNIR'S PROTECTION",
+     "timing": "Your Hero Phase",
+     "declare": "Pick a friendly FYRD OF FYREPEAK PRIEST to chant this prayer, pick a visible friendly FYRD OF FYREPEAK unit wholly within 12\" of them to be the target, then make a chanting roll of D6.",
+     "effect": "If the chanting roll was 6+, you can pick another eligible unit to be a second target. Each target has WARD (5+) until the start of your next turn.",
+     "bullets": [],
+     "keywords": "PRAYER, UNLIMITED",
+     "lore_text": "Bellowing loudly, the priest beseeches the spirit of their warrior-god to safeguard their kin.",
+     "casting_value": "3"
+    },
+    {
+     "name": "GRIMNIR'S GEYSER",
+     "timing": "Your Hero Phase",
+     "declare": "Pick a friendly FYRD OF FYREPEAK PRIEST to chant this prayer, pick a visible friendly FYRD OF FYREPEAK unit wholly within 12\" of them to be the target, then make a chanting roll of D6.",
+     "effect": "If the chanting roll was 9+, you can pick another eligible unit to be a second target. Remove each target from the battlefield and set them up again on the battlefield more than 9\" from all enemy units.",
+     "bullets": [],
+     "keywords": "PRAYER",
+     "lore_text": "A blast of hot ash and steam spouts from the battlefield and engulfs the priest's allies, only for them to reappear seconds later amidst another scalding eruption.",
+     "casting_value": "5"
+    },
+    {
+     "name": "GRIMNIR'S FURY",
+     "timing": "Your Hero Phase",
+     "declare": "Pick a friendly FYRD OF FYREPEAK PRIEST to chant this prayer, pick a visible enemy unit within 18\" of them to be the target, then make a chanting roll of D6.",
+     "effect": "Roll a dice for each model in the target unit. For each 5+, inflict 1 mortal damage on the target. If the chanting roll was 8+, inflict 1 mortal damage on the target for each 4+ instead.",
+     "bullets": [],
+     "keywords": "PRAYER",
+     "lore_text": "The chanting priest channels the Berserker's legendarily fiery spirit to see nearby enemies explode in self-destructive fits of rage.",
+     "casting_value": "4"
+    }
+   ]
+  },
+  "roster_lines": [
+   "Any GRIMMDRON units",
+   "You cannot include Regiments of Renown",
+   "ROSTER OPTIONS"
+  ]
  }
 ]

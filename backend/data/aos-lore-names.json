@@ -694,6 +694,54 @@
      ]
     }
    ]
+  },
+  "khazalite-holds": {
+   "spell_lore": [
+    {
+     "lore": "Resonance Of The Runes",
+     "spells": [
+      "RUNE OF MIGHT",
+      "RUNE OF SANCTUARY",
+      "RUNE OF WARDING"
+     ]
+    },
+    {
+     "lore": "Reverberations Of The Runes",
+     "spells": [
+      "RUNE OF DISMAY",
+      "RUNE OF COURAGE",
+      "RUNE OF THE FURNACE"
+     ]
+    }
+   ],
+   "prayer_lore": [
+    {
+     "lore": "Ancestor God Recitations",
+     "spells": [
+      "RECITATION TO VALAYA",
+      "RECITATION TO GAZUL",
+      "RECITATION TO GRIMNIR"
+     ]
+    },
+    {
+     "lore": "Vulkyn Gifts",
+     "spells": [
+      "ICHOR OF THE UR-SALAMANDER",
+      "BLAZING IMPETUS",
+      "FURY OF VULCATRIX"
+     ]
+    }
+   ],
+   "manifestation_lore": [
+    {
+     "lore": "Magmic Invocations",
+     "spells": [
+      "SUMMON RUNIC FYREWALL",
+      "SUMMON MOLTEN INFERNOTH",
+      "SUMMON ZHARRGRON FLAME-SPITTER"
+     ]
+    }
+   ]
   }
  }
 }

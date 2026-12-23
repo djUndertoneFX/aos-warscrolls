@@ -20,6 +20,7 @@ const FACTIONS = [
   { slug: 'cities-of-sigmar',     name: 'Cities of Sigmar',     alliance: 'Order' },
   { slug: 'daughters-of-khaine',  name: 'Daughters of Khaine',  alliance: 'Order' },
   { slug: 'fyreslayers',          name: 'Fyreslayers',           alliance: 'Order' },
+  { slug: 'khazalite-holds',      name: 'Khazalite Holds',       alliance: 'Order' },
   { slug: 'idoneth-deepkin',      name: 'Idoneth Deepkin',       alliance: 'Order' },
   { slug: 'kharadron-overlords',  name: 'Kharadron Overlords',   alliance: 'Order' },
   { slug: 'lumineth-realm-lords', name: 'Lumineth Realm-lords',  alliance: 'Order' },
