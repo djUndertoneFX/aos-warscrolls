@@ -1042,7 +1042,7 @@ export default function WarscrollsPage({ headerCollapsed }) {
         </div>
       ) : (
         <>
-          <div className="table-wrapper" ref={tableWrapperRef}>
+          <div className="table-wrapper keep-rownum" ref={tableWrapperRef}>
             <table data-sort={sortBy}>
               <thead>
                 <tr>

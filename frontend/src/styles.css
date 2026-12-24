@@ -7212,8 +7212,11 @@ textarea.ptg-doc-overlay-input {
   .bb-source-btn { min-height: 38px; }
   .bb-load-btn { min-height: 36px; padding: 0 0.8rem; }
 
-  /* ── 6. Slimmer unit tables: hide the # column ── */
-  .table-wrapper table th:first-child, .table-wrapper table td:first-child { display: none; }
+  /* ── 6. Slimmer unit tables: hide the # column (dj wants it kept on Warscrolls) ──
+     Target the # cells themselves, never td:first-child: separator rows and the
+     tap-to-open weapons row are a single cell, so that hid them completely. */
+  .table-wrapper:not(.keep-rownum) > table > thead > tr > th:first-child,
+  .table-wrapper:not(.keep-rownum) > table > tbody > tr > td.col-rownum { display: none; }
   .col-points, .th-ado, .td-ado { display: none; } /* ADO cells stay: their headers always showed, so hiding the cells shifted every column after Types */
 
   /* Army Builder: points on one line, compact Import buttons, the inline
